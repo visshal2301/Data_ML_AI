@@ -23,4 +23,6 @@ dependencies = [
     "feature_engine>=1.6.0",
     "fastapi>=0.141.1",
     "uvicorn>=0.18.0",
+    "langgraph>=1.1.2",
+    "langchain-google-genai>=4.5.3",
 ]

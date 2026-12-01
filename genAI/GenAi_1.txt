@@ -1,0 +1,7585 @@
+WEBVTT
+
+1
+00:00:04.714 --> 00:00:10.154
+Krish NAik: All right, Mohammad. Okay, I'm joining the sessions live after a long time.
+
+
+2
+00:00:10.844 --> 00:00:11.544
+Krish NAik: Huh.
+
+
+3
+00:00:13.144 --> 00:00:28.563
+Krish NAik: No, right now, no prerequisites. I think today, before starting that, Wednesday, there was no session, so a little bit about that PP, though in your syllabus it was not there, I thought about including that, because usually all of the
+
+
+4
+00:00:28.924 --> 00:00:37.723
+Krish NAik: Tokenization takes place on that today. So a little bit we'll be discussing about that and then we will start with Langchain today.
+
+
+5
+00:00:39.464 --> 00:00:44.874
+Krish NAik: Alright, Dhira's here, I guess. That has been pretty much done. Long time.
+
+
+6
+00:00:45.374 --> 00:00:48.493
+Krish NAik: Last was the DLNLP that we have discussed.
+
+
+7
+00:00:52.444 --> 00:01:00.663
+Krish NAik: only the, little bit about that tokenization, and then finally, we will start with, Langchain. Yes, Langchain is a major framework, the idea isâ€¦
+
+
+8
+00:01:00.954 --> 00:01:02.943
+Krish NAik: To get started with that update.
+
+
+9
+00:01:04.384 --> 00:01:08.734
+Krish NAik: Because all of your vector DBs, RAG-based solutions, everything will be coming under that.
+
+
+10
+00:01:09.744 --> 00:01:16.183
+Krish NAik: Alright, Chatundar, I will let you know on that. No, there was no class on Wednesday.
+
+
+11
+00:01:17.744 --> 00:01:20.733
+Krish NAik: Right now, nobody is working from office calendar.
+
+
+12
+00:01:22.604 --> 00:01:25.763
+Krish NAik: Me and Krishna will be in Banner.
+
+
+13
+00:01:26.674 --> 00:01:31.454
+Krish NAik: Gen AI, how many classes? It will be, like, at least, 4 toâ€¦
+
+
+14
+00:01:31.624 --> 00:01:36.534
+Krish NAik: 5 classes for land chain, then for land graph, at least 3 classes.
+
+
+15
+00:01:36.864 --> 00:01:43.464
+Krish NAik: Then, project, soâ€¦ Yes, you can, June.
+
+
+16
+00:01:43.674 --> 00:01:46.894
+Krish NAik: Skip that entire transform was not an issue, question number.
+
+
+17
+00:01:56.024 --> 00:02:04.824
+Krish NAik: 0809, if, yes, I'll be pushing, if, the idea is that.
+
+
+18
+00:02:05.094 --> 00:02:11.093
+Krish NAik: Today, I think they will be discussing that, but let's get started on the agenda.
+
+
+19
+00:02:11.214 --> 00:02:16.264
+Krish NAik: No, today, initially, we'll be a little bit talking about BP, and then we will start withâ€¦
+
+
+20
+00:02:18.224 --> 00:02:21.893
+Krish NAik: Sir, by December, UDS 2.0 will get over? Yes.
+
+
+21
+00:02:22.494 --> 00:02:30.593
+Krish NAik: You can take for sure. By December, it will be done, and your project, because December and November end will be majorly projects, projects, projects.
+
+
+22
+00:02:41.744 --> 00:02:46.063
+Krish NAik: All right, yes, flash attention and SGP, there we'll be discussing.
+
+
+23
+00:02:46.504 --> 00:02:50.524
+Krish NAik: I think tomorrow it will be done. Let me just submit my notes.
+
+
+24
+00:02:50.754 --> 00:02:57.104
+Krish NAik: So guys, let me share myâ€¦ Oops.
+
+
+25
+00:03:10.344 --> 00:03:12.964
+Krish NAik: Yes, you can, already told Krishna Rama.
+
+
+26
+00:03:13.544 --> 00:03:14.484
+Krish NAik: Okay.
+
+
+27
+00:04:08.284 --> 00:04:12.713
+Krish NAik: And then, finally, we will start withâ€¦
+
+
+28
+00:04:13.964 --> 00:04:17.754
+Krish NAik: Luncheon. This part is with respect to your Gen AI.
+
+
+29
+00:04:28.784 --> 00:04:38.623
+Krish NAik: Alright, so, the first part, several after videos, two we have plans for. Yes, I think something in December. That will be around.
+
+
+30
+00:04:40.534 --> 00:04:46.423
+Krish NAik: We need to cover totally your wish Kushagra, okay? If you have time, please do that.
+
+
+31
+00:04:46.914 --> 00:04:49.474
+Krish NAik: I think it will be beneficial for you.
+
+
+32
+00:04:50.624 --> 00:04:57.693
+Krish NAik: Agentic you haveâ€¦ yeah, yes, you have LangGraph, no? So, yes, Agentic module is there, Amit. After LangChain.
+
+
+33
+00:04:58.044 --> 00:05:02.213
+Krish NAik: A little bit about rags, then we will start with Landgraf.
+
+
+34
+00:05:02.844 --> 00:05:08.264
+Krish NAik: Okay, so that is the idea. So first, let's get started with Langchain, and then Langdra.
+
+
+35
+00:05:08.484 --> 00:05:20.234
+Krish NAik: Alright, fine. So, first of all, let's start with, the ByteDeck organization, which is the BPE. And like I said, this is one of the most, used
+
+
+36
+00:05:20.464 --> 00:05:25.474
+Krish NAik: Encoding algorithms, or customerâ€¦ or tokenization algorithms.
+
+
+37
+00:05:26.774 --> 00:05:27.604
+Krish NAik: Right.
+
+
+38
+00:05:28.914 --> 00:05:29.954
+Krish NAik: Bear.
+
+
+39
+00:05:32.064 --> 00:05:33.134
+Krish NAik: and quoting.
+
+
+40
+00:05:38.124 --> 00:05:43.013
+Krish NAik: Now, majorly with decoder-based algorithms.
+
+
+41
+00:05:44.144 --> 00:05:46.574
+Krish NAik: So decoder based architectures.
+
+
+42
+00:05:46.794 --> 00:05:55.274
+Krish NAik: It is used, and majorly, most of the LLMs which are coming nowadays, they are based on decoders, so that's why we are discussing.
+
+
+43
+00:05:55.404 --> 00:06:00.243
+Krish NAik: And one of the major frameworks from OpenAI is the TikTokan one.
+
+
+44
+00:06:00.994 --> 00:06:06.734
+Krish NAik: Okay, now this is the framework using which you can do the implementation.
+
+
+45
+00:06:12.394 --> 00:06:19.363
+Krish NAik: Now, let's try to understand it in high level exactly what happens, the main idea or the core idea.
+
+
+46
+00:06:29.184 --> 00:06:33.403
+Krish NAik: First of all, whenever we are doing tokenization, what is the first thing that we do?
+
+
+47
+00:06:34.354 --> 00:06:36.904
+Krish NAik: We try to break it into what?
+
+
+48
+00:06:37.694 --> 00:06:45.393
+Krish NAik: If you have a sentence in high level, if I say, till now the things that we have discussed, sentence needs to be broken into.
+
+
+49
+00:06:48.364 --> 00:06:52.024
+Krish NAik: tokens, Then from tokens.
+
+
+50
+00:06:53.794 --> 00:06:56.074
+Krish NAik: to your token IDs.
+
+
+51
+00:07:00.904 --> 00:07:05.293
+Krish NAik: Okay, and then finally comes your embedding or vectorization.
+
+
+52
+00:07:08.254 --> 00:07:12.074
+Krish NAik: This has been the common paradigm that we have been using.
+
+
+53
+00:07:13.204 --> 00:07:21.784
+Krish NAik: Now, BP comes under very specifically, which is the most used one. Okay, so this top word.
+
+
+54
+00:07:22.944 --> 00:07:24.434
+Krish NAik: tokenization.
+
+
+55
+00:07:32.614 --> 00:07:35.363
+Krish NAik: When I say subword, simply means that
+
+
+56
+00:07:35.914 --> 00:07:46.113
+Krish NAik: Base word can be broken and it can be kept in multiple parts, so a single word can be broken into multiple, I can say.
+
+
+57
+00:07:46.534 --> 00:07:50.204
+Krish NAik: Other sub words. So your main word.
+
+
+58
+00:07:53.004 --> 00:07:55.043
+Krish NAik: can be broken.
+
+
+59
+00:07:55.534 --> 00:08:02.003
+Krish NAik: intoâ€¦ Subwhat similarly, here I will just keep it till end.
+
+
+60
+00:08:03.094 --> 00:08:06.064
+Krish NAik: So, oneâ€¦ Sub 2.
+
+
+61
+00:08:06.554 --> 00:08:07.504
+Krish NAik: 7.
+
+
+62
+00:08:09.114 --> 00:08:13.054
+Krish NAik: So the fundamental idea, first of all, we start with characters.
+
+
+63
+00:08:13.274 --> 00:08:15.543
+Krish NAik: Okay, now the algo flow.
+
+
+64
+00:08:18.404 --> 00:08:20.634
+Krish NAik: Always start with characters.
+
+
+65
+00:08:25.584 --> 00:08:27.004
+Krish NAik: After characters.
+
+
+66
+00:08:27.484 --> 00:08:32.634
+Krish NAik: We performâ€¦ we try to find what are the most frequent character pairs.
+
+
+67
+00:08:34.264 --> 00:08:37.764
+Krish NAik: Here we are talking with respect to peers, frequent.
+
+
+68
+00:08:37.924 --> 00:08:41.374
+Krish NAik: characterâ€¦ P.S.
+
+
+69
+00:08:46.754 --> 00:08:49.934
+Krish NAik: After getting the pairs, we will be merging it.
+
+
+70
+00:08:50.144 --> 00:08:52.093
+Krish NAik: To merge the pairs.
+
+
+71
+00:08:52.774 --> 00:08:55.073
+Krish NAik: I'll be showing you visually also.
+
+
+72
+00:08:58.764 --> 00:09:02.434
+Krish NAik: After the merging, then you'll be getting frequent subwords.
+
+
+73
+00:09:09.414 --> 00:09:19.083
+Krish NAik: So, when I say subwords, it means that it is not necessary that they will be complete or not. And finally comes your vocabulary building. Vocab.
+
+
+74
+00:09:20.494 --> 00:09:21.364
+Krish NAik: build.
+
+
+75
+00:09:22.874 --> 00:09:25.274
+Krish NAik: Now, after the vocabulary building.
+
+
+76
+00:09:26.034 --> 00:09:42.393
+Krish NAik: we will be tokenizing the new text into those subwords. So once you have this, now this is the main part, so generally, if you remember in our practicals, we worked with GPT. Can anybody tell me what was the vocabulary size?
+
+
+77
+00:09:43.374 --> 00:09:46.604
+Krish NAik: When we applied tokenization.
+
+
+78
+00:09:51.664 --> 00:09:54.923
+Krish NAik: This is the algorithmic flow, Pritam.
+
+
+79
+00:09:55.564 --> 00:09:56.944
+Krish NAik: Which I have written.
+
+
+80
+00:09:57.234 --> 00:10:06.713
+Krish NAik: No, if you remember, see, in GPT, It wasâ€¦ Close to 50K.
+
+
+81
+00:10:07.144 --> 00:10:11.824
+Krish NAik: All right. Similarly, when we worked with Bert.
+
+
+82
+00:10:13.574 --> 00:10:18.743
+Krish NAik: It was close to 30 K. Similarly, when we worked with T 5.
+
+
+83
+00:10:20.554 --> 00:10:23.004
+Krish NAik: It was close to 30K.
+
+
+84
+00:10:23.264 --> 00:10:24.174
+Krish NAik: All right.
+
+
+85
+00:10:26.054 --> 00:10:31.354
+Krish NAik: How many of you remember this part in your practicals when we did the fine-tuning of the models?
+
+
+86
+00:10:31.664 --> 00:10:39.153
+Krish NAik: All right. Now, if you remember, this is decoder architecture. This was encoder.
+
+
+87
+00:10:40.014 --> 00:10:46.923
+Krish NAik: Okay, and this was your Sequence to sequence or encoder decoder both combined.
+
+
+88
+00:10:47.534 --> 00:10:48.594
+Krish NAik: Good day.
+
+
+89
+00:10:50.584 --> 00:10:53.774
+Krish NAik: Now, from here, Now.
+
+
+90
+00:10:55.894 --> 00:11:03.634
+Krish NAik: BP comes here, which is the byte pair encoding. Similarly, Bert has your word piece.
+
+
+91
+00:11:05.194 --> 00:11:07.384
+Krish NAik: Now, very rarely used.
+
+
+92
+00:11:08.104 --> 00:11:10.404
+Krish NAik: And here you have your sent piece.
+
+
+93
+00:11:11.213 --> 00:11:13.503
+Krish NAik: So, sentence piece or sent piece.
+
+
+94
+00:11:14.574 --> 00:11:22.254
+Krish NAik: This is also, BP, OpenAI, Sentence Piece and Words Piece, both of them are from Google.
+
+
+95
+00:11:22.754 --> 00:11:33.964
+Krish NAik: Because BERT and Deepak, both the models came from Google, that's why they have their own tokenization, and SentencePraise is actually a library, if I say. Okay, so this is much more of a library.
+
+
+96
+00:11:34.594 --> 00:11:41.543
+Krish NAik: directly, it's available in GitHub, you can start using. But in today's session now, this is our main focus.
+
+
+97
+00:11:42.054 --> 00:11:43.664
+Krish NAik: This particular food.
+
+
+98
+00:11:43.814 --> 00:11:50.363
+Krish NAik: Now, remember the algorithm. First of all, characters, then frequent character pairs, and then we'll be merging them.
+
+
+99
+00:11:50.694 --> 00:11:59.853
+Krish NAik: And after that, we'll be building the frequent subwords, and finally, the vocabulary building part. So, whenever you are downloading any type of model.
+
+
+100
+00:12:00.414 --> 00:12:01.884
+Krish NAik: From Hugging Face.
+
+
+101
+00:12:02.354 --> 00:12:09.753
+Krish NAik: By default, always remember, Modelâ€¦ Comes always with the tokenizer.
+
+
+102
+00:12:13.764 --> 00:12:17.513
+Krish NAik: And in Hugging Face, you have two different, the auto model.
+
+
+103
+00:12:20.804 --> 00:12:28.033
+Krish NAik: Okay, or you sometimes use the auto tokenizer class, which we have done it in the practicals already.
+
+
+104
+00:12:28.914 --> 00:12:36.504
+Krish NAik: Okay, so by default, these take years. So in Hugging Face, always remember that whenever you are downloading the model.
+
+
+105
+00:12:36.854 --> 00:12:47.964
+Krish NAik: every developer who has built any type of model, they always share the tokenization scheme also. So, a very dedicated file, which is referred as the tokenizer.
+
+
+106
+00:12:49.184 --> 00:12:53.694
+Krish NAik: config.json file. Even in your case, it got downloaded.
+
+
+107
+00:12:55.264 --> 00:12:57.864
+Krish NAik: Okay, so this is a mean file.
+
+
+108
+00:12:58.774 --> 00:13:02.463
+Krish NAik: And your model file is your same Tensors file which you have.
+
+
+109
+00:13:03.344 --> 00:13:09.804
+Krish NAik: Now, in this particular algorithm, let's try to take an example, and let's try to do it step by step.
+
+
+110
+00:13:10.004 --> 00:13:13.614
+Krish NAik: So, first of all, let's start with the simpler one.
+
+
+111
+00:13:16.024 --> 00:13:16.844
+Krish NAik: Soâ€¦
+
+
+112
+00:13:20.344 --> 00:13:24.683
+Krish NAik: Let's take three words right now. First of all, L.
+
+
+113
+00:13:25.214 --> 00:13:26.104
+Krish NAik: Cool.
+
+
+114
+00:13:26.334 --> 00:13:27.294
+Krish NAik: W.
+
+
+115
+00:13:32.034 --> 00:13:36.054
+Krish NAik: I'm just, giving some spaces here, so thatâ€¦
+
+
+116
+00:13:36.454 --> 00:13:39.084
+Krish NAik: The idea is we start with characters.
+
+
+117
+00:13:39.904 --> 00:13:46.863
+Krish NAik: Based on that. Now these are the words. The first step is start with characters. So this is step one.
+
+
+118
+00:13:57.574 --> 00:13:58.594
+Krish NAik: Now.
+
+
+119
+00:13:58.914 --> 00:14:08.903
+Krish NAik: The first thing, as it has been broken right now into characters, so simplyâ€¦ I can write here like this also, just to make it clear for you.
+
+
+120
+00:14:09.324 --> 00:14:13.144
+Krish NAik: Otherwise, directly you will feel that there might be space.
+
+
+121
+00:14:14.304 --> 00:14:15.443
+Krish NAik: Most of it.
+
+
+122
+00:14:15.934 --> 00:14:19.314
+Krish NAik: Now, what is the most frequent pair?
+
+
+123
+00:14:21.414 --> 00:14:22.804
+Krish NAik: If I ask you.
+
+
+124
+00:14:27.614 --> 00:14:31.603
+Krish NAik: See, don't low when you say low guys, a low w.
+
+
+125
+00:14:32.054 --> 00:14:36.033
+Krish NAik: frequent pair characters. So, first of all, step 2 comesâ€¦
+
+
+126
+00:14:37.484 --> 00:14:42.894
+Krish NAik: And step two, we'll be looking into, or basically we'll be counting the adjacent pairs.
+
+
+127
+00:14:43.494 --> 00:14:44.504
+Krish NAik: Count.
+
+
+128
+00:14:45.294 --> 00:14:49.284
+Krish NAik: At presentâ€¦ Pills.
+
+
+129
+00:14:51.944 --> 00:14:57.683
+Krish NAik: Okay, now in the counting part, simply if I try to break it, if I write LO,
+
+
+130
+00:14:59.714 --> 00:15:01.504
+Krish NAik: This is coming how many times?
+
+
+131
+00:15:02.204 --> 00:15:05.044
+Krish NAik: I can write three times. Yes, ma'am.
+
+
+132
+00:15:05.264 --> 00:15:07.004
+Krish NAik: Then after LO.
+
+
+133
+00:15:07.234 --> 00:15:08.574
+Krish NAik: O W.
+
+
+134
+00:15:10.584 --> 00:15:12.714
+Krish NAik: This is also coming 3 times.
+
+
+135
+00:15:13.904 --> 00:15:14.854
+Krish NAik: Yes.
+
+
+136
+00:15:16.074 --> 00:15:20.014
+Krish NAik: Then you haveâ€¦ W E.
+
+
+137
+00:15:22.484 --> 00:15:24.394
+Krish NAik: This is coming two times.
+
+
+138
+00:15:29.614 --> 00:15:38.363
+Krish NAik: Other than that, do you feel that anything else? Because I'm not talking about those one-time ones right now. Only three times and two times.
+
+
+139
+00:15:38.494 --> 00:15:39.444
+Krish NAik: Thank you.
+
+
+140
+00:15:39.574 --> 00:15:49.993
+Krish NAik: Because right now the idea is let's find the most frequent pair. So here, if I say the most frequent pair, the first one, so the most
+
+
+141
+00:15:51.984 --> 00:15:56.364
+Krish NAik: frequent period.
+
+
+142
+00:16:01.654 --> 00:16:06.164
+Krish NAik: Nowâ€¦ This is the first pair that I have L.
+
+
+143
+00:16:06.504 --> 00:16:07.514
+Krish NAik: Who?
+
+
+144
+00:16:07.714 --> 00:16:20.593
+Krish NAik: Now let's try to merge them together. L plus O. Okay, so finally, like the idea is, you combine both of them, and you got L. Is this part clear? So here.
+
+
+145
+00:16:22.794 --> 00:16:28.494
+Krish NAik: BPâ€¦ Majestic.
+
+
+146
+00:16:29.954 --> 00:16:35.414
+Krish NAik: All right, now low has been covered. Nowâ€¦ What is remaining?
+
+
+147
+00:16:36.894 --> 00:16:38.293
+Krish NAik: In the next step.
+
+
+148
+00:16:40.514 --> 00:16:45.293
+Krish NAik: Your OW, okay, and already one OSâ€¦
+
+
+149
+00:16:45.704 --> 00:16:51.143
+Krish NAik: Which has been taken place. So now low. Now let's bring this word low.
+
+
+150
+00:16:56.214 --> 00:17:03.683
+Krish NAik: Now, if you try to compare, so what are the remaining words now? If I say low plus W.
+
+
+151
+00:17:05.514 --> 00:17:07.203
+Krish NAik: This is 3 times?
+
+
+152
+00:17:08.474 --> 00:17:20.633
+Krish NAik: Yes or no, from here. Because low is now ready. Now we have to look into the rest of the information which is remaining. So low plus W is equal to 3 times. Then, W plus E,
+
+
+153
+00:17:20.964 --> 00:17:26.504
+Krish NAik: is equal to How many times this is coming? W plus E? Please have a check.
+
+
+154
+00:17:27.384 --> 00:17:30.464
+Krish NAik: W plus E, please tell me, two times.
+
+
+155
+00:17:35.274 --> 00:17:38.664
+Krish NAik: Alright, now, if you really look into
+
+
+156
+00:17:38.994 --> 00:17:42.193
+Krish NAik: Now, this is the most frequent one, can I say?
+
+
+157
+00:17:44.094 --> 00:17:48.233
+Krish NAik: So, this is theâ€¦ First time I will write it here.
+
+
+158
+00:17:48.464 --> 00:17:53.563
+Krish NAik: Because continuously, this loop will keep on going. This is second time.
+
+
+159
+00:17:56.884 --> 00:17:58.574
+Krish NAik: Most frequent.
+
+
+160
+00:18:06.894 --> 00:18:12.174
+Krish NAik: So simply like low plus W. Finally, you got low.
+
+
+161
+00:18:14.084 --> 00:18:15.834
+Krish NAik: Now Lou is ready.
+
+
+162
+00:18:16.144 --> 00:18:21.873
+Krish NAik: So, simply here, we have done the merging also, so I will just write the merging step directly here.
+
+
+163
+00:18:22.074 --> 00:18:24.754
+Krish NAik: Most frequent pair, and then merging is done.
+
+
+164
+00:18:25.364 --> 00:18:34.023
+Krish NAik: Okay, now remember whenever we complete it, because if you look into the first word, can I say that yes, the first word has been covered, yes or no?
+
+
+165
+00:18:36.064 --> 00:18:46.233
+Krish NAik: Because out of these three words that I have taken, the first word is completed. Always remember that once the first word that we had. So there is a.
+
+
+166
+00:18:46.304 --> 00:18:57.574
+Krish NAik: marker that we add, which is the slash W marker. It means at the end of an word that we do refer. Okay, so this is just like a tag which we do use.
+
+
+167
+00:18:57.864 --> 00:19:03.323
+Krish NAik: But didn't we, but didn't we took load directly?
+
+
+168
+00:19:03.874 --> 00:19:13.023
+Krish NAik: Firstâ€¦ Noâ€¦ Then look, yes, the idea is you'll be building up the pairs because of that.
+
+
+169
+00:19:13.304 --> 00:19:26.803
+Krish NAik: Now, here, step by step, you have to build the complete word, and this is the first word which has been built. Now, just tell me what are the things which are remaining. Out of my three words, one is built right now. So, the first word that I had.
+
+
+170
+00:19:27.054 --> 00:19:28.774
+Krish NAik: Lou, this is Ben.
+
+
+171
+00:19:29.744 --> 00:19:34.643
+Krish NAik: And I will just add the marker. What was your second word? You had loom.
+
+
+172
+00:19:36.934 --> 00:19:41.604
+Krish NAik: And what are the things which are remaining? Can I say that your E R
+
+
+173
+00:19:46.744 --> 00:19:48.994
+Krish NAik: Then you had your loop.
+
+
+174
+00:19:51.034 --> 00:19:52.084
+Krish NAik: Eat.
+
+
+175
+00:19:52.254 --> 00:19:53.224
+Krish NAik: S.
+
+
+176
+00:19:53.674 --> 00:19:54.584
+Krish NAik: T.
+
+
+177
+00:20:00.804 --> 00:20:06.933
+Krish NAik: Alright, because simply, now these are the things which are appearing only single times, that's why I've kept it.
+
+
+178
+00:20:08.024 --> 00:20:14.934
+Krish NAik: In broken terms. YW, so this represents the end of the word. That is the marker.
+
+
+179
+00:20:15.224 --> 00:20:19.594
+Krish NAik: All right, the slash W marker. It helps you to do the representation of that.
+
+
+180
+00:20:21.374 --> 00:20:28.564
+Krish NAik: Okay? And now, see, this is done. Now, again, we have to do the merging. Now, what are the things which are remaining?
+
+
+181
+00:20:29.304 --> 00:20:33.183
+Krish NAik: Because we have to continue that entire process.
+
+
+182
+00:20:44.304 --> 00:20:47.463
+Krish NAik: Now, in the next time, DP, how it will look like?
+
+
+183
+00:20:48.074 --> 00:20:58.403
+Krish NAik: Low is ready already, guys, okay? So after low is ready, so I can say that here, E plus R, this is the last combination to build up the subword.
+
+
+184
+00:20:58.854 --> 00:21:02.953
+Krish NAik: Becauseâ€¦ Butâ€¦ Out of your lure?
+
+
+185
+00:21:03.824 --> 00:21:11.014
+Krish NAik: This has already been one subword. Sub 1. Now, this is the only remaining part, and this is only appearing one time.
+
+
+186
+00:21:11.604 --> 00:21:12.484
+Krish NAik: Yes?
+
+
+187
+00:21:12.944 --> 00:21:19.444
+Krish NAik: So, now, simply, most frequent Can I say that this is most frequent?
+
+
+188
+00:21:20.354 --> 00:21:36.213
+Krish NAik: Now, these are the left out. I cannot say that this is my most frequent pair. E and R, these are remaining. Because this is only one time coming. Then you have your, ES. But always remember the combination happens in this way.
+
+
+189
+00:21:36.514 --> 00:21:47.923
+Krish NAik: Okay, here also one time. So first of all, if I try to combine your ER component, so whatever my subword was built, which was low, this is already built.
+
+
+190
+00:21:48.124 --> 00:21:54.073
+Krish NAik: Now with load plus ER because ER has been combined here.
+
+
+191
+00:21:54.654 --> 00:21:56.543
+Krish NAik: Only one time that came.
+
+
+192
+00:21:57.264 --> 00:21:58.654
+Krish NAik: ES.
+
+
+193
+00:21:59.934 --> 00:22:07.213
+Krish NAik: Okay. Now, after this combination, From the last pair, your low came.
+
+
+194
+00:22:11.044 --> 00:22:14.244
+Krish NAik: Now here, your lower is completed, I can say.
+
+
+195
+00:22:21.394 --> 00:22:23.964
+Krish NAik: Okay? And now, what is remaining, guys?
+
+
+196
+00:22:25.044 --> 00:22:29.664
+Krish NAik: Till now, one is remaining. Which character is that? Till now, we have not much.
+
+
+197
+00:22:30.004 --> 00:22:34.684
+Krish NAik: Always remember it's two two characters. Don't think about three characters. Okay.
+
+
+198
+00:22:34.794 --> 00:22:41.314
+Krish NAik: Now, ES is done, so simply, till this point, No.
+
+
+199
+00:22:41.814 --> 00:22:45.083
+Krish NAik: One which you have with your lure.
+
+
+200
+00:23:00.144 --> 00:23:06.953
+Krish NAik: Alright, now this is merged state, and this is the end of the marker. Now, after that, even I know that, okay, my lowest is ready.
+
+
+201
+00:23:07.564 --> 00:23:11.193
+Krish NAik: So next step, next March, I will say.
+
+
+202
+00:23:15.744 --> 00:23:19.913
+Krish NAik: Your lowestâ€¦ Plus T.
+
+
+203
+00:23:20.494 --> 00:23:25.344
+Krish NAik: Okay? Now, if you try to break it, this is only one time, and this is the final left out.
+
+
+204
+00:23:25.864 --> 00:23:28.654
+Krish NAik: So, finally, you will be having your lowest.
+
+
+205
+00:23:31.114 --> 00:23:35.194
+Krish NAik: Now, this is exactly how entire PP works.
+
+
+206
+00:23:35.484 --> 00:23:40.144
+Krish NAik: Okay, so step by step, and the final results that you will be getting.
+
+
+207
+00:23:41.744 --> 00:23:45.903
+Krish NAik: So always remember that I am trying to build up the final words.
+
+
+208
+00:23:46.174 --> 00:23:55.084
+Krish NAik: Now, it is not necessary, so probablyâ€¦ I'm just telling you, okay, and just assumption, I will write it here.
+
+
+209
+00:24:01.234 --> 00:24:03.204
+Krish NAik: Now, in your vocabulary.
+
+
+210
+00:24:03.944 --> 00:24:06.603
+Krish NAik: The easiest way if I try to breathe.
+
+
+211
+00:24:06.714 --> 00:24:13.114
+Krish NAik: ER is one of the parts where it can be added with other words also, yes or no?
+
+
+212
+00:24:13.534 --> 00:24:15.713
+Krish NAik: Like, greater, you can add it.
+
+
+213
+00:24:16.184 --> 00:24:23.553
+Krish NAik: Lower, greater, higher, yes or no? So, like, if I keep it as a separate subword, it makes sense.
+
+
+214
+00:24:23.824 --> 00:24:25.824
+Krish NAik: Similarly, EST component.
+
+
+215
+00:24:26.534 --> 00:24:27.673
+Krish NAik: If I say.
+
+
+216
+00:24:27.884 --> 00:24:30.194
+Krish NAik: Then, if you have ED component.
+
+
+217
+00:24:30.604 --> 00:24:34.444
+Krish NAik: Something in past tense, if you are dealing with that.
+
+
+218
+00:24:34.774 --> 00:24:41.573
+Krish NAik: Okay, so simply now, these are, like, part of your complete vocabulary. So, like.
+
+
+219
+00:24:41.824 --> 00:24:47.504
+Krish NAik: In GPT, when I say, like, close to 50K, now this is exactly the breakdown.
+
+
+220
+00:24:47.964 --> 00:25:03.963
+Krish NAik: In our example, in total, you will be having so many type of different subwords. So when I say 50K vocabulary, it means that in our vocabulary, we have total 50K subwords. Okay, and this algorithm is referred as the byte pair encoding.
+
+
+221
+00:25:04.144 --> 00:25:11.474
+Krish NAik: So, right now, I can say that this is the most widely used tokenization scheme. Whereas inâ€¦ back in 2021,
+
+
+222
+00:25:11.524 --> 00:25:27.473
+Krish NAik: For the other architectures of BERT, they're very specifically sentence piece and word piece. In BERT, it's word, and in DeFi-based algorithms, it's sentence piece. Now, those are also very similar strategies which are being used, but right now.
+
+
+223
+00:25:27.494 --> 00:25:32.913
+Krish NAik: As majorly for most of the LLM developments, like DP has been the most common.
+
+
+224
+00:25:34.364 --> 00:25:43.344
+Krish NAik: All right, now let's look into our visualization. Already I think in Notion I have added the link. So let's get back and look into the browser.
+
+
+225
+00:25:43.454 --> 00:25:46.054
+Krish NAik: So let me stop sharing the screen here.
+
+
+226
+00:25:47.784 --> 00:25:52.074
+Krish NAik: Just a minute, I think here it's already opened.
+
+
+227
+00:26:08.314 --> 00:26:11.933
+Krish NAik: And if you want the link, it is part of Notion.
+
+
+228
+00:26:15.564 --> 00:26:19.763
+Krish NAik: Alright, so I think, in the last class, I have already added that part.
+
+
+229
+00:26:20.234 --> 00:26:28.404
+Krish NAik: Okay, so if you look here, it was available. So if you just click on this link, so you can just open it here.
+
+
+230
+00:26:28.914 --> 00:26:31.744
+Krish NAik: Please try to open it from Notion, asâ€¦
+
+
+231
+00:26:31.844 --> 00:26:33.923
+Krish NAik: We have already shared the link.
+
+
+232
+00:26:41.714 --> 00:26:55.703
+Krish NAik: Alright, now this is your visualizer. So, simply here, the same algorithm is to start with individual characters as tokens, find the pair of adjacent tokens that appears most frequently in the text, merge this pair into a single new token.
+
+
+233
+00:26:55.844 --> 00:27:00.993
+Krish NAik: Add the new token to the vocabulary, repeat steps 2 and 4 until no more.
+
+
+234
+00:27:01.144 --> 00:27:03.404
+Krish NAik: Pairs appear more than once.
+
+
+235
+00:27:04.834 --> 00:27:08.214
+Krish NAik: Now, here, a simple example which has been taken.
+
+
+236
+00:27:08.384 --> 00:27:12.453
+Krish NAik: Okay, so now, simply you can choose multiple examples.
+
+
+237
+00:27:12.594 --> 00:27:15.024
+Krish NAik: So let's start with the Humpty Dumpty one.
+
+
+238
+00:27:15.464 --> 00:27:20.814
+Krish NAik: Okay, and here, simply you can click on Run Algorithm.
+
+
+239
+00:27:21.664 --> 00:27:27.194
+Krish NAik: So, let me justâ€¦ Click on this one, so it's already loaded right here.
+
+
+240
+00:27:27.454 --> 00:27:35.353
+Krish NAik: Now, step by step, when you look intoâ€¦ now, this is your final PL looks like, okay? So, if I try to do a complete reset.
+
+
+241
+00:27:36.644 --> 00:27:40.564
+Krish NAik: Just wait, let me just take another example.
+
+
+242
+00:27:41.554 --> 00:27:44.694
+Krish NAik: Alright, so based on that, it has been changed.
+
+
+243
+00:27:48.244 --> 00:27:52.874
+Krish NAik: Now, here in the first step, if you look.
+
+
+244
+00:27:53.574 --> 00:27:56.973
+Krish NAik: The most frequent pair. Now, remember.
+
+
+245
+00:27:57.084 --> 00:28:05.153
+Krish NAik: If, it's not necessary that every time it follows a sequence. So, it totally depends upon the most
+
+
+246
+00:28:05.474 --> 00:28:13.313
+Krish NAik: coming pair. So, don't think about, in our case, like, we started with LO. Okay, otherwise, OW is also fine.
+
+
+247
+00:28:13.964 --> 00:28:22.083
+Krish NAik: Okay, you can also start with OW. So, similarly, because if some pairs appear 3 times, 4 times, so you can pick any one.
+
+
+248
+00:28:24.114 --> 00:28:28.384
+Krish NAik: Perfect. Nowâ€¦ Let's start.
+
+
+249
+00:28:30.344 --> 00:28:49.634
+Krish NAik: Okay, so here, when you look into the entire, this particular, I can say, paragraph or this short text which has been broken, so the total vocabulary size, that is coming close to 47 tokens. So, first of all, now, these are the pairs which have been taken. So, what are the next pair available after the first one?
+
+
+250
+00:28:50.624 --> 00:29:02.433
+Krish NAik: Okay, so then the next pair, then the next pair, then the next pair. So similarly, so many which has been created. So similarly, you can also take your own example. So let's
+
+
+251
+00:29:02.774 --> 00:29:06.324
+Krish NAik: Check. Okay, and I will run the algorithm again.
+
+
+252
+00:29:07.364 --> 00:29:19.044
+Krish NAik: Now, this is directly loaded. So, single character, AB2 characters, ABC3 characters, so similarly. And then the merged version is represented with this particular yellow color.
+
+
+253
+00:29:20.904 --> 00:29:30.893
+Krish NAik: Now, initially, the most frequent, this is the pair that came, okay, and simply it has been merged, and now this is the representation with respect to the space which has been taken.
+
+
+254
+00:29:31.414 --> 00:29:36.043
+Krish NAik: Okay? Now, whenever you look here, now this is a space representation.
+
+
+255
+00:29:37.404 --> 00:29:49.044
+Krish NAik: Now, after the first, now this is frequent, 5 times it came, so yes, it began, so that's why the first merge which has been taken. Then, similarly, you can look into step-by-step, like, next.
+
+
+256
+00:29:49.154 --> 00:29:53.524
+Krish NAik: After this, what is theâ€¦ So here, M plus P,
+
+
+257
+00:29:53.794 --> 00:30:01.294
+Krish NAik: Then the next one which has been taken from here. Now this has been merged. Then again, next MP. Plus T. You can see.
+
+
+258
+00:30:02.484 --> 00:30:07.234
+Krish NAik: Now let's look the next one. Mtd plus y.
+
+
+259
+00:30:07.394 --> 00:30:10.994
+Krish NAik: Now this is the bear. Here also it came.
+
+
+260
+00:30:11.304 --> 00:30:13.124
+Krish NAik: In total, soâ€¦
+
+
+261
+00:30:14.144 --> 00:30:23.034
+Krish NAik: in total, 5 times. So, simply, step by step, we can look into, and finally, how this is getting built. Because if you look in the final shot.
+
+
+262
+00:30:23.684 --> 00:30:35.743
+Krish NAik: Step by step, we will try to understand, okay, out of this total number of years, because in our example, in the notes, we have taken only 3, but actually, when the sequence works, you can see how the vocabulary is getting built. Next.
+
+
+263
+00:30:39.414 --> 00:30:42.414
+Krish NAik: Okay, so step 18 in total.
+
+
+264
+00:30:45.114 --> 00:30:49.523
+Krish NAik: How many mergers happened? Simply, I can say that total step 26.
+
+
+265
+00:30:49.714 --> 00:30:56.414
+Krish NAik: Okay, total number of merges, finally, that you have. And based on that, the vocabulary that got built.
+
+
+266
+00:30:57.254 --> 00:31:04.504
+Krish NAik: and you can see few things. Humpty Dumpty, then again, with the space that came next, because this is one of the
+
+
+267
+00:31:04.564 --> 00:31:21.253
+Krish NAik: Niche are longer sequences which have been repeated multiple times. Okay, so here, Humpty Dumpty, here, Humpty Dumpty, here, Humpty. So the common words, yes, the final words that have been built up. So, similarly, please try to analyze the example here.
+
+
+268
+00:31:21.694 --> 00:31:25.793
+Krish NAik: Okay, and always remember, whenever you are looking, here.
+
+
+269
+00:31:26.514 --> 00:31:36.254
+Krish NAik: Okay, so go step by step, rather than completing all the steps, because step by step, you will always get okay. So first, this is the merge which has happened.
+
+
+270
+00:31:36.504 --> 00:31:40.984
+Krish NAik: Okay, after the merge, step by step, how the vocabulary is building.
+
+
+271
+00:31:41.344 --> 00:31:46.174
+Krish NAik: And then, after the first match has been done, then what are the next pairs available?
+
+
+272
+00:31:46.524 --> 00:31:58.113
+Krish NAik: The same thing that we have done in the notes, now here. Similarly, you can test with some other vocabulary. Okay, so tokenize with the current vocabulary. If you want to pass your custom one, then simply you can test.
+
+
+273
+00:31:59.354 --> 00:32:04.663
+Krish NAik: All right, now this is from Cornell University. I have created this, I have shared the link.
+
+
+274
+00:32:08.894 --> 00:32:17.584
+Krish NAik: And now, going forward, please do remember that this is the most widely used algorithm. Nowâ€¦
+
+
+275
+00:32:17.804 --> 00:32:21.454
+Krish NAik: Coming to the practical implementation, remember?
+
+
+276
+00:32:21.704 --> 00:32:30.304
+Krish NAik: The direct frameworks are available, so really you don't need to write it from scratch. If you want, you can do it. But you have, dedicated tick token.
+
+
+277
+00:32:30.714 --> 00:32:34.633
+Krish NAik: Alright, so I think I can open TechToken.
+
+
+278
+00:32:36.234 --> 00:32:39.214
+Krish NAik: No, this is the other one.
+
+
+279
+00:32:39.424 --> 00:32:41.624
+Krish NAik: to GitHub.
+
+
+280
+00:32:43.714 --> 00:32:47.083
+Krish NAik: You can see now this is from OpenAI.
+
+
+281
+00:32:50.264 --> 00:33:07.804
+Krish NAik: Okay, and you do get regular updates. This is the package. So, TIC token is a fast PPE tokenizer for our use in OpenAI models, so whenever you are working with OpenAI, I can say OpenAI models by default, so you can do the installation, like, PIP install TIC token.
+
+
+282
+00:33:07.864 --> 00:33:15.393
+Krish NAik: So, TikTok is 3 to 6x faster than a comparable open source tokenizer. Now, they have taken Hugging Face tokenizer.
+
+
+283
+00:33:16.234 --> 00:33:22.194
+Krish NAik: And they have dedicated cookbooks also later on, if you want to simply explore that.
+
+
+284
+00:33:24.374 --> 00:33:37.913
+Krish NAik: Now I think here they have different types of encodings. For example, the vocabulary that we told. So initially, like the GPT vocabulary, it was 50k, then they increased it to 100k.
+
+
+285
+00:33:37.914 --> 00:33:47.123
+Krish NAik: Then they increase it to 200 K. So if I open the PYPI page of this one, let me open the PYPI token.
+
+
+286
+00:33:54.034 --> 00:33:59.944
+Krish NAik: Very similar, just the GitHub README file are very similar in which has been rendered here.
+
+
+287
+00:34:00.494 --> 00:34:12.933
+Krish NAik: Now, it'sâ€¦ the setup is really, really easy, so that's why I think even you have the notebook in your Notion, please open it from the Notion directly, and we will try to execute a very similar implementation.
+
+
+288
+00:34:13.254 --> 00:34:19.363
+Krish NAik: Now, import tick token, get. So, first of all, you need to fetch what type of encodings are available.
+
+
+289
+00:34:19.594 --> 00:34:37.753
+Krish NAik: Okay, so the 50K encoding is also available now. This is one of the latest ones from them, which is where the vocabulary size that they have increased to 200K. Similarly, the other one was the 100K. So, whenever you are working, start with 50K, then if you feel that
+
+
+290
+00:34:37.754 --> 00:34:42.774
+Krish NAik: If you need to increase your vocabulary, if you are working with huge amount of text, then only
+
+
+291
+00:34:42.874 --> 00:34:46.923
+Krish NAik: If you're working with smalls, then generally you don't require the 200 gig version.
+
+
+292
+00:34:48.644 --> 00:34:56.253
+Krish NAik: So here, I think it was part of my notion. So let me just open this one.
+
+
+293
+00:34:57.204 --> 00:35:01.944
+Krish NAik: Please open the link and don't ask it in the chat, okay? It's available in your motion.
+
+
+294
+00:35:04.004 --> 00:35:19.623
+Krish NAik: Now, a direct implementation from OpenAI, but there are other multiple implementations of BPE also. So it's not necessary, but generally, if you're working with the OpenAI ecosystem, there are models, you are calling the API, then TikTok can
+
+
+295
+00:35:19.624 --> 00:35:26.083
+Krish NAik: is much more better as compared to some other tokenizer. The compatibility is much more better.
+
+
+296
+00:35:26.234 --> 00:35:29.854
+Krish NAik: But ifâ€¦ but you can always change it, remember that.
+
+
+297
+00:35:31.584 --> 00:35:38.353
+Krish NAik: So, first of all, here, let me connect it with a runtime, and let me just show you exactly how things works here.
+
+
+298
+00:35:39.164 --> 00:35:41.513
+Krish NAik: So let me just connect.
+
+
+299
+00:35:46.294 --> 00:35:48.653
+Krish NAik: Just type it, Praveen, from your end.
+
+
+300
+00:35:57.004 --> 00:35:59.924
+Krish NAik: Where do we use this concept?
+
+
+301
+00:36:00.744 --> 00:36:05.874
+Krish NAik: This is the first step, tokenization. Just wait.
+
+
+302
+00:36:06.204 --> 00:36:08.764
+Krish NAik: Now, only this got disconnected.
+
+
+303
+00:36:12.944 --> 00:36:16.263
+Krish NAik: Just with power fluctuation because of that.
+
+
+304
+00:36:16.404 --> 00:36:21.493
+Krish NAik: Now, whenever you will be making any call to the LLM,
+
+
+305
+00:36:22.274 --> 00:36:26.354
+Krish NAik: In those cases, like, tokenization is a compulsion.
+
+
+306
+00:36:27.494 --> 00:36:37.344
+Krish NAik: Okay, so always remember that whenever you are calling it, you need to be aware of that. So that's why one of the most widely used algorithms, I can say.
+
+
+307
+00:36:37.654 --> 00:36:41.994
+Krish NAik: Just wait, I need to just restructure the entireâ€¦
+
+
+308
+00:36:43.454 --> 00:36:45.694
+Krish NAik: So let me start sharing Poonam.
+
+
+309
+00:36:48.124 --> 00:36:53.744
+Krish NAik: Alright, now I'm connected with a runtime, so simply, first of all, let me install the package.
+
+
+310
+00:37:01.344 --> 00:37:14.813
+Krish NAik: This is used for tokenization, as the name is Tech Token, so this is a tokenization package. And very specifically for which algorithm? Byte-bearing. Byte-bearing coding algorithm. Okay, so the one which we have discussed.
+
+
+311
+00:37:15.944 --> 00:37:21.613
+Krish NAik: Alright. Now, let me just import. The installation is pretty much fast.
+
+
+312
+00:37:23.544 --> 00:37:35.943
+Krish NAik: Alright. Now, this is the part where I've just done the initialization tick token dot get encoding. So here, Gbt to encoding. There are multiple types of encoding here. So as you look into Github.
+
+
+313
+00:37:36.344 --> 00:37:42.763
+Krish NAik: What were the other? One was the 100K version, one was the 200K version. So you can simply test it.
+
+
+314
+00:37:42.984 --> 00:37:46.483
+Krish NAik: Now, here, I have taken a simple piece of text.
+
+
+315
+00:37:48.004 --> 00:38:05.884
+Krish NAik: Okay? I love playing. Please check the notes, Raja, already I have written. You are asking that again and again. Okay? In the notes. Text, I love playing football. Now, directly, I'm calling this m.encode text, and now let me just look into the tokens and the token IDs in the presentation.
+
+
+316
+00:38:07.874 --> 00:38:20.443
+Krish NAik: All right, now, probably this was part of the vocabulary, because here the vocabulary is close to 50K that we do have, so simply you can see right now. Now, these are the actual numbers which are passed.
+
+
+317
+00:38:20.754 --> 00:38:21.874
+Krish NAik: Too deep?
+
+
+318
+00:38:22.104 --> 00:38:24.154
+Krish NAik: Where you are passing these numbers?
+
+
+319
+00:38:26.164 --> 00:38:29.634
+Krish NAik: Because really, we don't share characters with the LLM.
+
+
+320
+00:38:31.934 --> 00:38:39.373
+Krish NAik: Without these numbers, the LLMs are blind. With help of the tokenization, you actually help the LLM to see exactly.
+
+
+321
+00:38:39.834 --> 00:38:44.143
+Krish NAik: What you are sending, so these are basically that visual information.
+
+
+322
+00:38:44.254 --> 00:38:52.033
+Krish NAik: Always remember when I say visual, literally don't take images here because through this information only the LLM tries to understand.
+
+
+323
+00:38:53.774 --> 00:38:59.724
+Krish NAik: All right, now, this is one representation. So, similarly, here also.
+
+
+324
+00:38:59.844 --> 00:39:08.824
+Krish NAik: Now, this is simple word-to-word mapping with respect to the token that you have and the token ID. So, token, and then the token ID representation.
+
+
+325
+00:39:09.724 --> 00:39:16.964
+Krish NAik: Now let's take words here and let's try to apply a very similar implementation.
+
+
+326
+00:39:17.084 --> 00:39:35.394
+Krish NAik: Now, here we have taken, like, words, please, okay? Clear, playfulness, unbelievable, unhappiness. Few common words, so simply here, for words and words, tokenizers, simply, I've taken the encoding operation, and let's look into the token strings exactly, how.
+
+
+327
+00:39:35.964 --> 00:39:53.324
+Krish NAik: Play, play. So, probably this was part of the entire vocabulary. Player, this was also probably part of the vocabulary. Now, we can see, this has been broken. Playfulness, no, probably this was not part of the vocabulary. So, simply, it has been broken into two words.
+
+
+328
+00:39:53.394 --> 00:39:58.313
+Krish NAik: This isâ€¦ that's why this is referred as the sub-word tokenization strategy.
+
+
+329
+00:39:59.004 --> 00:40:09.284
+Krish NAik: So it isâ€¦ always remember, it is not necessary that everything needs to be part of the vocabulary. But using your vocabulary, can you build those words? That is the idea.
+
+
+330
+00:40:09.834 --> 00:40:14.713
+Krish NAik: Now here, unbelievable, can you see that unbelievable has been broken into how many parts?
+
+
+331
+00:40:16.444 --> 00:40:21.004
+Krish NAik: Similarly, unhappiness, if we look into An, H, and then happiness.
+
+
+332
+00:40:21.114 --> 00:40:31.944
+Krish NAik: In this particular case. Now, this is how it works. So, similarly, if you change the tokenization scheme, so similarly, the subword tokenization can be different.
+
+
+333
+00:40:36.534 --> 00:40:41.933
+Krish NAik: IDs are generating randomly, no, no. That is part of the vocab initialization.
+
+
+334
+00:40:42.834 --> 00:40:47.814
+Krish NAik: All right, now let's take a random word because these are common English words you know already.
+
+
+335
+00:40:48.014 --> 00:40:56.594
+Krish NAik: Okay, now this time what we have taken, we have taken a custom one and let's see whether it can do or it can apply that same technique.
+
+
+336
+00:40:58.074 --> 00:41:14.653
+Krish NAik: The idea is that if it looks into something out of the vocabulary, then also it can handle. And as you can see here, ChatGPT, then we have written tokenization XYZ. This is a complete word that we are treating. The idea is that, can it handle it?
+
+
+337
+00:41:16.984 --> 00:41:33.964
+Krish NAik: Now, when you look here, the first part, okay, chat has been broken, then probably g as a separate character, pt, these two are like one of the pairs, then token. Yes, this makes sense. Probably the word token in the vocabulary with other words, yes.
+
+
+338
+00:41:34.034 --> 00:41:39.504
+Krish NAik: Then IHSHA now, yes, this is one important, because this can beâ€¦
+
+
+339
+00:41:39.794 --> 00:41:48.493
+Krish NAik: Combined with, like, naturalization, any type of other words are there, globalization, so many. So, yes, that is part of the vocabulary.
+
+
+340
+00:41:48.724 --> 00:41:50.664
+Krish NAik: Then you have XY.
+
+
+341
+00:41:51.034 --> 00:41:56.004
+Krish NAik: So any simple example with respect to XY words that you can think about.
+
+
+342
+00:41:56.264 --> 00:42:03.153
+Krish NAik: Probably, like, a Foxy, something like that. Okay, and then you have the Z version only, that
+
+
+343
+00:42:03.274 --> 00:42:22.333
+Krish NAik: which is left out. So probably, that's why these are referred as somewhat tokenization. It is not necessary that you take the complete word. You might broke it into multiple parts, and then send it to the LLM, if something. Because in real world, it is not necessary that everything that follows English language properly.
+
+
+344
+00:42:22.504 --> 00:42:30.263
+Krish NAik: Probably two, three words have been combined together. Naturally, it doesn't make sense, but your tokenization needs to handle them.
+
+
+345
+00:42:31.614 --> 00:42:36.063
+Krish NAik: Okay? If it doesn't handle, so simply then it will throw the error up.
+
+
+346
+00:42:37.324 --> 00:42:40.684
+Krish NAik: How many of you remember what will be the error? OOV.
+
+
+347
+00:42:40.834 --> 00:42:51.874
+Krish NAik: out of vocabulary, and generally, in that case, one token which will be allocated, which is the UNK, the unknown token for that particular
+
+
+348
+00:42:52.344 --> 00:42:58.154
+Krish NAik: Okay, now these things already, we have done it in our practicals. So that's why I'm showing you the representation.
+
+
+349
+00:42:58.334 --> 00:43:10.873
+Krish NAik: And going forward, remember, like, you will be using TikTok. It's not like you will never use it. Even in your Gen. I. Components one, we'll be calling LLMs. In few of the cases, we will do it.
+
+
+350
+00:43:13.734 --> 00:43:28.023
+Krish NAik: So, simply, I have already showed you the interactive work. Okay, so simply from there, try to, play with that, take 5 minutes, and then finally, we will start with the next part, which is the live chat part.
+
+
+351
+00:43:28.714 --> 00:43:42.453
+Krish NAik: Four words in one token? Yes, it can be. Not necessary. If the word is completely out of the vocabulary, the idea is to handle it. Now, how to handle it? We'll be looking into the subwords from the vocab.
+
+
+352
+00:43:43.204 --> 00:43:52.414
+Krish NAik: So you can always look into any type of config file, the tokenizer config, just to show you and give you an idea. Let's open Hugging Face.
+
+
+353
+00:43:53.784 --> 00:43:57.114
+Krish NAik: modelsâ€¦ No.
+
+
+354
+00:43:57.494 --> 00:44:03.403
+Krish NAik: You can always open the tokenizer config.json. Let me write here GPT2 for now.
+
+
+355
+00:44:04.194 --> 00:44:09.424
+Krish NAik: Okay, this is from OpenAI, open source. Go to files and versions.
+
+
+356
+00:44:11.184 --> 00:44:20.584
+Krish NAik: Can you see tokenizer.json, vocab.json? These are the files, so probablyâ€¦ Check the RAW version instead.
+
+
+357
+00:44:24.504 --> 00:44:28.544
+Krish NAik: Can you see every word like cat has been represented?
+
+
+358
+00:44:28.674 --> 00:44:30.943
+Krish NAik: This one with a certain number.
+
+
+359
+00:44:31.604 --> 00:44:40.843
+Krish NAik: so many types of representation for every word that you will be having that token ID. So this ID comes from the vocabulary, so this is not random.
+
+
+360
+00:44:41.344 --> 00:44:46.564
+Krish NAik: Okay? I hope this makes sense to everyone. That's why I showed you the raw file.
+
+
+361
+00:44:50.134 --> 00:45:02.054
+Krish NAik: You can simply open some other models, but always remember that if you try to open other models, just be sure that, whether it's an encoder model, decoder model, or a sequence-to-sequence model.
+
+
+362
+00:45:02.394 --> 00:45:12.264
+Krish NAik: Because for BERT, BP is not a very similar algorithm. The other one is that word piece is being applied. That is also a somewhat tokenization strategy.
+
+
+363
+00:45:12.694 --> 00:45:20.383
+Krish NAik: Now, for T5, there is a direct library, just like I'm just showing you. Sentence phase, get out of future search for that.
+
+
+364
+00:45:20.734 --> 00:45:26.573
+Krish NAik: Becauseâ€¦ No, this is not a sentence.
+
+
+365
+00:45:27.464 --> 00:45:28.334
+Krish NAik: No.
+
+
+366
+00:45:28.464 --> 00:45:31.253
+Krish NAik: SEM Sentence Peace.
+
+
+367
+00:45:34.024 --> 00:45:43.463
+Krish NAik: You can see directly. This is now from Google. So everybody has their own, and this is widely used with respect to encoded decoder models.
+
+
+368
+00:45:44.614 --> 00:45:53.983
+Krish NAik: one of the popular choices. So, you can see, using this library also, you can implement byte pair encoding. It has been attached here also, the support for byte pair encoding.
+
+
+369
+00:45:54.154 --> 00:45:56.224
+Krish NAik: But, TikTok is faster.
+
+
+370
+00:45:56.644 --> 00:46:11.903
+Krish NAik: as compared to this particular version. A very similar implementation which has been taken now, Y, sentence-based. Back in 2022, 2023, this was used a lot, but after that, it has been changed. You can see T5-based models.
+
+
+371
+00:46:14.874 --> 00:46:21.203
+Krish NAik: This is the same one, practically, which you have done. Then you have BP-based models. For example, with Gemma 3.
+
+
+372
+00:46:21.784 --> 00:46:35.773
+Krish NAik: Okay, now another decoder specific. So from there we know that. Always remember that whenever you look into decoder based algorithms, usually BP is the most common algorithm that we do. So similarly there are many, many other like this.
+
+
+373
+00:46:35.774 --> 00:46:43.273
+Krish NAik: I'm just showing you the major ones, but you can always look into others. Some custom implementations also have been done.
+
+
+374
+00:46:43.814 --> 00:46:54.473
+Krish NAik: Because in Rust it's much more better. So sometimes we do use Hugging Face also use right now they have updated it, they use Rust.
+
+
+375
+00:46:58.494 --> 00:47:02.174
+Krish NAik: Alright, now I think it goes first one.
+
+
+376
+00:47:04.144 --> 00:47:08.263
+Krish NAik: Now, the next step is project setup, I think.
+
+
+377
+00:47:08.904 --> 00:47:13.864
+Krish NAik: Already, this is the one that we have used in UTS.
+
+
+378
+00:47:14.054 --> 00:47:21.804
+Krish NAik: Pretty much the same setup, that you can do it. Now, how many of you have worked with UV? I thinkâ€¦ please let me know in the chat.
+
+
+379
+00:47:23.504 --> 00:47:25.374
+Krish NAik: Please let me know in the chat.
+
+
+380
+00:47:27.154 --> 00:47:30.844
+Krish NAik: How many RPO have worked with UV? Everybody is there?
+
+
+381
+00:47:33.334 --> 00:47:35.254
+Krish NAik: You can apply both versions.
+
+
+382
+00:47:35.444 --> 00:47:36.684
+Krish NAik: Pardon.
+
+
+383
+00:47:41.074 --> 00:47:52.954
+Krish NAik: Yes, everybody has used UV? Fine, great then. If you have not used, please have a look. UV is the most common, you can say, because going forward, I'll be sharing everything through UV.
+
+
+384
+00:47:53.364 --> 00:47:58.143
+Krish NAik: If you don't know about that, please, at a later on, please do have a check.
+
+
+385
+00:47:58.824 --> 00:47:59.844
+Krish NAik: On that.
+
+
+386
+00:48:00.114 --> 00:48:04.233
+Krish NAik: Because I'm not here to teach simple ecosystems.
+
+
+387
+00:48:04.784 --> 00:48:08.674
+Krish NAik: Now, these have been a common standard for more than 1.5 years.
+
+
+388
+00:48:09.294 --> 00:48:10.683
+Krish NAik: All right, now,
+
+
+389
+00:48:10.874 --> 00:48:19.633
+Krish NAik: The first step, please clone it and set up your environment, because I think everybody has learned Python, and please have a check. I am sharing this one.
+
+
+390
+00:48:19.964 --> 00:48:21.283
+Krish NAik: Good. So.
+
+
+391
+00:48:21.914 --> 00:48:27.823
+Krish NAik: Partha is telling, please teach. There are so many things. The idea is that as a developer, you need to adopt it.
+
+
+392
+00:48:28.244 --> 00:48:33.424
+Krish NAik: Everything is not possible from my end. The idea is sharing information. Later on, please do it.
+
+
+393
+00:48:37.994 --> 00:48:43.293
+Krish NAik: And, this is the report that we'll be working with.
+
+
+394
+00:48:45.814 --> 00:48:54.313
+Krish NAik: Okay, Parv already told Mohanal already taught about that. Then great. Nothing to worry about. If you already know about that, please set up your repo.
+
+
+395
+00:48:54.514 --> 00:48:57.344
+Krish NAik: Okay, so I think now I've alsoâ€¦
+
+
+396
+00:48:57.624 --> 00:49:01.704
+Krish NAik: Going to open my repo.
+
+
+397
+00:49:04.734 --> 00:49:05.564
+Krish NAik: Hold.
+
+
+398
+00:49:07.554 --> 00:49:10.844
+Krish NAik: So please take a clone of that, and please do a local setup.
+
+
+399
+00:49:11.334 --> 00:49:19.233
+Krish NAik: I have already shared everything. Otherwise you can go through the readme file and step by step you can do the setup. Take five minutes, complete the setup.
+
+
+400
+00:49:21.454 --> 00:49:39.473
+Krish NAik: All right, so in the meantime, I'll be just back into, okay? So please do the setup. If anybody is any facing any problems, let me know, because my setups are generally Mac-based. Okay, so probably in Windows, you might get some error, so just take your time, do the setup, and then tell me in chat.
+
+
+401
+00:50:39.584 --> 00:50:44.463
+Krish NAik: Alright guys, please let me know with the setup, you guys are done or not.
+
+
+402
+00:50:45.644 --> 00:50:57.474
+Krish NAik: If we had installed Privilege Rule, no, no, no, if you have already installed it, it is not necessary to install also, just like, yeah. I think if I have shared requirement.txt, or which one that I have shared just with you.
+
+
+403
+00:51:00.454 --> 00:51:05.293
+Krish NAik: Yes, I do have shared requirement.txt, so I think anybody can do it.
+
+
+404
+00:51:05.424 --> 00:51:09.424
+Krish NAik: There is no PyProject.2ML file here, so simply you can do the setup.
+
+
+405
+00:51:10.084 --> 00:51:12.284
+Krish NAik: This is pretty much common standard.
+
+
+406
+00:51:22.134 --> 00:51:26.444
+Krish NAik: I hope everybody knows how to doâ€¦ do the installation.
+
+
+407
+00:51:27.054 --> 00:51:28.074
+Krish NAik: Yes?
+
+
+408
+00:51:28.374 --> 00:51:39.364
+Krish NAik: simple steps that we do follow. Create a virtual environment, activate it, install your packages, and after that, simply open the Jukta notebook.
+
+
+409
+00:51:39.824 --> 00:51:44.714
+Krish NAik: So you can use any ID cursor, Devin, visual code.
+
+
+410
+00:51:45.104 --> 00:51:50.704
+Krish NAik: Okay, code or anything. Users, any ideas will be starting with theâ€¦
+
+
+411
+00:51:51.574 --> 00:51:58.763
+Krish NAik: one of the major frameworks. So, just do the installation, and then we will start with the next one.
+
+
+412
+00:52:04.154 --> 00:52:05.404
+Krish NAik: That's right.
+
+
+413
+00:52:05.624 --> 00:52:09.164
+Krish NAik: Take two minutes and then please complete that one.
+
+
+414
+00:52:12.134 --> 00:52:16.594
+Krish NAik: Let me open my notes and write back an okay one.
+
+
+415
+00:52:18.344 --> 00:52:21.644
+Krish NAik: You can use cloud also, Diggujaj, I have no issue with them.
+
+
+416
+00:52:23.694 --> 00:52:27.593
+Krish NAik: You can use local also, whichever way, because I have no issue.
+
+
+417
+00:53:07.824 --> 00:53:11.764
+Krish NAik: Once that is done, please let me know how many people are here. Please do it.
+
+
+418
+00:53:13.094 --> 00:53:16.754
+Krish NAik: Yes, you don't need UV.
+
+
+419
+00:53:16.884 --> 00:53:20.443
+Krish NAik: I've just told you, later on, if you have never used it.
+
+
+420
+00:53:20.644 --> 00:53:22.384
+Krish NAik: In that particular piece.
+
+
+421
+00:53:47.944 --> 00:53:53.313
+Krish NAik: Alright, fine, I will add it, in yourâ€¦ just waitâ€¦
+
+
+422
+00:53:53.524 --> 00:53:57.583
+Krish NAik: I will add it at Doshan. Fine, just give me one minute.
+
+
+423
+00:54:01.694 --> 00:54:05.243
+Krish NAik: Where's today's date? This is 10th October.
+
+
+424
+00:54:21.664 --> 00:54:23.694
+Krish NAik: I'm adding the page there.
+
+
+425
+00:54:46.344 --> 00:54:49.993
+Krish NAik: I've added it in Langchain, you can check 10th October.
+
+
+426
+00:54:51.674 --> 00:54:54.973
+Krish NAik: Whoever wants it from Notion, please take it from Notion.
+
+
+427
+00:54:56.564 --> 00:55:00.943
+Krish NAik: I'm not on the formatting or anything like that, but, simply you can take that.
+
+
+428
+00:55:02.314 --> 00:55:05.374
+Krish NAik: Alright, so here, sorry, I didn'tâ€¦
+
+
+429
+00:55:05.504 --> 00:55:10.504
+Krish NAik: Yes, please proceed ahead with the installation and the thing that I have told you.
+
+
+430
+00:55:10.794 --> 00:55:17.464
+Krish NAik: Sajesh, done, got it, alright. We have to clone our report? Yes, always please do clone the report.
+
+
+431
+00:55:29.134 --> 00:55:33.523
+Krish NAik: No. Local, local. Everything what I'm telling, local.
+
+
+432
+00:55:34.064 --> 00:55:39.744
+Krish NAik: The idea is. You can do a cloud setup if you're working with cloud agents, totally fine.
+
+
+433
+00:55:40.334 --> 00:55:42.253
+Krish NAik: Whether with culture.
+
+
+434
+00:55:42.604 --> 00:55:44.244
+Krish NAik: I have no issues with that.
+
+
+435
+00:55:44.684 --> 00:55:46.314
+Krish NAik: But the idea is local.
+
+
+436
+00:55:57.844 --> 00:56:01.874
+Krish NAik: Done with the setup, everybody, or should I wait more? Please let me know.
+
+
+437
+00:56:04.974 --> 00:56:10.744
+Krish NAik: Should I wait, or should I start with theâ€¦ Made it through.
+
+
+438
+00:56:11.424 --> 00:56:16.744
+Krish NAik: Let me know at least 5 more minutes, 5 more minutes, 5 more minutes.
+
+
+439
+00:56:18.584 --> 00:56:21.273
+Krish NAik: Okay, a few people are telling.
+
+
+440
+00:56:23.004 --> 00:56:27.764
+Krish NAik: Alright, few people are done. Okay, let's wait for others. Okay, I'm not in a hurry.
+
+
+441
+00:56:30.614 --> 00:56:45.514
+Krish NAik: Just wait, then I'll be back into. Please complete it within five, then we will start. We need to clone EACS. That is the idea. Otherwise, what is the meaning of setup? You can clone in VS Code, Cursor, Devin, anywhere. Just do it.
+
+
+442
+00:56:45.624 --> 00:56:47.023
+Krish NAik: That is the idea.
+
+
+443
+00:56:47.304 --> 00:56:53.173
+Krish NAik: Clone it, I have shared the requirements, install it, that's the only part. Other than that, there is nothing else.
+
+
+444
+00:56:58.974 --> 00:57:03.064
+Krish NAik: And then we will start with the main,
+
+
+445
+00:57:04.684 --> 00:57:07.784
+Krish NAik: And then you have the core frameworks part also.
+
+
+446
+00:57:25.184 --> 00:57:30.063
+Krish NAik: Because nobody has told me that they got any error, that's why I got surprised.
+
+
+447
+00:57:30.304 --> 00:57:35.603
+Krish NAik: Okay, please, let me know, because it can be this scenario.
+
+
+448
+00:57:48.154 --> 00:57:52.993
+Krish NAik: Gemini and OpenAITs, yes, don't worry about that. We'll be talking about those things.
+
+
+449
+00:57:55.904 --> 00:57:58.003
+Krish NAik: Yeah, Prabhu, let's wait for others.
+
+
+450
+00:57:58.184 --> 00:58:01.114
+Krish NAik: This is the first time they are doing it.
+
+
+451
+00:58:13.224 --> 00:58:20.673
+Krish NAik: Dhaval is getting one error, just check for which package that you are getting, and probably you can comment that package for now.
+
+
+452
+00:58:22.324 --> 00:58:25.314
+Krish NAik: So, for less telling, I'm doing the installation fight.
+
+
+453
+00:59:06.814 --> 00:59:09.844
+Krish NAik: There is no installation file, Amit.
+
+
+454
+00:59:10.164 --> 00:59:12.484
+Krish NAik: It's only the repo that we do in.
+
+
+455
+00:59:21.474 --> 00:59:24.754
+Krish NAik: Yes, three more minutes, and then we will start with the income.
+
+
+456
+00:59:46.634 --> 00:59:52.584
+Krish NAik: Requirement installation is completed, Dwara, alright, fine. Then, fine. That's the only part.
+
+
+457
+00:59:52.744 --> 00:59:56.784
+Krish NAik: We are using collab, no, we cannot go the same.
+
+
+458
+00:59:56.944 --> 01:00:03.033
+Krish NAik: Everything is not done in Colab. Colab only I prefer when I need GPUs. Other than that.
+
+
+459
+01:00:06.154 --> 01:00:14.414
+Krish NAik: Then you can get the GitHub repo from Notion Naveen. If you have joined late, we are just starting with the intro part now.
+
+
+460
+01:00:14.834 --> 01:00:25.594
+Krish NAik: of Genia. Okay, so you can open the 10th October in Notion, and you can just take a clone of that. I asked everybody to take a clone, and do the installation. Create the virtual environment.
+
+
+461
+01:00:26.614 --> 01:00:29.004
+Krish NAik: And just install the packages.
+
+
+462
+01:00:30.484 --> 01:00:33.153
+Krish NAik: And then we will start in 3 minutes.
+
+
+463
+01:00:38.924 --> 01:00:48.473
+Krish NAik: Other than, Dhaval got error, anybody else, whoever has received the error, because later on then, probably at the end of the session, I have to look into that.
+
+
+464
+01:00:53.324 --> 01:00:55.774
+Krish NAik: This is your system error saffullah.
+
+
+465
+01:00:56.834 --> 01:01:01.874
+Krish NAik: This is your OS error that you are getting no such file or directory. Please have a check.
+
+
+466
+01:01:04.154 --> 01:01:07.904
+Krish NAik: Raj, can you please help me with Notion? I am joining afterâ€¦
+
+
+467
+01:01:08.514 --> 01:01:13.374
+Krish NAik: Two months, okay, then perhaps if you're joining after two months, then you might need the link.
+
+
+468
+01:01:14.764 --> 01:01:18.634
+Krish NAik: to Notion. Just wait, I'm sharing the Notion link in the chat.
+
+
+469
+01:01:23.364 --> 01:01:25.253
+Krish NAik: And bookmark this link.
+
+
+470
+01:01:32.494 --> 01:01:43.153
+Krish NAik: Are you guys getting captions in the video? Please let me know that, because I think in Zoom, we have enabled it for every session.
+
+
+471
+01:01:43.784 --> 01:01:49.784
+Krish NAik: So, are you gettingâ€¦ Because few foreign guys from Vietnam.
+
+
+472
+01:01:50.034 --> 01:01:56.293
+Krish NAik: Then Indonesia, they told that they are not comfortable with our actions, that's why.
+
+
+473
+01:01:58.154 --> 01:02:03.674
+Krish NAik: Okay, yes, you are getting the options. Fine. I think that option will be from your end, Pulkit.
+
+
+474
+01:02:03.954 --> 01:02:07.793
+Krish NAik: And just be sure your Zoom is not outdated.
+
+
+475
+01:02:15.203 --> 01:02:19.634
+Krish NAik: Only for foreigners, basically people who are living.
+
+
+476
+01:02:20.344 --> 01:02:24.353
+Krish NAik: I'm not getting our accent for them only. We have enabled the feature.
+
+
+477
+01:02:30.323 --> 01:02:42.924
+Krish NAik: Alright, fine. I think we are good to start. I think the core setup has been done. Should we justâ€¦ you can skip it for now, but actually gonna practically execute the notebooks, okay?
+
+
+478
+01:02:43.304 --> 01:02:49.943
+Krish NAik: That is the fundamental idea. Because I'll be working majorly with OpenAI API keys.
+
+
+479
+01:02:50.033 --> 01:03:05.483
+Krish NAik: But, the idea is how to change the API key, you should know, because really, I don't know. You might work with Grok, you might work with Gen AI, but, like, probably I'll be working with OpenAI a lot, and for OpenAI, you need to purchase the credit.
+
+
+480
+01:03:05.993 --> 01:03:10.333
+Krish NAik: So, based on that, I'll be telling you the setup for that also.
+
+
+481
+01:03:11.283 --> 01:03:15.954
+Krish NAik: All right, I think we are good to start with the intro. Yes or no, please tell me.
+
+
+482
+01:03:16.783 --> 01:03:31.393
+Krish NAik: It is still downloading packages, yes, I think there will be a lot of packages, because so many notebooks are there, based on that, because majorly there are 30-40 packages which areâ€¦ now those 30-40 packages have requirements of other packages, that's why they are getting used.
+
+
+483
+01:03:37.274 --> 01:03:39.383
+Krish NAik: Fine, let's start with the bean.
+
+
+484
+01:04:00.174 --> 01:04:03.633
+Krish NAik: Okay, Gen AI or generative AI, so simply.
+
+
+485
+01:04:03.794 --> 01:04:20.683
+Krish NAik: Now, this is a branch of AI, and very specifically evolved with respect to DL-based. So, deep learning is the core fundamental thing. Okay, so the branch of AI, the idea is generative. It means that you will be creating new content, always.
+
+
+486
+01:04:21.124 --> 01:04:22.934
+Krish NAik: So, creatingâ€¦
+
+
+487
+01:04:27.634 --> 01:04:30.523
+Krish NAik: New content. And content can be based on?
+
+
+488
+01:04:32.054 --> 01:04:33.704
+Krish NAik: It can be text.
+
+
+489
+01:04:36.034 --> 01:04:46.974
+Krish NAik: Then, it can be images, It can be audio, It can be video.
+
+
+490
+01:04:49.704 --> 01:04:52.114
+Krish NAik: Yes, it can be code.
+
+
+491
+01:04:53.844 --> 01:04:57.833
+Krish NAik: Any other thing which is coming in your mind, you can let me know in the chat.
+
+
+492
+01:04:59.854 --> 01:05:03.254
+Krish NAik: Saurabh Gargarwal is telling custom. What is custom?
+
+
+493
+01:05:03.554 --> 01:05:06.743
+Krish NAik: What do you mean by custom? After that, you have written a question mark.
+
+
+494
+01:05:07.034 --> 01:05:10.693
+Krish NAik: Pictures and images are same, I hope everybody understand that.
+
+
+495
+01:05:12.944 --> 01:05:19.473
+Krish NAik: Okay, so now these are the major type of content, creative or that's why generating.
+
+
+496
+01:05:23.844 --> 01:05:27.514
+Krish NAik: Now, this is the main idea, and majorly, remember that
+
+
+497
+01:05:27.944 --> 01:05:35.423
+Krish NAik: The core fundamental always lies with respect to deep learning. So it's always preferred to have that deep learning background.
+
+
+498
+01:05:35.874 --> 01:05:43.923
+Krish NAik: Okay, because here, directly, we'll be dealing with these type of tasks, and behind the scenes, deep learning is being used.
+
+
+499
+01:05:44.144 --> 01:05:55.514
+Krish NAik: Okay, now, here also, just like machine learning, just like deep learning, you have two main stages, okay? So if I try to break into two main stages.
+
+
+500
+01:05:56.674 --> 01:05:58.774
+Krish NAik: At some point of time.
+
+
+501
+01:05:59.154 --> 01:06:04.244
+Krish NAik: The training is required, okay, and then you have the inferencing.
+
+
+502
+01:06:06.724 --> 01:06:11.024
+Krish NAik: Okay, inferencing or prediction in simple terms that we say.
+
+
+503
+01:06:12.354 --> 01:06:20.813
+Krish NAik: Now, the question comes, sometimes, see, you might have trained, or somebody might have already trained it for you, but somebody will do it.
+
+
+504
+01:06:21.884 --> 01:06:25.984
+Krish NAik: So just like your machine learning, here also you need training data.
+
+
+505
+01:06:26.304 --> 01:06:29.773
+Krish NAik: Very, very important. Without training data, you cannot do anything.
+
+
+506
+01:06:31.834 --> 01:06:42.454
+Krish NAik: Okay? Now for, whenever you are working with OpenAI models, it means that they have trained it. The model training has been provided by them. You don't need to do anything.
+
+
+507
+01:06:46.554 --> 01:06:48.614
+Krish NAik: And once the training is done.
+
+
+508
+01:06:48.824 --> 01:06:54.314
+Krish NAik: You will be having your trained model. Now this model can be provided.
+
+
+509
+01:06:55.574 --> 01:06:57.884
+Krish NAik: Now, this can be a custom.
+
+
+510
+01:06:58.704 --> 01:06:59.854
+Krish NAik: Model.
+
+
+511
+01:07:00.504 --> 01:07:10.744
+Krish NAik: Slashâ€¦ provided Because so many providers are there, what are the most major common model providers?
+
+
+512
+01:07:13.694 --> 01:07:30.384
+Krish NAik: Yes, I think we'll be talking about that, because text-based models are there, then you have multimodals, okay? Now, this is a common plot. Always remember, you might be building your own custom models, or you might be using somebody else's models who have already provided it.
+
+
+513
+01:07:30.434 --> 01:07:41.873
+Krish NAik: And going here, the idea is that you will be always working with some type of prompts, user prompt. So exactly what is your requirement, that you will be passing it in the prompt.
+
+
+514
+01:07:43.104 --> 01:07:46.573
+Krish NAik: The idea is that the desired results.
+
+
+515
+01:07:46.704 --> 01:07:59.244
+Krish NAik: To get your desired results, you need to pass some type of desired input. That desired input, we are referring it as the prompt. Now, you will be passing the prompt where? To the trained model.
+
+
+516
+01:08:02.354 --> 01:08:06.974
+Krish NAik: And from the trained model, you'll be getting your generated output.
+
+
+517
+01:08:14.304 --> 01:08:25.174
+Krish NAik: So this will be your common flow. Now let's stop with respect to the types in Genai, the types of data, the types of generation that we do work with.
+
+
+518
+01:08:26.764 --> 01:08:33.424
+Krish NAik: The first type is the most common one, and you will be using The most.
+
+
+519
+01:08:33.874 --> 01:08:36.353
+Krish NAik: which is text generation.
+
+
+520
+01:08:56.824 --> 01:09:02.094
+Krish NAik: Now, in text generation, the simplest example I think everybody works with.
+
+
+521
+01:09:02.564 --> 01:09:10.483
+Krish NAik: ChatGPT. ChatGPT uses GPT-based models. So, the family, when I say GPT, is one of the families.
+
+
+522
+01:09:11.664 --> 01:09:12.364
+Krish NAik: Andâ€¦
+
+
+523
+01:09:13.074 --> 01:09:21.054
+Krish NAik: In OpenAI, this GPT family has multiple models, so that's why. Now, in the next step, you have Anthropic.
+
+
+524
+01:09:23.064 --> 01:09:32.643
+Krish NAik: The Claude family, where you have Haiku, where you have Sonnet, where you have Opus, Fable, those type of models, yes?
+
+
+525
+01:09:33.194 --> 01:09:34.924
+Krish NAik: The most common ones?
+
+
+526
+01:09:37.474 --> 01:09:41.504
+Krish NAik: Any other family that you know, Mistral is another family.
+
+
+527
+01:09:41.634 --> 01:09:54.884
+Krish NAik: You can let me know in the chat, because really the families are huge. Then you have the Quen family, little bit about the Chinese families. Okay, from China, then you have the DeepSick.
+
+
+528
+01:10:00.774 --> 01:10:03.874
+Krish NAik: Then you have common models like Kimi.
+
+
+529
+01:10:04.484 --> 01:10:06.474
+Krish NAik: Gimme family is also good.
+
+
+530
+01:10:06.884 --> 01:10:08.854
+Krish NAik: Yes, Grok.
+
+
+531
+01:10:09.054 --> 01:10:11.544
+Krish NAik: From SpaceX X.
+
+
+532
+01:10:13.464 --> 01:10:15.344
+Krish NAik: This one'sâ€¦
+
+
+533
+01:10:22.264 --> 01:10:26.923
+Krish NAik: Other than Grok, Gemini, the Google ones.
+
+
+534
+01:10:32.344 --> 01:10:34.744
+Krish NAik: Okay, Lama from Meta.
+
+
+535
+01:10:41.104 --> 01:10:45.293
+Krish NAik: Copilot, no, no, no. Copilot provides you with those models.
+
+
+536
+01:10:45.444 --> 01:10:54.283
+Krish NAik: NVIDIA family, Nemotron, and others are there, okay? NVIDIA has also some dedicated models. Client, no. Client is a coding agent.
+
+
+537
+01:10:56.224 --> 01:11:06.694
+Krish NAik: Perfect City. Yes, Perfect City is a provider. Much more I can say. Yes. GLM from zifu.ai z.ai which we call it.
+
+
+538
+01:11:07.234 --> 01:11:15.753
+Krish NAik: Then you have, like, so many options are there. You have Minimax, Really, really good.
+
+
+539
+01:11:18.364 --> 01:11:31.103
+Krish NAik: All right, now here I have written text generation, but going forward, like yes, image models are also there from these families. Okay, so when I say about image generation in the next step.
+
+
+540
+01:11:31.614 --> 01:11:38.404
+Krish NAik: Okay, so in this case, you have to look for LLMs having multimodal support.
+
+
+541
+01:11:42.694 --> 01:11:47.014
+Krish NAik: Or basically, visualâ€¦ Support.
+
+
+542
+01:11:49.844 --> 01:11:56.853
+Krish NAik: Now, audio also, when I refer, those are also referred as multimodals. So, here, audio also, I will mention.
+
+
+543
+01:11:57.014 --> 01:11:59.954
+Krish NAik: Video also, I can mention it in it.
+
+
+544
+01:12:00.874 --> 01:12:11.053
+Krish NAik: Other than text, whenever we are moving into the other parts, like now comes the tools, like for example, code generation or basically coding agents.
+
+
+545
+01:12:12.004 --> 01:12:21.943
+Krish NAik: So, code generationâ€¦ is used Okay, and in this particular case, you have so many type of protein agents.
+
+
+546
+01:12:22.774 --> 01:12:25.664
+Krish NAik: And you guys use in your day-to-day life?
+
+
+547
+01:12:26.424 --> 01:12:29.953
+Krish NAik: For example, Codex is there.
+
+
+548
+01:12:30.414 --> 01:12:33.124
+Krish NAik: Okay, then you have CC Cloud Code.
+
+
+549
+01:12:33.284 --> 01:12:36.994
+Krish NAik: Then your co-pilot comes, GitHub Copilot.
+
+
+550
+01:12:39.594 --> 01:12:47.024
+Krish NAik: Now, these are much more about tools, okay? Now, the idea is, using these tools, you will be accessing models.
+
+
+551
+01:12:49.224 --> 01:12:58.933
+Krish NAik: So right here, coding agents. But remember, very specifically, this term has been removed and widely the term harness is being used.
+
+
+552
+01:12:59.614 --> 01:13:11.263
+Krish NAik: Though hardness is not part of your syllabus, but the idea is to use it. Then now code generation is also text. Yes, because actually in the code you have the text.
+
+
+553
+01:13:11.264 --> 01:13:23.464
+Krish NAik: But normal text and code is different because syntax, there are a lot of grammar and syntax that needs to be followed based on the language. Now, yes, somebody told about open code. Exactly correct.
+
+
+554
+01:13:24.034 --> 01:13:27.454
+Krish NAik: Open code is also nice one. Then you have
+
+
+555
+01:13:27.634 --> 01:13:31.924
+Krish NAik: O M P, O M I P, so many different.
+
+
+556
+01:13:32.584 --> 01:13:35.093
+Krish NAik: Options are there, Droid is there.
+
+
+557
+01:13:36.804 --> 01:13:37.784
+Krish NAik: Okay.
+
+
+558
+01:13:39.764 --> 01:13:46.284
+Krish NAik: TypeSave, Jeff, yeah, it's a decision-based model, but, yes, correct. Then.
+
+
+559
+01:13:47.094 --> 01:13:52.623
+Krish NAik: No, it is not part of that, Raja Gopal. CC Cloud Code I have already written.
+
+
+560
+01:13:52.734 --> 01:13:55.023
+Krish NAik: This is the cloud code representation.
+
+
+561
+01:13:55.164 --> 01:13:59.903
+Krish NAik: Okay. Now, Raju Raja, CDADS. Okay. Yes. Now,
+
+
+562
+01:14:00.074 --> 01:14:03.643
+Krish NAik: As we are talking with respect to few video generation.
+
+
+563
+01:14:10.464 --> 01:14:13.223
+Krish NAik: Video generation, what are the major models?
+
+
+564
+01:14:13.494 --> 01:14:21.563
+Krish NAik: Because the video generation is really, really a costly operation. Okay, soâ€¦ Gemini, no.
+
+
+565
+01:14:21.854 --> 01:14:24.883
+Krish NAik: I think Gemini, no.
+
+
+566
+01:14:26.104 --> 01:14:30.724
+Krish NAik: It's Veo. In Google, you have the Veo. How many of you heard about Veo?
+
+
+567
+01:14:31.554 --> 01:14:47.054
+Krish NAik: Okay, like, OpenAI has Soraa Google has Veo Okay, thenâ€¦ Nano banana.
+
+
+568
+01:14:47.894 --> 01:14:59.533
+Krish NAik: Nano Banana is used much more for image generation. Now Dhruvi told Runway. Runway is a great, but it's a platform. Runway has their own models also.
+
+
+569
+01:14:59.734 --> 01:15:08.744
+Krish NAik: I've been working with Runway. I think Runway is really good, but this is a platform for video generation where they use.
+
+
+570
+01:15:10.044 --> 01:15:11.624
+Krish NAik: video generation.
+
+
+571
+01:15:12.064 --> 01:15:15.093
+Krish NAik: Right now, the best model that I feel is CDADS.
+
+
+572
+01:15:16.784 --> 01:15:23.853
+Krish NAik: Okay. CDAMS models are really, really good. Now, CDAMS, this is from here.
+
+
+573
+01:15:25.664 --> 01:15:28.784
+Krish NAik: ByteDance. How many of you know about ByteDance?
+
+
+574
+01:15:30.504 --> 01:15:32.133
+Krish NAik: The company behind?
+
+
+575
+01:15:35.064 --> 01:15:36.024
+Krish NAik: TikTok.
+
+
+576
+01:15:40.464 --> 01:15:54.663
+Krish NAik: TIC, or TIK, I don't know. But yes, that is the main one, so they have really, really nice video models, state-of-the-art. But few, other families are also there that you can always test it out.
+
+
+577
+01:15:57.614 --> 01:15:58.854
+Krish NAik: Now, as.
+
+
+578
+01:15:59.014 --> 01:16:08.014
+Krish NAik: Similarly, audio-based models, A11 Labs models are really good. Those are proprietary-based models, or QWIN models are also there for audio generation.
+
+
+579
+01:16:08.284 --> 01:16:11.364
+Krish NAik: Cling, yes, cling is also good.
+
+
+580
+01:16:14.884 --> 01:16:19.454
+Krish NAik: Sarabhav, no, no, no, Sarabhav has their regional models.
+
+
+581
+01:16:19.664 --> 01:16:28.293
+Krish NAik: And they are bringing it, but I cannot take it. For only this region, it's fine, not globally everywhere.
+
+
+582
+01:16:31.374 --> 01:16:45.914
+Krish NAik: GPT Astra? No, no, no. Again, Astra is not specified just for video generation. You have to understand, video generation models are very specifically for videos. That I am referring. The idea is you will be only generating that.
+
+
+583
+01:16:46.054 --> 01:16:48.923
+Krish NAik: So, having multimodal capabilities.
+
+
+584
+01:16:49.864 --> 01:16:58.553
+Krish NAik: So, the easiest way is, like, this is a great platform, but we are partaking this speed. Now, remember, like, imageâ€¦
+
+
+585
+01:16:59.254 --> 01:17:01.034
+Krish NAik: Video models.
+
+
+586
+01:17:01.584 --> 01:17:03.324
+Krish NAik: Audio modelâ€¦
+
+
+587
+01:17:04.504 --> 01:17:11.683
+Krish NAik: Okay, they are really heavy models. It means that you need GPU. In CPU, it might take hell lot of time.
+
+
+588
+01:17:11.914 --> 01:17:17.994
+Krish NAik: Okay, so it means that you always need GPU. So that's why costly infrastructure is required.
+
+
+589
+01:17:18.984 --> 01:17:20.263
+Krish NAik: Costly info.
+
+
+590
+01:17:21.764 --> 01:17:35.074
+Krish NAik: And majorly for these type of solutions, whoever is providing or doing the generation, like, Midjourney is also really, really good. Okay. Google Flow. Flow is a bit different variant.
+
+
+591
+01:17:35.344 --> 01:17:42.434
+Krish NAik: Working with lineman-based solutions, Google Flow is really good, but not for generic video.
+
+
+592
+01:17:42.614 --> 01:17:45.594
+Krish NAik: Okay, but flu is, yes, one of the variants.
+
+
+593
+01:17:46.324 --> 01:17:59.234
+Krish NAik: But the infrastructure required is really, really costly. So that's why, whenever you are working with, like, video-based generation for a 5-second video generation, for a 10-second video, it charges you a lot.
+
+
+594
+01:18:00.054 --> 01:18:02.293
+Krish NAik: So the ideas are.
+
+
+595
+01:18:02.904 --> 01:18:08.523
+Krish NAik: You can run it in your own infrastructure, the models are available, open models.
+
+
+596
+01:18:08.794 --> 01:18:11.524
+Krish NAik: Okay, now image generation models.
+
+
+597
+01:18:11.894 --> 01:18:16.103
+Krish NAik: Any, like, yes, for sure, few models that we have already.
+
+
+598
+01:18:16.544 --> 01:18:19.533
+Krish NAik: Anybody else heard about Flux?
+
+
+599
+01:18:21.614 --> 01:18:23.924
+Krish NAik: Flux models are also really good.
+
+
+600
+01:18:25.824 --> 01:18:31.673
+Krish NAik: Like, one of the major providers for image generation, Midjourney is there for sure. You have File.ai.
+
+
+601
+01:18:31.854 --> 01:18:34.174
+Krish NAik: I use it a lot. File AI.
+
+
+602
+01:18:34.354 --> 01:18:49.964
+Krish NAik: They are also providing, but again, and all these operations are costly as compared to generating text. In today's world, generating text is much more cheaper as compared to generating any multimodal data. For example, audio, video, images, everything.
+
+
+603
+01:18:51.454 --> 01:19:00.644
+Krish NAik: Now, this is the high-level overview. Now, the question comes in Generative AI has been there for a very, very long time.
+
+
+604
+01:19:00.914 --> 01:19:10.354
+Krish NAik: So, simply with respect to the different type of models, if I say, the model families are increasing, so a little bit with respect to the models.
+
+
+605
+01:19:10.494 --> 01:19:12.113
+Krish NAik: Okay, so when I say.
+
+
+606
+01:19:15.274 --> 01:19:16.804
+Krish NAik: Journey,
+
+
+607
+01:19:16.954 --> 01:19:23.074
+Krish NAik: Models are here, algos I will write. When I say models, so directly I don't mean a GPT model.
+
+
+608
+01:19:23.274 --> 01:19:32.803
+Krish NAik: Because JVI has been there for a very, very long time. The most common ones for image and video generations are the diffusion-based models.
+
+
+609
+01:19:43.004 --> 01:19:49.824
+Krish NAik: Then you have your GAN-based generative adversarial network scans. You have that part also.
+
+
+610
+01:19:50.264 --> 01:19:53.064
+Krish NAik: Now, GANs back in 2014â€¦
+
+
+611
+01:19:53.194 --> 01:19:59.384
+Krish NAik: Starting from 2021, lesser used, but yes, it has been used for a very, very long time.
+
+
+612
+01:19:59.534 --> 01:20:01.203
+Krish NAik: Then you have VAs.
+
+
+613
+01:20:04.824 --> 01:20:17.684
+Krish NAik: Variational autoencoders. So for images, again, it has been used for a long time. Then right now, the ones which are getting famous because yes, transformers based models are also there.
+
+
+614
+01:20:18.524 --> 01:20:20.624
+Krish NAik: Transformers based.
+
+
+615
+01:20:22.424 --> 01:20:25.464
+Krish NAik: Other than that, Nexus M1.
+
+
+616
+01:20:33.404 --> 01:20:35.533
+Krish NAik: Then you have decision models.
+
+
+617
+01:20:41.364 --> 01:20:47.854
+Krish NAik: Simplest example is Jeff, which got famous so much. After decision models, you have world models.
+
+
+618
+01:20:48.354 --> 01:20:49.174
+Krish NAik: Okay.
+
+
+619
+01:20:50.844 --> 01:21:00.574
+Krish NAik: Simply, like, these things are upcoming. In the next 3 to 4 years, they will also be, okay, because from Transformers, the other tools are there.
+
+
+620
+01:21:00.754 --> 01:21:07.403
+Krish NAik: Yes, Jeff, Laya, both are like decision-based models. Dali exactly for image generation which is being used.
+
+
+621
+01:21:09.374 --> 01:21:16.924
+Krish NAik: Not long time back, only two years back. No, no. If I say GANs, GAN has been there back like 2040.
+
+
+622
+01:21:18.404 --> 01:21:26.974
+Krish NAik: Okay, so there are so many types of GANs. I have worked a lot with ESRP scans, where you used to perform super resolution-based tasks.
+
+
+623
+01:21:29.194 --> 01:21:42.833
+Krish NAik: Okay, so these are a few of the families that I thought about discussing. Now, generally, the applications, when I say content generation, the easiest application of Gen A. Any type of content, then you have chatbot, virtual assistant.
+
+
+624
+01:21:42.834 --> 01:21:58.423
+Krish NAik: code generation, automation, okay, image and video generation, everywhere. Now, this has been the common trend, so that's why everybody is doing some type of generation. So that's why the application of GenAI is really on the next level, I can say.
+
+
+625
+01:21:59.064 --> 01:22:08.844
+Krish NAik: Now, how to being stay updated about all this models which is discussed that I only knew about. You have to follow research exactly what is coming, what is based on that only.
+
+
+626
+01:22:10.174 --> 01:22:25.964
+Krish NAik: Now, a little bit with respect to the practical framework or the developer framework ecosystem. What are the major ones? Because, yes, not everything is being discussed in your syllabus, but at least you should know that, yes, this is one of the starting points.
+
+
+627
+01:22:26.924 --> 01:22:31.293
+Krish NAik: Little bit, about our frameworks.
+
+
+628
+01:22:31.774 --> 01:22:33.124
+Krish NAik: ENGINEER
+
+
+629
+01:22:47.484 --> 01:22:59.844
+Krish NAik: So, first of all, let's start with the most one, like, LLM application development, because, like, for application.
+
+
+630
+01:23:01.554 --> 01:23:02.684
+Krish NAik: Dev.
+
+
+631
+01:23:03.884 --> 01:23:06.493
+Krish NAik: And majorly, everybody is doing this.
+
+
+632
+01:23:06.654 --> 01:23:09.544
+Krish NAik: Like, one of the major frameworks is LangChain.
+
+
+633
+01:23:10.854 --> 01:23:19.594
+Krish NAik: Okay, now when I say application, it can be a RAG-based application, it can be agent-based application.
+
+
+634
+01:23:19.834 --> 01:23:24.223
+Krish NAik: So that's why. Like, Langchain is one of the most common ones.
+
+
+635
+01:23:24.644 --> 01:23:29.004
+Krish NAik: Then, you have theâ€¦ Llama index.
+
+
+636
+01:23:31.244 --> 01:23:36.723
+Krish NAik: This is also really good, I generally suggest it for, power users.
+
+
+637
+01:23:37.224 --> 01:23:41.964
+Krish NAik: Okay, so start always with lagchen and then at some point of time you might feel.
+
+
+638
+01:23:42.234 --> 01:24:01.033
+Krish NAik: Now, as we are beginners, but again, once you become an advanced user, then I feel neither Langchain is required, neither LlamaIndex is required, okay, based on use cases, because I'm not really a fan of neither these two, really. For beginners, it's fine, but later on, it becomes much more custom solutions, I prefer.
+
+
+639
+01:24:01.414 --> 01:24:07.254
+Krish NAik: Because when you are actually building, it's fine, but when you getâ€¦ when you are shipping it, then it matters.
+
+
+640
+01:24:08.554 --> 01:24:18.384
+Krish NAik: Now, the next one that we'll be talking with respect to, like, agent workflows, Okay, so Agentic workflows.
+
+
+641
+01:24:28.264 --> 01:24:31.274
+Krish NAik: Here, Langgraf in your syllabus, which you have.
+
+
+642
+01:24:34.984 --> 01:24:39.813
+Krish NAik: Then so many other frameworks, now I feel that the agentic.
+
+
+643
+01:24:40.114 --> 01:24:44.234
+Krish NAik: Ecosystem, okay, everybody is building their own frameworks.
+
+
+644
+01:24:44.784 --> 01:24:46.464
+Krish NAik: Krivya is there.
+
+
+645
+01:24:46.884 --> 01:24:51.854
+Krish NAik: Then you haveâ€¦ What other frameworks? Please tell me.
+
+
+646
+01:24:52.474 --> 01:24:54.494
+Krish NAik: Strand agents are there.
+
+
+647
+01:24:57.534 --> 01:25:00.754
+Krish NAik: Any other framework, please guys let me know in the chat.
+
+
+648
+01:25:03.684 --> 01:25:22.994
+Krish NAik: Open, AutoGen, the name has changed of AutoGen, Microsoft Agentic Library that they have made it, but yes, AutoGen was the older name by us. Okay, this is older name, that's why I keep it. Notâ€¦ right now, it's mine. Open router, no, no, no, no. LCL, again, no, no. LCL is part of just Rancho.
+
+
+649
+01:25:23.464 --> 01:25:25.803
+Krish NAik: Small agents, exactly correct.
+
+
+650
+01:25:34.824 --> 01:25:39.204
+Krish NAik: Alright, when we'll be talking with respect to agents, then you can ask that question.
+
+
+651
+01:25:39.974 --> 01:25:50.994
+Krish NAik: The idea is when you are building independent agents, then only it matters. Right now, I'm not talking with respect to agentic workflows. Then, comes RAG pipelines.
+
+
+652
+01:25:51.114 --> 01:26:03.504
+Krish NAik: For RAG-based pipelines, Langchain is also used. Llama Index is also used, and another one which you have is the KStack. This is also really, really good. Very specific to RAG-based pipelines.
+
+
+653
+01:26:04.934 --> 01:26:09.174
+Krish NAik: Then you have frameworks like DSPY.
+
+
+654
+01:26:11.484 --> 01:26:18.434
+Krish NAik: Getting deterministic results, so programming, language modeling, pipelines, if you want to do that.
+
+
+655
+01:26:21.264 --> 01:26:23.563
+Krish NAik: Language Module Pipelines.
+
+
+656
+01:26:24.794 --> 01:26:27.914
+Krish NAik: Withâ€¦ Deterministic outputs.
+
+
+657
+01:26:28.064 --> 01:26:29.224
+Krish NAik: D.O.
+
+
+658
+01:26:30.584 --> 01:26:43.774
+Krish NAik: Then our hagi. See, transformers will always be used. Remember, transformers till now you have used it in deep learning. The same thing will be used, and in this case very specifically for model building.
+
+
+659
+01:26:44.734 --> 01:26:47.863
+Krish NAik: Model building or training in simple terms.
+
+
+660
+01:26:48.954 --> 01:26:56.174
+Krish NAik: Because this is the first step, LLM. So, how LLMs are built. Using transformers, you can build LLMs.
+
+
+661
+01:26:56.674 --> 01:26:58.843
+Krish NAik: So, building or training.
+
+
+662
+01:27:02.004 --> 01:27:03.094
+Krish NAik: Now,
+
+
+663
+01:27:03.274 --> 01:27:16.864
+Krish NAik: If I try to break it, there are so many components. Now, let's try to think from a component as a developer perspective. Okay, a little bit with respect to the dev perspective keeping in mind, I will try toâ€¦
+
+
+664
+01:27:17.584 --> 01:27:19.293
+Krish NAik: Break it.
+
+
+665
+01:27:23.724 --> 01:27:31.813
+Krish NAik: The first part is always model training, remember that, but you may do it, so, but it is not necessary.
+
+
+666
+01:27:31.994 --> 01:27:35.354
+Krish NAik: Always remember, because this part is not compulsory.
+
+
+667
+01:27:35.714 --> 01:27:47.813
+Krish NAik: Because we have LLM providers or language model providers, and majorly model training, if I say, like you can use PyTorch, you can use TensorFlow, you can use transformers, so many options are there.
+
+
+668
+01:27:48.164 --> 01:27:53.214
+Krish NAik: Otherwise, so the simple case that comes, I will write it as pre-trained models.
+
+
+669
+01:27:53.794 --> 01:27:58.753
+Krish NAik: You might do it, or otherwise you might use a pre-trained model.
+
+
+670
+01:27:59.724 --> 01:28:04.364
+Krish NAik: After the model training, you have tasks like fine-tuning.
+
+
+671
+01:28:06.924 --> 01:28:13.354
+Krish NAik: With respect to deep learning-based fight theory, where you have updated all the weights, so here you have very specific types.
+
+
+672
+01:28:13.554 --> 01:28:17.234
+Krish NAik: Like, here, librariesâ€¦ You haveâ€¦
+
+
+673
+01:28:17.394 --> 01:28:27.273
+Krish NAik: One is TRL, Transformers Reinforcement Learning. This is one library which is widely used for fine-tuning-based tasks. Then you have Axotel.
+
+
+674
+01:28:29.614 --> 01:28:32.434
+Krish NAik: Okay, then you have Alfalat.
+
+
+675
+01:28:33.254 --> 01:28:43.824
+Krish NAik: These are frameworks using which you can perform fine tuning. In fine tuning, so many other things that comes, you have your PEFT-based strategies, like LoRa.
+
+
+676
+01:28:44.014 --> 01:28:53.143
+Krish NAik: Kilura Dhora Otherwise, it can be alignment-based strategies.
+
+
+677
+01:28:56.224 --> 01:29:02.114
+Krish NAik: Okay, soâ€¦ so fine-tuning is really, really having a depth. I'm just telling you a few of them.
+
+
+678
+01:29:03.004 --> 01:29:09.744
+Krish NAik: Now after fine-tuning comes your RAG-based application. This is the one that we'll be focusing on, RAG apps.
+
+
+679
+01:29:12.444 --> 01:29:16.814
+Krish NAik: Then, after Raj, we'll be talking with respect to agent development.
+
+
+680
+01:29:22.494 --> 01:29:27.153
+Krish NAik: Now, comes your prompt optimization.
+
+
+681
+01:29:32.264 --> 01:29:39.704
+Krish NAik: Now, this is where very specifically like your DSPY from Stanford, which comes.
+
+
+682
+01:29:40.194 --> 01:29:45.054
+Krish NAik: Now, after prompt optimization, the most important part is model serving.
+
+
+683
+01:29:45.434 --> 01:29:51.063
+Krish NAik: It means that, okay, you have built the model, now you need to deploy it. So how we will serve the model?
+
+
+684
+01:29:51.454 --> 01:29:56.294
+Krish NAik: So, for model serving, similarly, one of the common one is VLLM.
+
+
+685
+01:29:56.514 --> 01:29:58.304
+Krish NAik: Or you have SIGLAND.
+
+
+686
+01:30:03.124 --> 01:30:09.544
+Krish NAik: Okay, then comes your local LLM execution. You will be looking into this also, local LLM execution.
+
+
+687
+01:30:13.014 --> 01:30:15.193
+Krish NAik: Here you have like Ulama.
+
+
+688
+01:30:15.824 --> 01:30:20.453
+Krish NAik: LM Studio, okay, these type of options are there.
+
+
+689
+01:30:24.554 --> 01:30:34.363
+Krish NAik: After that, then comes evaluating your Gen AI based solutions. Okay, so one part is evaluation also very, very important.
+
+
+690
+01:30:40.134 --> 01:30:43.584
+Krish NAik: We will be looking into evaluation, so here frameworks like
+
+
+691
+01:30:43.714 --> 01:30:48.863
+Krish NAik: Dp Valley is there. Then you have Rajas.
+
+
+692
+01:30:50.314 --> 01:30:54.614
+Krish NAik: Then you have Phoenix and others, so I will just keep it sad, etc.
+
+
+693
+01:30:55.394 --> 01:31:00.184
+Krish NAik: It's a framework, Pritam. What is DSPY? It's from Stanford.
+
+
+694
+01:31:01.014 --> 01:31:05.433
+Krish NAik: All right, and then finally comes your tracing.
+
+
+695
+01:31:08.594 --> 01:31:13.684
+Krish NAik: So the idea is you need to perform a tracing and observability.
+
+
+696
+01:31:14.264 --> 01:31:17.973
+Krish NAik: So this is where frameworks like Langsmith.
+
+
+697
+01:31:18.364 --> 01:31:23.634
+Krish NAik: From the language making, this is another framework. Otherwise, you have Language Fuse.
+
+
+698
+01:31:25.064 --> 01:31:26.913
+Krish NAik: This is open source.
+
+
+699
+01:31:27.814 --> 01:31:31.813
+Krish NAik: Then you have Arise, Phoenix, so many other frameworks are there.
+
+
+700
+01:31:34.144 --> 01:31:36.044
+Krish NAik: Even OPKI is there.
+
+
+701
+01:31:36.924 --> 01:31:38.984
+Krish NAik: Okay, so this is right.
+
+
+702
+01:31:41.794 --> 01:31:48.913
+Krish NAik: And from security perspective, There are so many things and guardrails.
+
+
+703
+01:31:57.704 --> 01:32:03.294
+Krish NAik: So that's why I've written, very few. These are the major common ones I can see.
+
+
+704
+01:32:04.084 --> 01:32:20.733
+Krish NAik: Okay? Now, this is the main depth, so whenever you are doing it, so few things you might not explore, but at least prompt optimization, RAG, agent, all these are very, very important. And, like, yes, few topics are advanced also, that's why those are not part in your books.
+
+
+705
+01:32:23.824 --> 01:32:25.034
+Krish NAik: Nowâ€¦
+
+
+706
+01:32:25.204 --> 01:32:40.103
+Krish NAik: As the first one that we are looking into, so here, observability, load balancingâ€¦ load balancing is different, because load balancing, it can be handled through infrastructure and AI gateways.
+
+
+707
+01:32:40.664 --> 01:32:44.254
+Krish NAik: That Jeba is also locally as yes, Jeba.
+
+
+708
+01:32:44.414 --> 01:32:52.184
+Krish NAik: You can run it in your local, no issues with that. AI security, guardrails is one part, then PI is here, so many other things that comes under security.
+
+
+709
+01:32:52.344 --> 01:32:55.354
+Krish NAik: Datadog is a very good observability tool.
+
+
+710
+01:32:58.524 --> 01:33:03.264
+Krish NAik: But again, it's paid proprietary, usually work, use the data prices.
+
+
+711
+01:33:04.454 --> 01:33:05.804
+Krish NAik: Hmm, well.
+
+
+712
+01:33:06.224 --> 01:33:12.813
+Krish NAik: Everything that I have told, that entire scenario, Shahu, if you have anything, please let me know about that specific thing.
+
+
+713
+01:33:12.974 --> 01:33:20.874
+Krish NAik: Will you cover theâ€¦ no, no, no, this is not everything we would be covering. I'm just giving you that entireâ€¦ because few things are part ofâ€¦
+
+
+714
+01:33:22.454 --> 01:33:34.163
+Krish NAik: advanced topics, which is a lot part. Few things are there in your syllabus, RAG apps that we'll be discussing. So if you ask me which are the part we'll be exploring, this part we will look, this part we will look
+
+
+715
+01:33:34.494 --> 01:33:46.673
+Krish NAik: Then local, this part we will look, Ulama will be using it, evaluation we will look into that. This part we can we'll be looking, guardrails on the lesser point that we'll be using.
+
+
+716
+01:33:46.954 --> 01:33:54.793
+Krish NAik: And this is also not in your part. So these are few of the components, not every component that we'll be looking into.
+
+
+717
+01:33:56.994 --> 01:34:05.513
+Krish NAik: Alright, HITL? No, no, that is part of agent workflows, okay? Or when you ask human in you. That is part of agent workflows.
+
+
+718
+01:34:06.174 --> 01:34:14.134
+Krish NAik: Local LLM execution, yes, local LLM, Olama, LLM Studio, LM Studio, these are the tools that you can actually use it.
+
+
+719
+01:34:16.574 --> 01:34:30.284
+Krish NAik: Alright. Now, this is a high-level ecosystem, I can say, and going forward, like, everybody is using it. If you are working in your day-to-day task with GenAI-based application, everybody is working on this one.
+
+
+720
+01:34:31.174 --> 01:34:32.204
+Krish NAik: Hmm.
+
+
+721
+01:34:34.004 --> 01:34:39.914
+Krish NAik: Alright, which goes, generally, every, majorly all these, these topics.
+
+
+722
+01:34:40.274 --> 01:34:47.544
+Krish NAik: I think in the advanced route, it's there, then you have in the modern route also, a lot of topics are there.
+
+
+723
+01:34:47.914 --> 01:34:49.693
+Krish NAik: Okay, so it's better there.
+
+
+724
+01:34:49.984 --> 01:34:57.293
+Krish NAik: Yes, it is covered. In your case, model training, we have not worked with fake. We have worked with only complete, full scratch.
+
+
+725
+01:34:59.114 --> 01:35:07.614
+Krish NAik: Current market is looking for modern Agentic AI approach, right? It is looking for Agentic AI, RAG, All, everything.
+
+
+726
+01:35:10.234 --> 01:35:14.283
+Krish NAik: Even fine-tuning questions also, they might ask you. It's pretty much common.
+
+
+727
+01:35:14.394 --> 01:35:17.124
+Krish NAik: So, like, if you really breakâ€¦
+
+
+728
+01:35:17.444 --> 01:35:21.904
+Krish NAik: 3 things that you need to be good on, one is the fine tune.
+
+
+729
+01:35:22.824 --> 01:35:24.434
+Krish NAik: One is a Raj.
+
+
+730
+01:35:24.954 --> 01:35:26.454
+Krish NAik: One is agents.
+
+
+731
+01:35:27.814 --> 01:35:32.464
+Krish NAik: Okay, everything. These two are much more easier. This is stuff.
+
+
+732
+01:35:32.614 --> 01:35:34.563
+Krish NAik: Because you need to spend money.
+
+
+733
+01:35:35.444 --> 01:35:38.823
+Krish NAik: That's why. And when I say spend money, really.
+
+
+734
+01:35:38.924 --> 01:35:43.554
+Krish NAik: Because practically it becomes tougher so the.
+
+
+735
+01:35:44.104 --> 01:35:48.963
+Krish NAik: This is used by more than 80%. Here, it's less than 20%.
+
+
+736
+01:35:49.264 --> 01:35:52.154
+Krish NAik: Because fight duty, not everybody is doing fight duty.
+
+
+737
+01:35:53.694 --> 01:35:58.074
+Krish NAik: To build a GPT model, it took so many billion dollars.
+
+
+738
+01:35:58.394 --> 01:36:03.803
+Krish NAik: Okay, so everybody is not doing it. Remember, this is where the major focus is much more.
+
+
+739
+01:36:05.704 --> 01:36:12.964
+Krish NAik: And later on, through fine-tuning, people are focusing much more on SLMs, small language models, and not in LLMs.
+
+
+740
+01:36:14.644 --> 01:36:17.994
+Krish NAik: Okay, so generally for fighting, we prefer SLM switch.
+
+
+741
+01:36:18.564 --> 01:36:19.264
+Krish NAik: Yes.
+
+
+742
+01:36:19.864 --> 01:36:26.654
+Krish NAik: Alright, so this is the entire ecosystem, and we will be starting with the most basic one, which is the LangChain.
+
+
+743
+01:36:26.844 --> 01:36:28.164
+Krish NAik: Okay.
+
+
+744
+01:36:37.194 --> 01:36:42.093
+Krish NAik: Langchain. So using Langchain, what are the things that you can do? You can build a pack-based solution.
+
+
+745
+01:36:42.234 --> 01:36:45.574
+Krish NAik: You can buildâ€¦ Agent-based solutions.
+
+
+746
+01:36:46.094 --> 01:37:00.404
+Krish NAik: As these two will be the major flows. So, first of all, that core idea will be focusing on RAG-based solutions, and then, slowly, slowly, we'll be moving into agents. In agents, so many types of multi-agent, react agent, all those things will come.
+
+
+747
+01:37:02.424 --> 01:37:13.133
+Krish NAik: Alright, fine. Now, remember, there is no theory. This part is purely practical. Going forward, it will be pretty much practical-oriented. Everything is practical here.
+
+
+748
+01:37:13.254 --> 01:37:21.124
+Krish NAik: Lesser on the theory side, when you are building, we have to understand the entire flow of the application. So exactly step by step, how we are doing it.
+
+
+749
+01:37:21.284 --> 01:37:24.604
+Krish NAik: Now, as we'll be working with, API is enough.
+
+
+750
+01:37:25.254 --> 01:37:27.464
+Krish NAik: APIs comes into the system.
+
+
+751
+01:37:27.824 --> 01:37:34.604
+Krish NAik: And whenever I'm working with Apis, so majorly like, you need some type of Llm.
+
+
+752
+01:37:34.844 --> 01:37:42.993
+Krish NAik: provider, The free providers in the market are one is grok.
+
+
+753
+01:37:43.824 --> 01:37:47.993
+Krish NAik: with a Q, not K. Then you have Gemini.
+
+
+754
+01:37:51.144 --> 01:37:54.644
+Krish NAik: Okay? Gemini is there, Grok is there.
+
+
+755
+01:37:54.914 --> 01:38:05.283
+Krish NAik: Like, here you can get it for free. Any other free models, providers? Because really, I won't be nowâ€¦ I'll be working with proprietary.
+
+
+756
+01:38:06.844 --> 01:38:08.094
+Krish NAik: Open AI.
+
+
+757
+01:38:09.214 --> 01:38:10.594
+Krish NAik: Anthropic.
+
+
+758
+01:38:13.474 --> 01:38:20.424
+Krish NAik: These two I will work with. So at any point of time, if you feel that, please do change according to your requirement.
+
+
+759
+01:38:22.084 --> 01:38:29.434
+Krish NAik: Alright, now, first of all, let's start with the first part, where you need some type of APIs.
+
+
+760
+01:38:29.924 --> 01:38:35.214
+Krish NAik: So let me just stop sharing this particular screen and let's get back here.
+
+
+761
+01:38:42.364 --> 01:38:50.494
+Krish NAik: Hmmâ€¦ Can we take a break? Yes, for sure. You want a break? Let's go for a break.
+
+
+762
+01:38:50.854 --> 01:38:53.783
+Krish NAik: And then we will continue with that part, okay?
+
+
+763
+01:38:54.044 --> 01:38:55.533
+Krish NAik: I forgot that one.
+
+
+764
+01:39:00.794 --> 01:39:04.064
+Krish NAik: Alright, let me just start the timer and then I think we'll be done.
+
+
+765
+01:39:06.814 --> 01:39:08.714
+Krish NAik: I'll be using proprietary one.
+
+
+766
+01:39:11.564 --> 01:39:15.463
+Krish NAik: But I'll be telling you exactly how to change it to a free one.
+
+
+767
+01:39:16.074 --> 01:39:22.524
+Krish NAik: Because really, I don't know which one you will be using. Everybody has their own personal and preferred choices. That's fine.
+
+
+768
+01:39:23.004 --> 01:39:25.744
+Krish NAik: You can use open router, I have no issue with that, Sean.
+
+
+769
+01:39:31.614 --> 01:39:34.214
+Krish NAik: Now let me start the timer.
+
+
+770
+01:39:34.694 --> 01:39:39.443
+Krish NAik: Let's go for it. 15 minutes break and then we'll continue.
+
+
+771
+01:39:41.104 --> 01:39:45.784
+Krish NAik: Where is the Zoom window, yeah.
+
+
+772
+01:39:55.074 --> 01:40:01.673
+Krish NAik: The Okay, everybody, after the break, we will start.
+
+
+773
+01:40:01.834 --> 01:40:06.933
+Krish NAik: Withâ€¦ API creation and everything, whatever is remaining.
+
+
+774
+01:40:07.894 --> 01:40:09.014
+Krish NAik: Okay.
+
+
+775
+01:40:09.174 --> 01:40:11.794
+Krish NAik: At the end of the class, I'll be sharing the notes.
+
+
+776
+01:40:12.934 --> 01:40:19.094
+Krish NAik: Anantha Lakshmi, okay, alright. When you say in class, alright, I'll be working with Prop.
+
+
+777
+01:40:19.634 --> 01:40:29.763
+Krish NAik: Bob Nandal, Grok provides more tokens than Gemini, I think. Okay, fine. Use a light version, flat version will give you more models, lighter one. Don't use proof.
+
+
+778
+01:40:30.234 --> 01:40:38.403
+Krish NAik: Jatin, sir, in this practical part of Raj and Asians, will you teach from basicâ€¦ yes, it's pretty much basic only. We will start from the core fundamentals.
+
+
+779
+01:40:38.824 --> 01:40:42.253
+Krish NAik: That's why you have so many notebooks, step by step, entire.
+
+
+780
+01:40:42.774 --> 01:40:45.454
+Krish NAik: Because RAG is pretty much detailed in your course.
+
+
+781
+01:40:47.244 --> 01:40:56.164
+Krish NAik: Sajja, will fine-tuning basics will be covered this, our fine-tuning, as per the syllabus, we have already covered that part.
+
+
+782
+01:40:56.684 --> 01:41:04.683
+Krish NAik: Now, the next part, if you want to take a start from here, the next will be, you will be exploring PEP-related techniques. Suggestion are.
+
+
+783
+01:41:04.904 --> 01:41:05.774
+Krish NAik: Okay.
+
+
+784
+01:41:05.914 --> 01:41:10.654
+Krish NAik: I'm using DeepSeek API directly into open code. That is really nice.
+
+
+785
+01:41:10.794 --> 01:41:16.933
+Krish NAik: Even I feel that DeepSec is really good. A $5 credit, really. You can use it.
+
+
+786
+01:41:22.554 --> 01:41:25.814
+Krish NAik: Sajesh, yes or no, no, it is not part here.
+
+
+787
+01:41:26.184 --> 01:41:28.283
+Krish NAik: Here is some such.
+
+
+788
+01:41:29.384 --> 01:41:35.653
+Krish NAik: And even the ones that you have actually done here, those models are really light. Those are actually SLMs.
+
+
+789
+01:41:35.764 --> 01:41:38.213
+Krish NAik: In this particular course that you have done.
+
+
+790
+01:41:38.454 --> 01:41:41.704
+Krish NAik: This is GPT-2, those are actually.
+
+
+791
+01:41:52.184 --> 01:41:59.933
+Krish NAik: Something about the keys, API keys, yes, I'll be telling you about them after the break, don't worry, because you have to create the keys and keep it.
+
+
+792
+01:42:04.684 --> 01:42:05.984
+Krish NAik: Yes, Pratibh.
+
+
+793
+01:42:18.014 --> 01:42:25.763
+Krish NAik: In your local, it will be slow. If you have a GPU, at least it will be much more faster locally if youâ€¦ if you are executing bodies.
+
+
+794
+01:55:39.084 --> 01:55:43.974
+Krish NAik: Alright, guys. So I think we will start with the part now.
+
+
+795
+01:55:52.364 --> 01:55:56.034
+Krish NAik: Wait, let meâ€¦ Start sharing my screen.
+
+
+796
+01:56:05.324 --> 01:56:06.614
+Krish NAik: One break, I think.
+
+
+797
+01:56:10.744 --> 01:56:14.113
+Krish NAik: So, so, first of all, what do you need?
+
+
+798
+01:56:14.344 --> 01:56:15.794
+Krish NAik: API keys.
+
+
+799
+01:56:15.984 --> 01:56:21.104
+Krish NAik: Okay, so let me open, like, Google AI Studio.
+
+
+800
+01:56:21.904 --> 01:56:29.143
+Krish NAik: You can directly open it from here. This is One of the free providers.
+
+
+801
+01:56:30.364 --> 01:56:34.554
+Krish NAik: So, as you can see, I have already created.
+
+
+802
+01:56:36.434 --> 01:56:49.354
+Krish NAik: so many API keys, okay? So, simply from here, you can create one, you can delete one. The idea is, if you are working with Gemini-based models, like Gemini Pro, Gemini Flash.
+
+
+803
+01:56:49.504 --> 01:56:55.223
+Krish NAik: Okay, so then simply you can create that. This is completely free.
+
+
+804
+01:56:55.634 --> 01:57:00.134
+Krish NAik: Or you can set up a prepay also, that option is okay.
+
+
+805
+01:57:00.924 --> 01:57:05.993
+Krish NAik: Now, everybody please open. This is the one I'm sharing the link in the chat.
+
+
+806
+01:57:06.404 --> 01:57:09.014
+Krish NAik: And I will add it in Notion also, apparently.
+
+
+807
+01:57:19.564 --> 01:57:22.864
+Krish NAik: So simply from here you can create an API key.
+
+
+808
+01:57:22.884 --> 01:57:41.713
+Krish NAik: Okay, soâ€¦ select your import project, and right now, though I will be exposing it, but later on, simply. Now, this is the API key that you need to save it at some place. And where that place will be, in your codebase, you will be havingâ€¦ I will be sharing always a .env.example file.
+
+
+809
+01:57:43.544 --> 01:57:50.814
+Krish NAik: Okay, please remember that I will never share my.env. The idea is not to expose my secrets with you.
+
+
+810
+01:57:51.014 --> 01:57:56.813
+Krish NAik: So simply what I will do, I will create a dot env dot example file.
+
+
+811
+01:57:57.424 --> 01:57:58.544
+Krish NAik: And thenâ€¦
+
+
+812
+01:57:58.734 --> 01:58:10.283
+Krish NAik: You can take a copy of this particular file, simply in the terminal, or simply create a new file.env, and copy the contents of .example.
+
+
+813
+01:58:10.594 --> 01:58:21.923
+Krish NAik: from here. So, just copy that part, and then directly paste it. So, never show your .env file to anybody. Always create a .env.example. So, similarly, in GitHub also, keep
+
+
+814
+01:58:22.064 --> 01:58:28.023
+Krish NAik: Dot env dot example, because GitHub won't be allowing you to push dot env with the credentials.
+
+
+815
+01:58:28.384 --> 01:58:38.114
+Krish NAik: Okay, please always remember that. So, simply, in some place, you can keep a note of that, and you can save. So, what I will do, in my case, even I will save it.
+
+
+816
+01:58:39.404 --> 01:58:44.083
+Krish NAik: I think somewhere from there my subscription. That's what we do.
+
+
+817
+01:58:48.834 --> 01:58:57.443
+Krish NAik: This is the first place that you need to create an API key, okay? So just, copy that particular content, and just be sure you have done it.
+
+
+818
+01:58:58.754 --> 01:59:02.433
+Krish NAik: I will just delete the key as I have exposed it.
+
+
+819
+01:59:03.464 --> 01:59:07.153
+Krish NAik: The next thing, now this is a free provider.
+
+
+820
+01:59:08.374 --> 01:59:24.033
+Krish NAik: Harsh is asking, sir, can you, please repeat the API step? Open this particular link, Google AI Studio, do a simple Google search, open the website. I think by default, you will be in the dashboard, and then you can click on this Get API Key option.
+
+
+821
+01:59:25.194 --> 01:59:29.393
+Krish NAik: You can click on that, and then from here, click on Create API.
+
+
+822
+01:59:30.324 --> 01:59:31.954
+Krish NAik: Pretty much simple step.
+
+
+823
+01:59:35.424 --> 01:59:36.384
+Krish NAik: Yes?
+
+
+824
+01:59:36.864 --> 01:59:39.453
+Krish NAik: Everybody created, please let me know.
+
+
+825
+01:59:46.184 --> 01:59:47.983
+Krish NAik: Please let me know, guys.
+
+
+826
+01:59:53.964 --> 01:59:58.103
+Krish NAik: Okay, whenever you are creating, just be sure you are saving it as someplace.
+
+
+827
+01:59:58.494 --> 01:59:59.224
+Krish NAik: But
+
+
+828
+01:59:59.374 --> 02:00:09.663
+Krish NAik: So, generally, I keep all my keys in one place in Notion. Okay, so similarly, just be sure, so that every time you do need to create an API key and you have it somewhere.
+
+
+829
+02:00:11.204 --> 02:00:20.704
+Krish NAik: Alright, this is the first one from free. Here, you will be getting the models, and very specifically, if you want to know the models from here, you can
+
+
+830
+02:00:20.904 --> 02:00:28.774
+Krish NAik: Always look into what are the models which are available, like Gemini 3 Flash Preview, this one.
+
+
+831
+02:00:29.164 --> 02:00:44.493
+Krish NAik: Okay, or try to use Gemini models, because majorly, initially, we will start with text, but image-based models, video-based models, audio, so everything is available. Now, when you look here. Gemini 3, get code. You can just click on Get Code.
+
+
+832
+02:00:44.814 --> 02:00:51.533
+Krish NAik: Like, and from here, you will be getting the exact model that you want to use, like, models. This is the main model tag.
+
+
+833
+02:00:52.714 --> 02:00:59.654
+Krish NAik: If you are using it. So, this is the main package, the GenEI package, Google GenEI.
+
+
+834
+02:01:00.004 --> 02:01:03.933
+Krish NAik: So using this package directly, you can pass this fee in this way.
+
+
+835
+02:01:04.724 --> 02:01:10.593
+Krish NAik: you can pass it. In Google Collabos, you can have a test with that, and it will work for sure.
+
+
+836
+02:01:12.984 --> 02:01:18.414
+Krish NAik: The next oneâ€¦ Azure G R U K.
+
+
+837
+02:01:23.274 --> 02:01:26.274
+Krish NAik: G R O Q.
+
+
+838
+02:01:26.654 --> 02:01:29.773
+Krish NAik: Okay, you can search for Grok API key here directly.
+
+
+839
+02:01:30.874 --> 02:01:34.404
+Krish NAik: Okay, and this is, No.
+
+
+840
+02:01:34.624 --> 02:01:37.824
+Krish NAik: Console Gaurav. I'm sharing the link in the chat.
+
+
+841
+02:01:41.804 --> 02:01:46.324
+Krish NAik: So if you want to use some grok models, that is also fine.
+
+
+842
+02:01:46.734 --> 02:01:49.313
+Krish NAik: So here, let me continue with Google.
+
+
+843
+02:02:00.154 --> 02:02:12.073
+Krish NAik: All right. And as you can see here, there is an API key. So from here you are getting the options of create an API key. Simply click on create. This is also completely free. You can pass a name.
+
+
+844
+02:02:12.434 --> 02:02:18.634
+Krish NAik: something like test, The expiration, you can keep it, the API key will be.
+
+
+845
+02:02:18.854 --> 02:02:24.774
+Krish NAik: So, according to Rishabh, this is completely free. You can use Gaurav also.
+
+
+846
+02:02:34.954 --> 02:02:52.053
+Krish NAik: Okay, so please do create and keep all the keys in one place. Later on, I will be telling what will be the exact values. This is one option. Then free models, you'll be getting an open router also. So let me just show you Open Router. This isâ€¦ has been an LLM provider for a very, very long time.
+
+
+847
+02:02:52.174 --> 02:02:53.564
+Krish NAik: Open router.
+
+
+848
+02:02:56.694 --> 02:02:59.733
+Krish NAik: Yes, they have limited usage. It's free.
+
+
+849
+02:03:00.714 --> 02:03:02.974
+Krish NAik: Okay, so here you can seeâ€¦
+
+
+850
+02:03:03.734 --> 02:03:14.613
+Krish NAik: 10 million plus global users, monthly tokens, 600 trillion. So really, many, many use OpenRouter. So here also you can look into models.
+
+
+851
+02:03:14.674 --> 02:03:34.334
+Krish NAik: section, and then you can search here for free. I think somewhere, pricing, output pricing, let me see, is there something free? Yes, in the free. Okay. Then, in the free section, click on text. From here, you'll be getting what are the free models which are available, like LINQ 3.1 Flash.
+
+
+852
+02:03:34.874 --> 02:03:46.734
+Krish NAik: Really a good one that you can test it out. Liquid AI models are there, NVIDIA Nemotron 3.5 Lightning free models. So here you have a lot of free models that you can actually use it.
+
+
+853
+02:03:47.134 --> 02:03:54.133
+Krish NAik: Okay, so hereâ€¦ Let me just click on sign in.
+
+
+854
+02:03:54.304 --> 02:03:59.114
+Krish NAik: I think sign in, I already might have an account here.
+
+
+855
+02:04:00.504 --> 02:04:08.574
+Krish NAik: And, if you guys are using crypto, the easiest way, like, simply take one USDT.
+
+
+856
+02:04:08.684 --> 02:04:19.553
+Krish NAik: you can do the recharge. Generally, for my open router purchases, you can use any other, like, credit card billing also, that I use. And so, from here, you have the dedicated API key section.
+
+
+857
+02:04:19.984 --> 02:04:26.534
+Krish NAik: Okay, and you can create a new key, and then you can start working with free models.
+
+
+858
+02:04:27.494 --> 02:04:35.354
+Krish NAik: So, this is also fine. So, if you want to useâ€¦ so, Lanchon has integration with majorly all the providers.
+
+
+859
+02:04:37.294 --> 02:04:43.753
+Krish NAik: So that's whyâ€¦ Remember, you use your own keys. Based on that, you can change it.
+
+
+860
+02:04:43.974 --> 02:04:46.654
+Krish NAik: Pravavi, I might be working with OpenAI.
+
+
+861
+02:04:47.174 --> 02:04:53.164
+Krish NAik: So, for OpenAI also, I will show you. So, OpenRouter, this is where you get free models. Now, goingâ€¦
+
+
+862
+02:04:53.814 --> 02:05:01.174
+Krish NAik: I will be talking with respect to propit. So let me just open platform dot open AI platform.
+
+
+863
+02:05:01.414 --> 02:05:02.783
+Krish NAik: Put me a home.
+
+
+864
+02:05:06.304 --> 02:05:09.323
+Krish NAik: SARP API, no, that is Google search, Amit.
+
+
+865
+02:05:11.304 --> 02:05:15.684
+Krish NAik: Alright, so here you can see I have few balance left.
+
+
+866
+02:05:15.864 --> 02:05:18.094
+Krish NAik: I've not used it for a long time.
+
+
+867
+02:05:18.764 --> 02:05:20.424
+Krish NAik: Butâ€¦
+
+
+868
+02:05:20.594 --> 02:05:29.223
+Krish NAik: In this particular section, if I try to open, here also you will be getting API keys. So, this is the platform. I'm sharing the link.
+
+
+869
+02:05:29.414 --> 02:05:35.743
+Krish NAik: If we wantâ€¦ You can have a look into that one.
+
+
+870
+02:05:42.444 --> 02:05:45.584
+Krish NAik: I'm adding all the parallel links here also.
+
+
+871
+02:05:46.064 --> 02:05:49.174
+Krish NAik: Bookmark, open router also, I will add it.
+
+
+872
+02:05:51.754 --> 02:05:54.014
+Krish NAik: Directly, I'm adding the links.
+
+
+873
+02:05:54.274 --> 02:05:58.303
+Krish NAik: For the direct keys page. Exactly, very good.
+
+
+874
+02:06:00.314 --> 02:06:01.614
+Krish NAik: So
+
+
+875
+02:06:01.844 --> 02:06:09.604
+Krish NAik: From here, you have to generallyâ€¦ so, for example, if I check my users section, or some, like, API keys, if I goâ€¦
+
+
+876
+02:06:09.994 --> 02:06:14.143
+Krish NAik: Directly create a new secret. You can see so manyâ€¦
+
+
+877
+02:06:14.414 --> 02:06:18.983
+Krish NAik: That I have right now. All of them are pretty much revoked right now.
+
+
+878
+02:06:21.904 --> 02:06:27.454
+Krish NAik: Alright, so you can simply create an open AIC also, but just be sure here, I think.
+
+
+879
+02:06:27.704 --> 02:06:34.054
+Krish NAik: Where is that, billing, billing, billing? Because little bit, they have changed the UI.
+
+
+880
+02:06:34.624 --> 02:06:36.573
+Krish NAik: Search for Billing.
+
+
+881
+02:06:36.844 --> 02:06:41.634
+Krish NAik: I think under billing, yes, add credit cycle, they have to use one.
+
+
+882
+02:06:42.024 --> 02:06:46.974
+Krish NAik: So, minimum, whenever you try to buy credits, There isâ€¦
+
+
+883
+02:06:47.294 --> 02:06:54.344
+Krish NAik: The minimum, is $5, between 5, so probably you can start always with 5, okay?
+
+
+884
+02:06:56.594 --> 02:07:07.334
+Krish NAik: Minimum 5 that you can add, then only. I think if you add $1, you cannot continue. So, minimum 5, 490. So, based on that, you can check from here also.
+
+
+885
+02:07:10.914 --> 02:07:17.834
+Krish NAik: I feel that these are more than enough. Is there anybody who will be working with Anthropic and others?
+
+
+886
+02:07:18.614 --> 02:07:20.224
+Krish NAik: Is there anybody?
+
+
+887
+02:07:28.404 --> 02:07:38.194
+Krish NAik: You can use Anthropic also, because in my Anthropic API is really, like, Iâ€¦ Androidâ€¦ Muscle from this group.
+
+
+888
+02:07:38.774 --> 02:07:39.794
+Krish NAik: Directly.
+
+
+889
+02:07:40.704 --> 02:07:44.014
+Krish NAik: This is for Claude. Okay.
+
+
+890
+02:07:46.764 --> 02:07:47.614
+Krish NAik: Moon
+
+
+891
+02:08:02.294 --> 02:08:13.153
+Krish NAik: You can use anything, guys, totally up to you. So, here also you can see, like, API keys are there that I have previously used in other places.
+
+
+892
+02:08:14.614 --> 02:08:16.684
+Krish NAik: Soâ€¦
+
+
+893
+02:08:19.914 --> 02:08:28.993
+Krish NAik: credit cards. So, simply, here also you need to purchase, as this is proprietary, guys, again. So, if I go to credit sectionâ€¦
+
+
+894
+02:08:31.964 --> 02:08:36.673
+Krish NAik: Organization billing settings, so probably from here, as you can see.
+
+
+895
+02:08:37.224 --> 02:08:49.054
+Krish NAik: Because previously, I think OpenAI used to provide in free close to $5, but they have removed that. Okay, so right now, as you can see here, I do a few credits, so probably I might use it.
+
+
+896
+02:08:49.464 --> 02:08:57.903
+Krish NAik: But, this is whereâ€¦ again. So, you can create the API keys as simple as that. So, so many options, I will keep this one also.
+
+
+897
+02:08:58.174 --> 02:09:00.104
+Krish NAik: In the chat, if you want.
+
+
+898
+02:09:04.784 --> 02:09:14.023
+Krish NAik: Use anything. You are not restricted just to use these. I hope everybody gets the idea. The integration can be done as simple as that.
+
+
+899
+02:09:15.984 --> 02:09:18.223
+Krish NAik: You can use anything, Ahmed, again.
+
+
+900
+02:09:19.514 --> 02:09:31.794
+Krish NAik: Now, alright, can you use the open platform for storing the API key? As well, open platform, keep it private. Always kill API, don't expose it anywhere else.
+
+
+901
+02:09:33.194 --> 02:09:52.243
+Krish NAik: I think, majorly, I have shown you, but the idea I see, majorly all the API providers are OpenAI compatible. So, using the OpenAI package, you have to just change the base URL, and then you can change it, like, the API key for that particular provider, and you can actually start using.
+
+
+902
+02:09:52.814 --> 02:10:05.774
+Krish NAik: Because in our previous batches, we have shared credits to multiple services, because we work with a dedicated provider, the Mish API. From there, in our previous batches, we have done it. But right now, there is noâ€¦
+
+
+903
+02:10:05.814 --> 02:10:16.803
+Krish NAik: such offers or something like that, as it was previously new platform. So, simply, I will suggest start with Grok and Gemini, and then probably you can switch to OpenAI.
+
+
+904
+02:10:16.894 --> 02:10:20.804
+Krish NAik: Because at the end of the day, these are the actual models which are being used.
+
+
+905
+02:10:21.374 --> 02:10:22.634
+Krish NAik: In the real world.
+
+
+906
+02:10:24.554 --> 02:10:28.413
+Krish NAik: Which one you will prepare? I will always prepare OpenAI.
+
+
+907
+02:10:28.964 --> 02:10:29.794
+Krish NAik: Okay.
+
+
+908
+02:10:35.044 --> 02:10:38.434
+Krish NAik: Alright, so now, I hope this part is clear.
+
+
+909
+02:10:39.394 --> 02:10:40.654
+Krish NAik: Yesâ€¦
+
+
+910
+02:10:40.874 --> 02:10:47.293
+Krish NAik: Google, you want to use anything, you use it. Again, just for your clarity, you can use anything.
+
+
+911
+02:10:47.773 --> 02:10:48.603
+Krish NAik: Okay.
+
+
+912
+02:10:49.763 --> 02:10:55.573
+Krish NAik: Now, Faruk is asking, but API usage for OpenAI and Anthropic cost huge as compared to
+
+
+913
+02:10:55.824 --> 02:11:09.044
+Krish NAik: Monthly$20 plan. Yes, for sure. The$20 API credits if you are purchasing, rather than if you are purchasing a Claude Code$20 plan. Now, those are very specific, built for coding only, you have to understand.
+
+
+914
+02:11:11.424 --> 02:11:14.683
+Krish NAik: In that case, I prefer DeepSeek much more.
+
+
+915
+02:11:22.773 --> 02:11:28.203
+Krish NAik: Yes, it changes. Like, everybody is bringing their offers, Farooq, based on that.
+
+
+916
+02:11:28.564 --> 02:11:38.193
+Krish NAik: Like, I think in July 15 to August 20, Claude was offering 50% lesser credit usage on their
+
+
+917
+02:11:38.214 --> 02:11:58.104
+Krish NAik: Sonic model that got launched. So whenever they are launching new models with the model launch, they always offer some type of promos. So right now, I think for the Haiku model that they have launched, again, some promo is there. So whenever any family is launching any model, okay, proprietary models, you will be getting some type of offers.
+
+
+918
+02:11:58.214 --> 02:12:04.053
+Krish NAik: And right now, the state of the art, like GPT, Astra, really, really, really good.
+
+
+919
+02:12:06.513 --> 02:12:11.064
+Krish NAik: Just DeepSeek also has API keys? Yes, DeepSeek also has API keys.
+
+
+920
+02:12:13.064 --> 02:12:21.184
+Krish NAik: Similarly, you can sign up. Quinn also has API keys. Quinn, DeepSeek, Minimax, Kimi, everyone has them.
+
+
+921
+02:12:21.544 --> 02:12:40.663
+Krish NAik: Okay, so you have to just go into their platform on a very similar pattern, go into that API section and create one API key. But again, everybody is not providing free modules. That's the part that you need to be confirmed about. If they are providing free, then only it makes sense to sign up and
+
+
+922
+02:12:40.804 --> 02:12:42.204
+Krish NAik: get an API key.
+
+
+923
+02:12:45.924 --> 02:12:48.823
+Krish NAik: Yes, amit, that is not the only one.
+
+
+924
+02:12:53.584 --> 02:12:57.924
+Krish NAik: DeepSeek API key link? DeepSeek directly is in DeepSeek.
+
+
+925
+02:12:58.134 --> 02:12:59.543
+Krish NAik: Login, you can do it.
+
+
+926
+02:13:00.484 --> 02:13:05.494
+Krish NAik: I use dips. Generally, I prefer, the best one
+
+
+927
+02:13:05.924 --> 02:13:20.124
+Krish NAik: The cheapest one that you can get is, I prefer working a lot with that one. So here also you can do, and I think here you can go settings, somewhere around here the billing will come.
+
+
+928
+02:13:20.894 --> 02:13:26.434
+Krish NAik: Data profile about the DeepSec harness is really good.
+
+
+929
+02:13:26.674 --> 02:13:31.474
+Krish NAik: API credits, I think this is chat, it's like, where is that page?
+
+
+930
+02:13:32.054 --> 02:13:36.853
+Krish NAik: DeepSeek, I think this is the one, the platform.deepseek, yes.
+
+
+931
+02:13:36.964 --> 02:13:42.093
+Krish NAik: From here, if you want, you can do that also. It's platform.deepseek.
+
+
+932
+02:13:44.744 --> 02:13:47.943
+Krish NAik: Diptych models are really good, and one of the cheapest ones.
+
+
+933
+02:13:48.694 --> 02:13:58.974
+Krish NAik: And the cheapest plan in the market right now that you can explore is from Command Port, the $1 plan. Okay, when I use it, this is just like my backup backup plan.
+
+
+934
+02:14:01.354 --> 02:14:07.233
+Krish NAik: So this is the best one. So if you go, I think everybody can spend at least $1.
+
+
+935
+02:14:07.864 --> 02:14:26.893
+Krish NAik: Okay, so in $1, you get close to $10 of credits, and very specifically, you can see, like, $10 on which model, like GLM5.2 from the zifu.ai family. This is really a goodâ€¦ this is a coding plan provider, but you can use it to send your information.
+
+
+936
+02:14:27.074 --> 02:14:40.304
+Krish NAik: So this alsoâ€¦ I actively used this plan for a very long time, and their RTMS is also really good. So that's why, like, $1 that you can actually use it. So I'm sharing this.
+
+
+937
+02:14:41.114 --> 02:14:53.443
+Krish NAik: Otherwise, like, OpenCodeGo is there, but again, it's $10. So, the $10 plan, I don't want to suggest. I feel that this is where you get access to so many different models. Like, see, guys, you have free models also.
+
+
+938
+02:14:53.594 --> 02:14:57.634
+Krish NAik: In $1, you have free as well as some paid models. But again.
+
+
+939
+02:14:57.984 --> 02:15:01.693
+Krish NAik: You won't be having access to OpenAI models and others.
+
+
+940
+02:15:02.374 --> 02:15:05.593
+Krish NAik: Okay, because in $1, for sure, nobody can give you everything.
+
+
+941
+02:15:09.274 --> 02:15:12.753
+Krish NAik: I have told you majorly all the providers.
+
+
+942
+02:15:16.084 --> 02:15:26.983
+Krish NAik: If you want to check that working labs, Raja Gopal search working labs and then add that GitHub, you will be getting a dedicated GitHub and other things.
+
+
+943
+02:15:29.054 --> 02:15:45.913
+Krish NAik: Alright, so I think I've showed you so many providers, and really, the list is long, long, long, long, long, long, it keeps on going. Okay, so let's now jump back to our notebook. Now, I have told you API keys. The next thing that I want to tell you today, because it's the Olama.
+
+
+944
+02:15:46.024 --> 02:15:52.524
+Krish NAik: How many of you are working with Ollama? Please do download Ollama according to your operating system.
+
+
+945
+02:15:52.654 --> 02:15:56.464
+Krish NAik: So download Ollama for Windows. So if you go to the downloads page.
+
+
+946
+02:15:56.774 --> 02:15:59.484
+Krish NAik: According to your system, you can download it.
+
+
+947
+02:16:00.594 --> 02:16:07.194
+Krish NAik: I think they have got, because in Windows also, you can, ulama.com, yes.
+
+
+948
+02:16:11.494 --> 02:16:12.254
+Krish NAik: Cheers.
+
+
+949
+02:16:14.804 --> 02:16:17.554
+Krish NAik: Use DeepSeek by sending.
+
+
+950
+02:16:20.384 --> 02:16:23.104
+Krish NAik: So, here also you have dedicated models.
+
+
+951
+02:16:23.314 --> 02:16:34.623
+Krish NAik: As you can see, DeepSeek, GLM, Mistral. Okay, so for our local implementations, you have a dedicated notebook for Ollama. In that case, it is required.
+
+
+952
+02:16:34.624 --> 02:16:51.884
+Krish NAik: According to your operating system, I think, you can directly search, like, here, Mac is there, Linux is there, Windows is there. So, according to your operating system, you can download it. Like, download manually option is also there. It will be a .exe file.
+
+
+953
+02:16:52.084 --> 02:17:02.974
+Krish NAik: In Mac OS also, you have the DMG image. Linux, I think they don't have that image. So, just be sure it is available in your system.
+
+
+954
+02:17:03.674 --> 02:17:15.073
+Krish NAik: So do the installation today only, because when I'll be discussing Olama, at least I don't need to tell you the installation steps. So please do the installation, and at least try to use a lightweight model.
+
+
+955
+02:17:17.604 --> 02:17:26.554
+Krish NAik: Because we will be working with local models also, no? That's why. This is for your local LLM execution. It means that no API keys.
+
+
+956
+02:17:26.884 --> 02:17:31.913
+Krish NAik: Directly in our local, I'll be doing it. So, for example, let me open Olama once.
+
+
+957
+02:17:33.794 --> 02:17:38.453
+Krish NAik: In my system. I really like, sometimes I do use Olama.
+
+
+958
+02:17:43.394 --> 02:17:47.533
+Krish NAik: I think Olama has started. Fine. Let me just open a terminal.
+
+
+959
+02:17:47.664 --> 02:17:49.644
+Krish NAik: Moment of Steam.
+
+
+960
+02:17:56.624 --> 02:18:03.044
+Krish NAik: Okay, so here, Polamaâ€¦ And if I just actually hit enter.
+
+
+961
+02:18:04.534 --> 02:18:22.124
+Krish NAik: you will see that these are the options that we are getting. Okay. Now, simply, I will do an OLAMA list. What are the models which are available in my system? But only after the installation of OLAMA, it is possible. So, right now, if you can really, look here, like, Qwen3â€¦
+
+
+962
+02:18:22.204 --> 02:18:28.134
+Krish NAik: 8 billion model. Now, these are small models. Please, like, according to your system.
+
+
+963
+02:18:28.234 --> 02:18:36.414
+Krish NAik: Download the models, like 1 billion model, 4 billion, the idea is notâ€¦ If you go here, please look into lighter models.
+
+
+964
+02:18:37.414 --> 02:18:44.654
+Krish NAik: Okay, and local. I will simply change it to local. The idea is, let's keep it simple.
+
+
+965
+02:18:44.804 --> 02:18:53.884
+Krish NAik: And then download size up to 8 GB. Let me just change it. And from here you'll be getting lightweight models like LFM 2.5.
+
+
+966
+02:18:53.984 --> 02:19:11.224
+Krish NAik: Gemma, we'll be having, Quinn models also, Lama 3.1, you can see 8 billion models, like DeepSeek R1, 1.5 billion. So, according to your system, if you have 16 GB RAM, something 1 billion model only, I will download it, not more than that.
+
+
+967
+02:19:11.224 --> 02:19:28.113
+Krish NAik: If you have 24 GB, 32 GB, then I prefer close to like 4 billion or 8 billion. But again, they will be slow. If you have a GPU, it will be much more faster. But if you are making it run on your CPU, they will be slower. So just try to use something on the lower end.
+
+
+968
+02:19:28.304 --> 02:19:35.864
+Krish NAik: Less, like, 8 billion is the max, don't cross 8 billion. If you have 32 gigs, 8 billion is fine.
+
+
+969
+02:19:36.074 --> 02:19:41.103
+Krish NAik: Okay, if you have lesser than that, then try to execute lower models, like 2GB.
+
+
+970
+02:19:41.254 --> 02:19:49.093
+Krish NAik: Okay, like 1.5 billion here. Then the Queen 3 models, 0.6 billion, 1.7 billion.
+
+
+971
+02:19:49.184 --> 02:20:05.213
+Krish NAik: Okay, now these type of models. So, for example, how to download a model? First of all, do the installation, and then tell me, yes, Paul, it is available in my system. So, for example, if I go here, Olama, and then if I do an hyphenation version.
+
+
+972
+02:20:05.484 --> 02:20:15.293
+Krish NAik: You will see my version of Olama, so in your system also this should be available, so please do the installation today so that at least in future we won't be spending time on the installation.
+
+
+973
+02:20:17.114 --> 02:20:24.773
+Krish NAik: I have downloaded the .exe file, how can I choose here? Just do the installation of the file, and then from terminal, just open Olam.
+
+
+974
+02:20:36.034 --> 02:20:39.894
+Krish NAik: Leave these things I really need. I will open the chat window.
+
+
+975
+02:20:40.634 --> 02:20:42.434
+Krish NAik: Do I have aâ€¦
+
+
+976
+02:20:54.604 --> 02:20:57.243
+Krish NAik: And here you can just pass it any prompt.
+
+
+977
+02:20:57.644 --> 02:21:00.373
+Krish NAik: Tell me the Python code to build.
+
+
+978
+02:21:01.674 --> 02:21:03.304
+Krish NAik: A program for.
+
+
+979
+02:21:03.864 --> 02:21:05.573
+Krish NAik: The Fivona PCDs.
+
+
+980
+02:21:07.524 --> 02:21:15.783
+Krish NAik: So, something like this. Now, this will be slow, for sure, this would be super fast, as I passed this question to an 8 billion model.
+
+
+981
+02:21:16.104 --> 02:21:23.833
+Krish NAik: All right. And you can say by default thinking. So yes, reasoning is there in this particular model.
+
+
+982
+02:21:24.034 --> 02:21:25.833
+Krish NAik: Just to show you this one.
+
+
+983
+02:21:27.894 --> 02:21:34.373
+Krish NAik: Yeah, so simply you can chat it, but remember, this will be slow, because it is running in my own system right now.
+
+
+984
+02:21:35.674 --> 02:21:39.113
+Krish NAik: Olama has a chat window? Yes, I've opened the chat window only, no?
+
+
+985
+02:21:42.234 --> 02:21:51.883
+Krish NAik: Olama even has a cloud. They have the paid model, like, the paid plans, like the $20 plan that they have, but right now, you reallyâ€¦ the idea isâ€¦
+
+
+986
+02:21:52.084 --> 02:21:59.694
+Krish NAik: Olama with local, that will be true. So please do the installation, and then from terminal, have a check, Olama hyphen hyphen version.
+
+
+987
+02:22:00.004 --> 02:22:02.914
+Krish NAik: And then I'll be telling you how to download the modules.
+
+
+988
+02:22:03.654 --> 02:22:08.974
+Krish NAik: You can see right now, because of this is a thinking model, really, this is taking time.
+
+
+989
+02:22:09.144 --> 02:22:11.084
+Krish NAik: For the final response.
+
+
+990
+02:22:18.284 --> 02:22:25.914
+Krish NAik: Yes, for Mac, you have dedicated MLX modules, those are much more faster. And right now, I don't want to make it system-specific.
+
+
+991
+02:22:35.244 --> 02:22:47.284
+Krish NAik: Yes, all of these models are quantized. Anything that you look in Ollama, usually they will beâ€¦ some type of quantization will be applied. Not necessarily FP16, it can be int, also int8.
+
+
+992
+02:22:49.954 --> 02:22:59.823
+Krish NAik: How did you open this chat window? Just open this one. Here you have this button. In Windows, it will be different, but I feel that it will be pretty much similar.
+
+
+993
+02:23:01.774 --> 02:23:03.664
+Krish NAik: So here you can see, just likeâ€¦
+
+
+994
+02:23:03.804 --> 02:23:06.733
+Krish NAik: to GPT that's trying to build the code.
+
+
+995
+02:23:08.324 --> 02:23:10.794
+Krish NAik: Now, this is the function, and finallyâ€¦
+
+
+996
+02:23:10.964 --> 02:23:23.764
+Krish NAik: This is the main, and they have called it. Now, the explanation and other things are coming. Slowly, slowly generating, but fine, because this is my system, and I don't have a GPU in my system.
+
+
+997
+02:23:31.114 --> 02:23:34.743
+Krish NAik: Yes, this works locally without internet.
+
+
+998
+02:23:35.414 --> 02:23:37.114
+Krish NAik: Exactly correct.
+
+
+999
+02:23:39.924 --> 02:23:45.503
+Krish NAik: Please let me know once the installation is done. Then, in the next step, we'll be downloading.
+
+
+1000
+02:23:50.434 --> 02:24:00.413
+Krish NAik: No, sign up is not required in olama.com. You don't need to really sign up. Just go to the download page and download Olama for your system. That is the only thing.
+
+
+1001
+02:24:06.894 --> 02:24:19.443
+Krish NAik: Once it's done, please let me know in the chat, done. Then I will proceed to the next step of downloading. Once the installation is done, verify it from your terminal, or open the Olama window, something like that, please do it.
+
+
+1002
+02:24:25.044 --> 02:24:27.433
+Krish NAik: Mine one is M1 Pro.
+
+
+1003
+02:24:30.174 --> 02:24:33.834
+Krish NAik: In Mac systems, you have a unified memory.
+
+
+1004
+02:24:34.554 --> 02:24:36.294
+Krish NAik: GPU plus CPU.
+
+
+1005
+02:24:50.594 --> 02:24:52.773
+Krish NAik: Sign up was not required part.
+
+
+1006
+02:24:53.694 --> 02:25:02.594
+Krish NAik: It's only the download. You have to just download it and install it in your system, that's the only requirement. And after that, you can start downloading the mod.
+
+
+1007
+02:25:06.604 --> 02:25:10.743
+Krish NAik: So please do it, and then let me know that it's done.
+
+
+1008
+02:25:12.014 --> 02:25:16.424
+Krish NAik: Probably, in your system, there are more models. Like, I have done Olaman list.
+
+
+1009
+02:25:16.664 --> 02:25:22.513
+Krish NAik: Okay, so here I have different models. In your case, it might not be there, but that's totally fine, it's up to me.
+
+
+1010
+02:25:23.114 --> 02:25:25.894
+Krish NAik: Because you will be downloading the model for the first time.
+
+
+1011
+02:25:26.024 --> 02:25:34.604
+Krish NAik: Yes, Olama version might be new. In our case, you can see it's telling me restart to update. So probably a restart is required.
+
+
+1012
+02:25:34.874 --> 02:25:38.584
+Krish NAik: But, fine, the version of Olamma doesn't matter.
+
+
+1013
+02:25:39.134 --> 02:25:41.694
+Krish NAik: Because I use Ulama rarely.
+
+
+1014
+02:25:42.034 --> 02:25:42.724
+Krish NAik: That'sâ€¦
+
+
+1015
+02:25:52.494 --> 02:25:54.314
+Krish NAik: I never told.
+
+
+1016
+02:25:56.194 --> 02:26:03.493
+Krish NAik: Olama.com to use a local module. Deepak. I told go to Olama.com and download.
+
+
+1017
+02:26:03.624 --> 02:26:05.743
+Krish NAik: The installer. That is the main thing.
+
+
+1018
+02:26:10.624 --> 02:26:13.943
+Krish NAik: How to debug the downloaded model? You cannot,
+
+
+1019
+02:26:14.174 --> 02:26:18.083
+Krish NAik: Debug means what do you exactly want to do, Ramakrishna? Please tell me that.
+
+
+1020
+02:26:19.294 --> 02:26:23.953
+Krish NAik: Can we download it in Office laptop? Not sure, just check with your IT team.
+
+
+1021
+02:26:24.094 --> 02:26:26.574
+Krish NAik: Is it safe or not, Kriti?
+
+
+1022
+02:26:26.784 --> 02:26:30.334
+Krish NAik: Okay, because really I cannot tell you directly.
+
+
+1023
+02:26:36.534 --> 02:26:43.694
+Krish NAik: Shivangsâ€¦ Try with a lower-end model, something like 0.6 billion.
+
+
+1024
+02:26:44.944 --> 02:26:46.784
+Krish NAik: In your case, if you want.
+
+
+1025
+02:26:47.894 --> 02:26:53.723
+Krish NAik: Okay, less than 1 billion parameter search, like, 0.5 billion in that way, you canâ€¦
+
+
+1026
+02:26:53.834 --> 02:26:58.493
+Krish NAik: If you have lesser RAM, and the processor is also pretty much on.
+
+
+1027
+02:26:58.914 --> 02:27:05.943
+Krish NAik: Okay, PR Patel, you were telling, I have these models, fine, if you have these models, not an issue, you can use them.
+
+
+1028
+02:27:06.244 --> 02:27:16.684
+Krish NAik: 234 million, can I use this as per myâ€¦ I don't know anybody's laptop configuration, guys, so if you have a 16 gigs of RAM, I think you can execute
+
+
+1029
+02:27:16.854 --> 02:27:18.883
+Krish NAik: 4 billion model.
+
+
+1030
+02:27:20.844 --> 02:27:24.094
+Krish NAik: But again, try to use lesser than 4 B.
+
+
+1031
+02:27:34.324 --> 02:27:35.684
+Krish NAik: You can see?
+
+
+1032
+02:27:35.944 --> 02:27:51.634
+Krish NAik: After the restart, it got the update, and right now, my Olamo version has been updated according to yours. So please let me know, everybody has done it. Now, let's start with downloading the model. What model I don't have? Let's see, and then I will download BaseComp3.
+
+
+1033
+02:27:52.394 --> 02:27:56.924
+Krish NAik: So, something like 5 models, but again, I will be downloading much more.
+
+
+1034
+02:27:57.064 --> 02:28:01.593
+Krish NAik: They are here. You can select what type of models. I don't need embedding models.
+
+
+1035
+02:28:01.694 --> 02:28:05.053
+Krish NAik: Let's start with thinking models. Okay.
+
+
+1036
+02:28:05.184 --> 02:28:08.593
+Krish NAik: And thinking models here, Aptiv download size.
+
+
+1037
+02:28:09.624 --> 02:28:17.143
+Krish NAik: Okay, so, ornate tab, really, the number of pages that you have, 12 out of 245.
+
+
+1038
+02:28:19.064 --> 02:28:22.454
+Krish NAik: Let's open 23 for now.
+
+
+1039
+02:28:23.784 --> 02:28:28.703
+Krish NAik: Now, if you want to download a model, you have to write the command olamar.
+
+
+1040
+02:28:28.944 --> 02:28:30.893
+Krish NAik: Pull or run.
+
+
+1041
+02:28:31.104 --> 02:28:35.773
+Krish NAik: So there are two commands. Olamapul will only download the model.
+
+
+1042
+02:28:35.974 --> 02:28:40.583
+Krish NAik: But if you want to run the model, in that case, Olamar run.
+
+
+1043
+02:28:43.174 --> 02:28:44.594
+Krish NAik: So what you can do?
+
+
+1044
+02:28:44.924 --> 02:28:54.513
+Krish NAik: Excuse me, guys. So, from here, just select something, a lighter version. So, for example, if you want to download this one, okay? What you can do?
+
+
+1045
+02:28:54.664 --> 02:29:02.304
+Krish NAik: Olama run 23 8 billion model. So simply copy this command and paste it here.
+
+
+1046
+02:29:05.034 --> 02:29:05.954
+Krish NAik: Okay.
+
+
+1047
+02:29:06.434 --> 02:29:10.233
+Krish NAik: This is a simple thing, and then it will start. So, in our case.
+
+
+1048
+02:29:11.214 --> 02:29:17.194
+Krish NAik: I have a query 3.5. Let's start with a 0.6 billion.
+
+
+1049
+02:29:18.144 --> 02:29:24.074
+Krish NAik: Ulamar Run. This is a lighter weight model. Sorry, let's go back.
+
+
+1050
+02:29:25.404 --> 02:29:28.643
+Krish NAik: No, 0.6â€¦
+
+
+1051
+02:29:33.564 --> 02:29:43.433
+Krish NAik: The lightest one, saying GBs, please check the size in GBs. The smallest one that you have is QEN34 billion. I think already I have that in my system.
+
+
+1052
+02:29:43.974 --> 02:29:46.884
+Krish NAik: 23.
+
+
+1053
+02:29:48.644 --> 02:29:56.113
+Krish NAik: 8 billion, I have 3.5, 3.5. Fine, let me take the, 234 billion one.
+
+
+1054
+02:30:00.964 --> 02:30:04.413
+Krish NAik: The idea is not to download the same model again in my system.
+
+
+1055
+02:30:08.284 --> 02:30:18.743
+Krish NAik: Can you see? It's pretty much just like Docker, you do Docker pull and the name of the image, a very similar strategy. Now, 2.5 GB that will be downloaded in my system.
+
+
+1056
+02:30:20.354 --> 02:30:25.204
+Krish NAik: And probably because of this download, Internet.
+
+
+1057
+02:30:25.624 --> 02:30:35.003
+Krish NAik: Little bit, unstability can come, but at least the download will be faster. So in your case, it's not necessary use of 4 billion model guys, but again.
+
+
+1058
+02:30:35.374 --> 02:30:37.584
+Krish NAik: Use a lighter version.
+
+
+1059
+02:30:37.944 --> 02:30:42.394
+Krish NAik: That is the main idea. So whichever model that you prefer, please do use.
+
+
+1060
+02:30:42.584 --> 02:30:46.483
+Krish NAik: I've used a 0.8 billion, totally fine, I have no issues with that.
+
+
+1061
+02:30:47.244 --> 02:30:56.733
+Krish NAik: Now, if you have written a run and not pull, then automatically the terminal chat interface will open up once the model is available.
+
+
+1062
+02:30:57.184 --> 02:30:59.693
+Krish NAik: So, let's wait.
+
+
+1063
+02:31:05.054 --> 02:31:10.644
+Krish NAik: Where to search these models? Pull it directly, you have the search button.
+
+
+1064
+02:31:10.834 --> 02:31:15.503
+Krish NAik: Directly write like when from here, whichever model that you want.
+
+
+1065
+02:31:23.834 --> 02:31:26.194
+Krish NAik: Lm Studio is also fine.
+
+
+1066
+02:31:27.154 --> 02:31:28.594
+Krish NAik: I have no issues.
+
+
+1067
+02:31:30.824 --> 02:31:35.593
+Krish NAik: Yes, like, if you want to run it, you can simply do, like, Olama.
+
+
+1068
+02:31:35.924 --> 02:31:44.093
+Krish NAik: Run, and then the model with the parameter. So here, like, 0.6, this is a lighter version.
+
+
+1069
+02:31:44.824 --> 02:31:55.553
+Krish NAik: Okay, probably 1.7 billion, and also have a check into size. This is 523 MB. So, if somebody is having lower system resources.
+
+
+1070
+02:31:55.824 --> 02:31:57.923
+Krish NAik: Tribe was 0.6 billion.
+
+
+1071
+02:31:59.554 --> 02:32:01.274
+Krish NAik: How to judge?
+
+
+1072
+02:32:01.574 --> 02:32:05.013
+Krish NAik: How to judge a lightweight model? Please have a check from the size.
+
+
+1073
+02:32:07.234 --> 02:32:09.834
+Krish NAik: Partha, where do you write that?
+
+
+1074
+02:32:10.234 --> 02:32:11.753
+Krish NAik: In a terminal.
+
+
+1075
+02:32:12.434 --> 02:32:17.754
+Krish NAik: This is just my terminal, and you can see that this is a message that I can send, hi.
+
+
+1076
+02:32:19.304 --> 02:32:22.654
+Krish NAik: Andâ€¦ how are we? Something like this.
+
+
+1077
+02:32:25.694 --> 02:32:37.243
+Krish NAik: Now, this is a thinking model enabled, so that's why you can see that the complete thinking process of the language model. Okay, and then finally comes the response, hey, I'm doing great, thanks for checking.
+
+
+1078
+02:32:38.274 --> 02:32:40.574
+Krish NAik: Can you tell me the capital of France?
+
+
+1079
+02:32:46.384 --> 02:32:48.184
+Krish NAik: Yeah. So.
+
+
+1080
+02:32:53.844 --> 02:33:00.913
+Krish NAik: You can see it here. Okay, and simply, if I want to close this in the terminal, I will write slash by.
+
+
+1081
+02:33:02.034 --> 02:33:03.274
+Krish NAik: Okay, done.
+
+
+1082
+02:33:04.184 --> 02:33:09.293
+Krish NAik: So pretty much just interacting in the terminal, the same thing you can do it in the chat application also.
+
+
+1083
+02:33:09.634 --> 02:33:16.563
+Krish NAik: Okay, the Olama app with you, the same thing, because I already showed you that part, I thought about showing you the term.
+
+
+1084
+02:33:17.594 --> 02:33:21.403
+Krish NAik: So if you want to run a model as simple as that, write Olama.
+
+
+1085
+02:33:22.114 --> 02:33:33.394
+Krish NAik: Ran, and then, first of all, do a list, because this will tell you what are the models which you have. Once you know, so here I have different type of models, I have embedding models.
+
+
+1086
+02:33:33.684 --> 02:33:48.483
+Krish NAik: I have OCR models. Out of that, I am using the text-based models. So I will be writing Ollama run and let's take something like here. Ollama, sorry, I am taking Llama this time from the meta.
+
+
+1087
+02:33:48.974 --> 02:33:54.414
+Krish NAik: Okay, so let me just copy this name, and I will paste it here. Olama Ran.
+
+
+1088
+02:33:55.004 --> 02:33:58.324
+Krish NAik: I will see that chat window will come. It's loading up now.
+
+
+1089
+02:34:00.074 --> 02:34:01.544
+Krish NAik: Hello, how are you?
+
+
+1090
+02:34:06.344 --> 02:34:08.374
+Krish NAik: Based on that, it's responding.
+
+
+1091
+02:34:08.814 --> 02:34:10.864
+Krish NAik: What is the capital of Uganda?
+
+
+1092
+02:34:12.424 --> 02:34:13.274
+Krish NAik: Okay.
+
+
+1093
+02:34:16.374 --> 02:34:18.154
+Krish NAik: So, simply you can see that.
+
+
+1094
+02:34:18.464 --> 02:34:23.694
+Krish NAik: Yes, it is responding pretty much good, and simply, if I want to close the chat, bye.
+
+
+1095
+02:34:24.314 --> 02:34:25.864
+Krish NAik: Slash dot.
+
+
+1096
+02:34:27.904 --> 02:34:29.124
+Krish NAik: Hi, Hope.
+
+
+1097
+02:34:29.434 --> 02:34:31.603
+Krish NAik: Everybody, please do the testing.
+
+
+1098
+02:34:31.924 --> 02:34:34.433
+Krish NAik: From your local, and then finally tell me.
+
+
+1099
+02:34:36.384 --> 02:34:43.154
+Krish NAik: I meant, 21 GB model, if you can hold it, Because 21 chili is huge.
+
+
+1100
+02:34:43.614 --> 02:34:47.913
+Krish NAik: Your system might get a little bit slow, you might feel a little lag.
+
+
+1101
+02:34:48.964 --> 02:34:58.223
+Krish NAik: You can see my models that I have 2.5, 1, 0, 1.4, 4.9, 5.2. I generally don't prefer so much, Han.
+
+
+1102
+02:34:58.454 --> 02:35:01.473
+Krish NAik: But if you want, you can test it for sure, I have no issue with it.
+
+
+1103
+02:35:14.094 --> 02:35:16.483
+Krish NAik: Yes, you can remove the modules also.
+
+
+1104
+02:35:18.864 --> 02:35:22.214
+Krish NAik: There is no issue at that. You can remove any model house.
+
+
+1105
+02:35:32.044 --> 02:35:38.033
+Krish NAik: How to do that? Similar command, Ollama, and then you can remove the name with the command that you have.
+
+
+1106
+02:35:41.454 --> 02:35:50.024
+Krish NAik: So, simply, see guys, go into the document section, and based on that, please have a check with respect to how
+
+
+1107
+02:35:50.314 --> 02:35:54.134
+Krish NAik: So here you have the list of all the commands that you might be working with.
+
+
+1108
+02:35:54.294 --> 02:36:06.784
+Krish NAik: Now, this is a coding agent integration. If you want, you can do that, like Ollama Launch Cloud Code, Ollama Launch Codex CLI. Few integrations are available, but simply you can try that out.
+
+
+1109
+02:36:06.784 --> 02:36:20.083
+Krish NAik: So please do have a check based on that here. What are the now this is OpenAI chat completion support is there responses anthropic support. So pretty much major type of supports are available.
+
+
+1110
+02:36:20.704 --> 02:36:32.634
+Krish NAik: And this is the CLI reference, now all the commands that you want. So, for example, if you want to remove a model, just like Olama RM, remove, then Gemma 4. You can try it out.
+
+
+1111
+02:36:33.194 --> 02:36:38.513
+Krish NAik: Okay, Olama LS, you can do a Olama list, pretty much the same stuff.
+
+
+1112
+02:36:38.704 --> 02:36:47.204
+Krish NAik: If you want to sign in into your Ollama account, then you have not required in your case. So Ollama PS list of running models.
+
+
+1113
+02:36:47.594 --> 02:36:53.854
+Krish NAik: Ollama, sir, to start Ollama, so pretty much these are the commands that you need to remember.
+
+
+1114
+02:36:54.384 --> 02:36:59.403
+Krish NAik: Okay, and I feel that only 3-4 commands that you will be using, one is the pull.
+
+
+1115
+02:36:59.524 --> 02:37:10.504
+Krish NAik: One is the RM, which is the remove, and list. Majorly, I use these three. Other than that, I don't use it with a quoting agent.
+
+
+1116
+02:37:11.114 --> 02:37:14.044
+Krish NAik: But if you want later on, you can always have a look.
+
+
+1117
+02:37:17.454 --> 02:37:21.394
+Krish NAik: I am sharing the link in the chat. This is the CLI reference.
+
+
+1118
+02:37:28.034 --> 02:37:33.113
+Krish NAik: So everybody has done the installation and tested with any model. Yes or no?
+
+
+1119
+02:37:33.874 --> 02:37:35.064
+Krish NAik: Please tell me.
+
+
+1120
+02:37:38.004 --> 02:37:40.824
+Krish NAik: Others, please tell me, testing is done.
+
+
+1121
+02:37:50.494 --> 02:37:52.603
+Krish NAik: Partha, why you got messed up?
+
+
+1122
+02:37:52.714 --> 02:37:54.074
+Krish NAik: Where you are stuck.
+
+
+1123
+02:37:59.004 --> 02:38:05.234
+Krish NAik: Quentry Coder, you have used great, great, everybody, different models you have, you are using really great.
+
+
+1124
+02:38:05.694 --> 02:38:10.074
+Krish NAik: Can't, get into local. Why you can't get into local?
+
+
+1125
+02:38:10.664 --> 02:38:12.014
+Krish NAik: What is the issue?
+
+
+1126
+02:38:13.504 --> 02:38:17.993
+Krish NAik: Amit is asking, sir, if we use a local model from Ulama, we wouldâ€¦ yes, yes.
+
+
+1127
+02:38:18.274 --> 02:38:30.173
+Krish NAik: Your API calls will be redirected to the Ollama port in your local host, not any external call to the internet, just for clarity. Okay, everything will be local.
+
+
+1128
+02:38:31.564 --> 02:38:43.624
+Krish NAik: Downloading setup 1.5 GB taking some time, alright, Pulkit, that's fine, because I use the email. Fine, email is fine, see, really, you don't get up into that process path.
+
+
+1129
+02:38:43.764 --> 02:38:48.153
+Krish NAik: Partha simply, first of all, download it, install Olama in your local
+
+
+1130
+02:38:48.494 --> 02:38:52.953
+Krish NAik: Pull a model, chat with it, done. That is the only thing.
+
+
+1131
+02:38:55.344 --> 02:39:00.774
+Krish NAik: Install it, download a model, Okay, chat with it.
+
+
+1132
+02:39:02.034 --> 02:39:05.474
+Krish NAik: Those are the only things which are required. Other than that, nothing else.
+
+
+1133
+02:39:06.624 --> 02:39:13.444
+Krish NAik: Probably model downloading time can differ for everybody because it totally depends upon the Internet speeds.
+
+
+1134
+02:39:15.934 --> 02:39:20.204
+Krish NAik: Jatin is telling my Olama version is 0.40.2.
+
+
+1135
+02:39:20.374 --> 02:39:31.684
+Krish NAik: Now, first I have to pull and then run. Yes, not necessary. See, guys, if you want to directly run it, and it means, see, when you write pull, it only downloads it.
+
+
+1136
+02:39:31.964 --> 02:39:40.923
+Krish NAik: When you write run, it means first download, then run. Both the things take place. It means automatically pull is also done. Jatin.
+
+
+1137
+02:39:41.034 --> 02:39:43.264
+Krish NAik: That's the difference between pull and run.
+
+
+1138
+02:39:43.804 --> 02:39:48.163
+Krish NAik: Pull means only download. Run means download plus run it.
+
+
+1139
+02:39:49.514 --> 02:39:52.254
+Krish NAik: Do company prefer local LLMs? Yes.
+
+
+1140
+02:39:53.494 --> 02:39:56.323
+Krish NAik: For privacy and security, everybody does it.
+
+
+1141
+02:39:59.114 --> 02:40:02.974
+Krish NAik: Generally, we prefer these LLMs because we can
+
+
+1142
+02:40:03.124 --> 02:40:06.943
+Krish NAik: Fine-tuning. That is the benefit of this.
+
+
+1143
+02:40:09.414 --> 02:40:14.683
+Krish NAik: Amit is telling, how do I invoke chat? Just write Olama Run and the name of the model.
+
+
+1144
+02:40:15.704 --> 02:40:16.594
+Krish NAik: Amit.
+
+
+1145
+02:40:16.754 --> 02:40:19.374
+Krish NAik: So, see, just check my chat.
+
+
+1146
+02:40:19.784 --> 02:40:21.543
+Krish NAik: In my chat, what I have done.
+
+
+1147
+02:40:22.104 --> 02:40:29.363
+Krish NAik: First of all, here you can see I did Olama run and then the name of the model. I think the font is visible.
+
+
+1148
+02:40:30.974 --> 02:40:46.253
+Krish NAik: Olama run, the name of the model, the same thing, I did it here also, Olama run, then the name of the model. First, do an Olama LS or list, whichever that you prefer, then get the model in, the one that you have downloaded. Olama run, simply.
+
+
+1149
+02:40:50.034 --> 02:41:03.803
+Krish NAik: What is the meaning of debugging right now? Ramakrishna, when you say how to debug, there is no debug here. It's a simple model weight that you have and you are just executing it through an inference engine. That's the only thing.
+
+
+1150
+02:41:05.794 --> 02:41:09.224
+Krish NAik: When you ask if debugging here, you cannot change model weights.
+
+
+1151
+02:41:11.104 --> 02:41:19.314
+Krish NAik: It's still cancel the download. Simply amit do a control CCC from your terminal, stop it and download a lighter version.
+
+
+1152
+02:41:21.554 --> 02:41:24.764
+Krish NAik: Ramakrishna is telling yes, we can't change the model weights.
+
+
+1153
+02:41:30.964 --> 02:41:35.983
+Krish NAik: All right, you are asking how the model was implemented, developed, no, that's a total different thing.
+
+
+1154
+02:41:36.124 --> 02:41:54.483
+Krish NAik: Because right now, you really don't need to focus on that part. That is not our main discussion. If you want for that, then you have to really, first of all, start with fine-tuning. After fine-tuning, you have to do the quantization, then you have to change the dedicated format, GGML, GGUF, those type of quantization.
+
+
+1155
+02:41:54.484 --> 02:41:57.673
+Krish NAik: And then finally this model comes out which you can run it.
+
+
+1156
+02:41:58.934 --> 02:42:02.113
+Krish NAik: That is out of the scope for the main discussion.
+
+
+1157
+02:42:03.334 --> 02:42:05.573
+Krish NAik: Alright.
+
+
+1158
+02:42:06.534 --> 02:42:08.394
+Krish NAik: Hereâ€¦
+
+
+1159
+02:42:11.424 --> 02:42:19.284
+Krish NAik: You can always change the model, but not in Olama. Later on, for fine-tuning, if I want to take Ventri, I can take it, and I can use transformers.
+
+
+1160
+02:42:19.944 --> 02:42:23.534
+Krish NAik: And I can apply any type of parameter efficient techniques.
+
+
+1161
+02:42:23.724 --> 02:42:25.684
+Krish NAik: Like Lura Q, Lura 2.
+
+
+1162
+02:42:25.824 --> 02:42:29.344
+Krish NAik: Update the weights by bringing an adapter.
+
+
+1163
+02:42:31.034 --> 02:42:34.743
+Krish NAik: Okay, Partha, at the end of the class, let me know. I am confused.
+
+
+1164
+02:42:35.674 --> 02:42:50.254
+Krish NAik: Pravin is telling I have okay not confused configured you have written I have configured the downloaded model for code implementation in BS code is pointing to my all right fine Pravin totally like yes you can redirect it you can use Olama
+
+
+1165
+02:42:50.404 --> 02:42:52.323
+Krish NAik: in GitHub Copilot.
+
+
+1166
+02:42:52.434 --> 02:42:59.004
+Krish NAik: Shivakiran is telling installed Ollama configure dip thick 1.1 billion chat also done working fine great.
+
+
+1167
+02:42:59.634 --> 02:43:06.454
+Krish NAik: I think, anybody else facing any issues, orâ€¦ Should we start?
+
+
+1168
+02:43:07.684 --> 02:43:12.824
+Krish NAik: How much time is remaining? We have 10 minutes, 15 minutes.
+
+
+1169
+02:43:14.094 --> 02:43:16.733
+Krish NAik: At least one notebook that we can start with.
+
+
+1170
+02:43:17.744 --> 02:43:23.944
+Krish NAik: Okay, Shivagraha is done. Harshest tellings are for simple high. It is taking so much time.
+
+
+1171
+02:43:24.104 --> 02:43:42.934
+Krish NAik: And there are so many thingsâ€¦ yes, it'sâ€¦ see, those are thinking models, so, with thinking enables. So, that's why, for sure, according to your system, it takes time. So, for example, there was a tool, I forgot the name of the tool, I think it was LLM Fit, something like this.
+
+
+1172
+02:43:43.544 --> 02:43:58.033
+Krish NAik: Yes, now, using this tool, it actually tells you, for your hardware, which is the best model. You can have a check on this one, so you can see this is LLM fit. In your system, which one
+
+
+1173
+02:43:58.144 --> 02:43:59.454
+Krish NAik: Will work.
+
+
+1174
+02:43:59.584 --> 02:44:02.674
+Krish NAik: Okay, so simply, like,
+
+
+1175
+02:44:03.364 --> 02:44:10.633
+Krish NAik: I think. Do I have an LLM pit just to show you? This is also really great LLM pit.
+
+
+1176
+02:44:13.684 --> 02:44:31.674
+Krish NAik: Alright, yes, I think sometime in my life I've done, otherwise, this repo is really a great one. Okay, soâ€¦ if you want to know exactly in your system what are the models which can run, from here you can get an idea. So, like, it is suggesting me a few models.
+
+
+1177
+02:44:32.294 --> 02:44:43.784
+Krish NAik: As you can see here, like MLX, like, I have an Apple machine, so MLX 3.5 MLX are dedicatedly Apple models for executing in Apple ecosystems.
+
+
+1178
+02:44:44.264 --> 02:44:55.783
+Krish NAik: Then, like, QN33.6, you can see these are the parameters. And now this is token per second, very, very important. So whenever you are executing a model in your system, you have to understand
+
+
+1179
+02:44:55.904 --> 02:44:59.424
+Krish NAik: Okay, how many tokens it can generate per second?
+
+
+1180
+02:45:00.444 --> 02:45:03.553
+Krish NAik: If the number of tokens are lower, it means that
+
+
+1181
+02:45:03.704 --> 02:45:21.034
+Krish NAik: It will be slower generation. Previously, one, one, one, one token at a time. So, using this tool, simply, you can tell it. Like, I have a CPU, like, Apple M1 Pro 10 cores, based on that RAM, which is available out of 30GB. You can see my entire system.
+
+
+1182
+02:45:21.854 --> 02:45:39.213
+Krish NAik: I hope this tool will be beneficial for you if you are really selecting. But again, not everything. You have to look into the variants which are available in Olama. So now, these are the generic ones, not only for Olama, which has been mentioned.
+
+
+1183
+02:45:41.134 --> 02:45:48.604
+Krish NAik: In Olama also, you have dedicated MLX models that you can have a look. If I go here in the Olama page, where is the Olama?
+
+
+1184
+02:45:48.814 --> 02:45:52.794
+Krish NAik: Yes, soâ€¦ I think dotsâ€¦
+
+
+1185
+02:45:57.294 --> 02:46:03.414
+Krish NAik: My documentation isâ€¦ I think you can search MLX.
+
+
+1186
+02:46:04.874 --> 02:46:09.314
+Krish NAik: So as you can see, experimental MLX backend MLX supports are there.
+
+
+1187
+02:46:09.514 --> 02:46:17.194
+Krish NAik: So, few modelsâ€¦ Let's look into some of the newest ones.
+
+
+1188
+02:46:17.934 --> 02:46:18.974
+Krish NAik: Oh, yeah.
+
+
+1189
+02:46:19.214 --> 02:46:22.884
+Krish NAik: Let's select any size. I'm just thinking, thinking right now.
+
+
+1190
+02:46:29.604 --> 02:46:35.394
+Krish NAik: I will just try to look into something on theâ€¦ as you can see, your decision models are also available.
+
+
+1191
+02:46:35.764 --> 02:46:39.143
+Krish NAik: Let's look into Qwen 3.8.
+
+
+1192
+02:46:39.994 --> 02:46:55.854
+Krish NAik: 3.8 is really a good model and you have a dedicated MLX mode. Can you see this? You can execute it for your Mac. So always check that there is something written as MLX on for Apple guys only. I am telling this is only for Apple.
+
+
+1193
+02:46:56.194 --> 02:47:00.524
+Krish NAik: If you are working with Apple, then only the MDX versions that you can use.
+
+
+1194
+02:47:00.644 --> 02:47:06.773
+Krish NAik: Whenever you are looking into any model, so you can have a check that whether that you have the MLX version or not.
+
+
+1195
+02:47:07.514 --> 02:47:09.894
+Krish NAik: Okay, so just for Apple references.
+
+
+1196
+02:47:11.804 --> 02:47:14.743
+Krish NAik: Alright, so I feel that everybody has done it.
+
+
+1197
+02:47:14.914 --> 02:47:18.103
+Krish NAik: Okay, and few people are getting, soâ€¦
+
+
+1198
+02:47:19.814 --> 02:47:28.243
+Krish NAik: Here, somebody has written, just give the machine configuration to ChatGPT. That is also fine, Praveen. If you want to use ChatGPT, for sure.
+
+
+1199
+02:47:29.054 --> 02:47:29.934
+Krish NAik: Hmmâ€¦
+
+
+1200
+02:47:32.094 --> 02:47:40.614
+Krish NAik: All right, the listing is better in LM Studio. Yeah, all right, let me just show you. But I won't be using LM Studio, but LM Studio is also really a great one.
+
+
+1201
+02:47:41.364 --> 02:47:50.993
+Krish NAik: Eventually, this isâ€¦ Okay, so here also you can directly use it. A better interface, everything will feel better.
+
+
+1202
+02:47:51.484 --> 02:47:55.383
+Krish NAik: But it comes always with that more memory usage.
+
+
+1203
+02:47:55.524 --> 02:47:57.783
+Krish NAik: But this is also simply you can use it.
+
+
+1204
+02:47:59.984 --> 02:48:04.904
+Krish NAik: Okay, so I'm sharing the link. If you want, later on, do the testing, are very similar.
+
+
+1205
+02:48:05.194 --> 02:48:06.423
+Krish NAik: 2 over lambda.
+
+
+1206
+02:48:06.824 --> 02:48:08.594
+Krish NAik: Look at just very, very simple.
+
+
+1207
+02:48:09.364 --> 02:48:12.794
+Krish NAik: But, with better UI, better experience that you will need.
+
+
+1208
+02:48:13.544 --> 02:48:14.774
+Krish NAik: All right.
+
+
+1209
+02:48:16.714 --> 02:48:28.673
+Krish NAik: Now, LM Studio part I have shown you. Here also, if you go to the models page, what are the different models which you have? DeepSeek, GLL, Queen, just like others also you'll be getting.
+
+
+1210
+02:48:30.214 --> 02:48:33.214
+Krish NAik: Yes, here also very similar approach.
+
+
+1211
+02:48:33.874 --> 02:48:48.943
+Krish NAik: But, in our course right now, we'll be working with Olama, so the major discussion. Now, there is only one person who is fitting, okay, the issue Sai Sanmukhi is telling, 500 internet server error,
+
+
+1212
+02:48:49.564 --> 02:48:52.463
+Krish NAik: Referrals for myâ€¦ I'm getting memory issues.
+
+
+1213
+02:48:52.894 --> 02:48:55.834
+Krish NAik: Yes, probably you have to downgrade the model.
+
+
+1214
+02:48:57.824 --> 02:49:04.444
+Krish NAik: Sarah Lomava from 14, I see it now, chat model drop down. Alright, Amol, great.
+
+
+1215
+02:49:04.684 --> 02:49:17.673
+Krish NAik: What is this MLX? These MLX are dedicated models only for Apple. It means, during the final export of Quadtization, they change it to an MLX format, very specifically for Apple devices, Raja Gopin, that is the idea.
+
+
+1216
+02:49:18.774 --> 02:49:23.454
+Krish NAik: Rethermin is telling is installed, it's, meshed up, alright.
+
+
+1217
+02:49:24.554 --> 02:49:34.233
+Krish NAik: Have I pasted the correct link? Web GPU or Nokia Wi-Fi? Really, have I pasted a wrong link?
+
+
+1218
+02:49:35.514 --> 02:49:39.374
+Krish NAik: LM Studio, just wait, I felt that it's a wrong link, that's why.
+
+
+1219
+02:49:39.764 --> 02:49:45.573
+Krish NAik: I might have LM Studio dot AI. It is I pasted the formula.
+
+
+1220
+02:49:47.424 --> 02:49:51.613
+Krish NAik: No, sorry, sorry, sorry, okay, just skip that one.
+
+
+1221
+02:49:52.804 --> 02:49:54.723
+Krish NAik: I will delete that one, please.
+
+
+1222
+02:49:55.354 --> 02:49:57.354
+Krish NAik: It's lmstudio.eo.
+
+
+1223
+02:49:59.004 --> 02:50:05.964
+Krish NAik: Alright, so I think now we can get back to our notebook. So, majorly, this is the first notebook that we'll be working with.
+
+
+1224
+02:50:09.414 --> 02:50:14.293
+Krish NAik: Just like Olama, Amit, with a better UI, better experience.
+
+
+1225
+02:50:14.664 --> 02:50:16.724
+Krish NAik: Okay, very similar.
+
+
+1226
+02:50:26.894 --> 02:50:30.644
+Krish NAik: Please, everybody, open, and let's start with the first notebook.
+
+
+1227
+02:50:34.614 --> 02:50:37.553
+Krish NAik: Everybody ready? Yes or no?
+
+
+1228
+02:50:40.834 --> 02:50:43.024
+Krish NAik: Or tomorrow should we start?
+
+
+1229
+02:50:43.544 --> 02:50:46.233
+Krish NAik: Because it's going to be 12 in 2 minutes.
+
+
+1230
+02:50:47.574 --> 02:50:50.933
+Krish NAik: But, should we start tomorrow, or today only?
+
+
+1231
+02:50:52.254 --> 02:51:01.364
+Krish NAik: Okay, soâ€¦ Pulkit is telling me, can we please continue tomorrow? Need to set up these things. Alright, fine, then we will continue tomorrow.
+
+
+1232
+02:51:01.664 --> 02:51:11.833
+Krish NAik: Because now, you can take an idea from here, total 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, total 14 notebooks are there.
+
+
+1233
+02:51:12.114 --> 02:51:17.524
+Krish NAik: Okay, so, like, I will startâ€¦ And, like, Octoberâ€¦
+
+
+1234
+02:51:17.624 --> 02:51:30.934
+Krish NAik: 25, 26, and that November, 4 classes I won't be taking. Dhrish will be coming, to take the classes, I won't be here in India. So, simply, like, like, I can be joining the sessions because the time zone
+
+
+1235
+02:51:30.994 --> 02:51:44.314
+Krish NAik: 5 to 6 hours of difference. So that's why the main idea is that this is the same that will be continued. After that you have dedicated LAGRA. So first of all we need to focus on RAG.
+
+
+1236
+02:51:44.424 --> 02:51:54.053
+Krish NAik: The entire thing on that. The idea is, first of all, syntactically get familiar with LangChain. Once you are familiar, then let's start building the rack.
+
+
+1237
+02:51:54.204 --> 02:52:00.193
+Krish NAik: So like easy stuff, I won't say this is very, very hard, but you need to practice it.
+
+
+1238
+02:52:00.304 --> 02:52:10.014
+Krish NAik: by your documents, take yourâ€¦ some other PDFs, like, I will be taking some PDFs. The idea is you take some different PDFs, do the testing.
+
+
+1239
+02:52:10.214 --> 02:52:25.744
+Krish NAik: Okay? Because there are a lot of other things also. Right now, in your course, you have just RAG, probably the LangChain RAG component, which will be covering, like, let's take 5 classes or 6 classes. But I have taught only RAG for 6 months.
+
+
+1240
+02:52:25.944 --> 02:52:40.874
+Krish NAik: So that's why a lot of questions might come, you can ask me at any point of time. Okay, so it's a little bit practice from your end. More practice, probably I'm teaching you LangChain. In the meantime, parallelly, if you want, as a power user, you can always explore Lama Intels.
+
+
+1241
+02:52:40.874 --> 02:52:47.744
+Krish NAik: Because right now, it's not about the only thing that I'm telling. This is just a starting point. From here, things change.
+
+
+1242
+02:52:51.024 --> 02:52:55.633
+Krish NAik: And then probably I'll be updating also a few things in the notebook. Better to start.
+
+
+1243
+02:52:55.794 --> 02:53:08.233
+Krish NAik: And tomorrow, I will stop sharing the screen, and whoever is getting some type of installation issues, raise your hand, I will ask you to share your screen. Okay, let me know. Like, Partha, you were facing some issues.
+
+
+1244
+02:53:10.694 --> 02:53:18.544
+Krish NAik: My C drive is full, I need to put it in some otherâ€¦ do those things, don't ask me those type of stuff. It's your own system thing.
+
+
+1245
+02:53:18.764 --> 02:53:32.413
+Krish NAik: 17 and 18 will beâ€¦ a class will be there, don'tâ€¦ I told you, a class will be there. Dhiraj will be taking the classes. I have told Dhiraj already, notebooks are there, I'll be sharing, but he'll be doing the entire discussion.
+
+
+1246
+02:53:34.024 --> 02:53:40.453
+Krish NAik: Santanu Banerjee Dhirga Pooja, fine. Nothing we can do. We don't give holidays on, you know, like, Dhirga Pooja.
+
+
+1247
+02:53:46.034 --> 02:53:47.034
+Krish NAik: Okay.
+
+
+1248
+02:53:47.434 --> 02:53:51.303
+Krish NAik: I think you'll be having your holidays that, 7th, 8th?
+
+
+1249
+02:53:51.534 --> 02:54:00.563
+Krish NAik: That, whatever that is coming. Like, 8th is Diwali, I think? Before that weekâ€¦ Okay, so let me just tell you in the calendar exactly.
+
+
+1250
+02:54:01.384 --> 02:54:02.214
+Krish NAik: Okay.
+
+
+1251
+02:54:02.444 --> 02:54:08.023
+Krish NAik: Like, two classes that will be off. November 1st and 2nd also, there will be classes.
+
+
+1252
+02:54:11.734 --> 02:54:16.953
+Krish NAik: It'sâ€¦ When will be your holiday? Let's book.
+
+
+1253
+02:54:18.094 --> 02:54:22.763
+Krish NAik: Yes, 7th and 8th that you have, that is all, 7th and 8th.
+
+
+1254
+02:54:23.014 --> 02:54:26.033
+Krish NAik: Other than that, after 7 and 8,
+
+
+1255
+02:54:26.184 --> 02:54:31.704
+Krish NAik: You will be back, what is that? 14th and 15th, there will beâ€¦
+
+
+1256
+02:54:32.554 --> 02:54:36.584
+Krish NAik: Classes. Okay, so that Diwali weekend is only one day.
+
+
+1257
+02:54:40.614 --> 02:54:44.984
+Krish NAik: How do we exit the chat? Yes, slash bye, slash bye, just like that.
+
+
+1258
+02:54:46.544 --> 02:54:56.593
+Krish NAik: No, no, I didn't share anything, so tomorrow we'll be starting, as everybody requested, let's start tomorrow. So people facing issues or installation issues, please raise your hand.
+
+
+1259
+02:54:56.854 --> 02:54:58.744
+Krish NAik: I will ask one by one.
+
+
+1260
+02:54:59.104 --> 02:55:05.264
+Krish NAik: Let's start, Partha, which one should I unmute? Partha phone is there, and there is one normal Partha.
+
+
+1261
+02:55:05.614 --> 02:55:06.634
+Krish NAik: Which one?
+
+
+1262
+02:55:07.344 --> 02:55:15.133
+Krish NAik: Sir, okay, can you throw some light on coming sessions? The notebooks? Go through the notebooks, you'll be getting the light.
+
+
+1263
+02:55:18.494 --> 02:55:20.584
+Krish NAik: It will be based on Lancheng.
+
+
+1264
+02:55:30.274 --> 02:55:35.973
+Krish NAik: All right, fine. Which one? Partha to top or let me start with this.
+
+
+1265
+02:55:42.354 --> 02:55:47.523
+Krish NAik: I will talk from phone, okay? And you want to share the screen, let's say.
+
+
+1266
+02:55:47.904 --> 02:55:49.314
+Krish NAik: So I have added you Partha.
+
+
+1267
+02:55:54.694 --> 02:55:55.454
+Partha phone: Hello?
+
+
+1268
+02:55:59.484 --> 02:56:00.784
+Partha phone: Hello, can you hear?
+
+
+1269
+02:56:03.964 --> 02:56:05.014
+Partha phone: Can you hear?
+
+
+1270
+02:56:05.434 --> 02:56:16.714
+Krish NAik: Alright, people who want to drop, they can drop. Tomorrow, we will then actually start Latgen. Today, all those other stories that we have gone through. But the actual content, tomorrow, the notebooks that will start.
+
+
+1271
+02:56:17.944 --> 02:56:26.483
+Krish NAik: Alright, so Partha started sharing the screen. In the meantime, anybody has any questions, they can let me in the chat. I can take them.
+
+
+1272
+02:56:29.734 --> 02:56:31.714
+Krish NAik: Partha, you areâ€¦
+
+
+1273
+02:56:31.714 --> 02:56:32.284
+Partha phone: Yeah.
+
+
+1274
+02:56:32.284 --> 02:56:35.734
+Krish NAik: Just wait, just wait once in a while to change the speaker.
+
+
+1275
+02:56:36.114 --> 02:56:38.294
+Krish NAik: Trustful. Yes, now proceed.
+
+
+1276
+02:56:38.934 --> 02:56:40.144
+Partha phone: Can you hear?
+
+
+1277
+02:56:40.144 --> 02:56:41.643
+Krish NAik: Yes, I can, I can, I can, I can.
+
+
+1278
+02:56:41.644 --> 02:56:47.403
+Partha phone: Yeah, so this is the screen, when I installed it, and
+
+
+1279
+02:56:47.404 --> 02:56:48.633
+Krish NAik: Yes, this is fine.
+
+
+1280
+02:56:49.934 --> 02:56:52.273
+Partha phone: Okay, where do I, where do I,
+
+
+1281
+02:56:52.614 --> 02:56:54.763
+Partha phone: Type that command that you were saying?
+
+
+1282
+02:56:55.074 --> 02:56:55.984
+Krish NAik: Terminal.
+
+
+1283
+02:56:58.064 --> 02:57:00.183
+Partha phone: And this is a terminal, Nikon?
+
+
+1284
+02:57:00.934 --> 02:57:07.733
+Krish NAik: Terminal in every system, in Mac you have terminal, in Windows you have command prompt.
+
+
+1285
+02:57:08.034 --> 02:57:08.734
+Partha phone: You have.
+
+
+1286
+02:57:08.854 --> 02:57:10.184
+Krish NAik: PowerShell.
+
+
+1287
+02:57:10.784 --> 02:57:11.694
+Partha phone: Yeah, okay.
+
+
+1288
+02:57:13.124 --> 02:57:13.894
+Partha phone: Come on.
+
+
+1289
+02:57:13.894 --> 02:57:15.554
+Krish NAik: This is application.
+
+
+1290
+02:57:16.124 --> 02:57:16.804
+Partha phone: Right.
+
+
+1291
+02:57:17.114 --> 02:57:23.034
+Partha phone: Okay, and that's, you said run, Olama, run?
+
+
+1292
+02:57:23.554 --> 02:57:24.144
+Krish NAik: Sure.
+
+
+1293
+02:57:24.434 --> 02:57:31.083
+Krish NAik: You can write the command here, automatically they were giving you the option to download the model. You can directly click on that also, that wasâ€¦
+
+
+1294
+02:57:31.384 --> 02:57:32.104
+Krish NAik: Right.
+
+
+1295
+02:57:33.114 --> 02:57:37.494
+Partha phone: So I type it here. Just give me one. What is that? QW.
+
+
+1296
+02:57:38.364 --> 02:57:41.384
+Partha phone: QNâ€¦ Dot Coby.
+
+
+1297
+02:57:42.654 --> 02:57:43.684
+Partha phone: Is that the one?
+
+
+1298
+02:57:44.434 --> 02:57:54.533
+Krish NAik: You can use any model. So don't ask me. According to the official page, whatever the name tag is there, copy that and paste it according to your system resources.
+
+
+1299
+02:57:55.864 --> 02:57:58.234
+Partha phone: Okay, so it's working now. Okay.
+
+
+1300
+02:58:03.154 --> 02:58:08.804
+Partha phone: The other one, theâ€¦ the environment that you were talking about, are we gonna use that tomorrow?
+
+
+1301
+02:58:09.464 --> 02:58:12.704
+Krish NAik: Yes, we'll be executing Kuchuketa notebooks.
+
+
+1302
+02:58:13.044 --> 02:58:16.714
+Krish NAik: The notebooks will be utilizing that equipment.
+
+
+1303
+02:58:19.104 --> 02:58:23.193
+Partha phone: Okay, so I think this has worked. I'll figure out what to do with the environment.
+
+
+1304
+02:58:23.764 --> 02:58:30.634
+Partha phone: And for the environment, I'm not an IT person, that's why I'm always asking you questions, which are more technical in nature.
+
+
+1305
+02:58:30.634 --> 02:58:33.154
+Krish NAik: Because everybody told Mona has also taught so.
+
+
+1306
+02:58:33.404 --> 02:58:34.074
+Krish NAik: The idea is.
+
+
+1307
+02:58:34.074 --> 02:58:42.474
+Partha phone: Yeah, he did sort of, but I am not doing that on a daily basis, that's why I don't get a chance to learn on that.
+
+
+1308
+02:58:43.074 --> 02:58:47.874
+Krish NAik: Remember that is the first thing. It means that if you are a Python developer, the first thing I.
+
+
+1309
+02:58:47.874 --> 02:58:48.374
+Partha phone: anymore.
+
+
+1310
+02:58:48.374 --> 02:58:49.214
+Krish NAik: Rectus.
+
+
+1311
+02:58:49.214 --> 02:58:54.133
+Partha phone: I'm not a developer, that's the problem. My that's my limitation. So I'm learning.
+
+
+1312
+02:58:54.134 --> 02:59:08.633
+Krish NAik: The idea is that you have taken this course to change your route. So for your day to day, any type of task that you are doing, if you want to build even a small application with respect to Python, that is the first step always. It means that we create a blank folder.
+
+
+1313
+02:59:09.274 --> 02:59:12.504
+Krish NAik: Okay, and inside that folder, we create the version.
+
+
+1314
+02:59:14.174 --> 02:59:18.363
+Partha phone: Yeah, yeah, he did go through it. I'll take a look at the notes.
+
+
+1315
+02:59:18.774 --> 02:59:21.873
+Krish NAik: Okay, just wait, I'm sharing the notes in the chat.
+
+
+1316
+02:59:22.474 --> 02:59:23.054
+Krish NAik: everyone.
+
+
+1317
+02:59:23.054 --> 02:59:23.374
+Partha phone: Yes.
+
+
+1318
+02:59:23.374 --> 02:59:24.244
+Krish NAik: Get it.
+
+
+1319
+02:59:24.954 --> 02:59:26.793
+Krish NAik: Literally type of shit.
+
+
+1320
+02:59:30.824 --> 02:59:33.184
+Krish NAik: I've added, majorly all the links.
+
+
+1321
+02:59:33.284 --> 02:59:40.053
+Krish NAik: of API keys and the notebook there. So, your encryptorsâ€¦
+
+
+1322
+02:59:40.614 --> 02:59:44.114
+Krish NAik: In the meantime, else, I think Pritam can proceed. Pritam andâ€¦
+
+
+1323
+02:59:44.254 --> 02:59:47.763
+Krish NAik: Shaishan Muthi Amit, two people I have unmuted.
+
+
+1324
+02:59:47.764 --> 02:59:49.334
+Pritam: Yeah, purely.
+
+
+1325
+02:59:51.554 --> 02:59:54.944
+Pritam: If I can share my screen, if you can give me the access to share my screen.
+
+
+1326
+02:59:54.944 --> 02:59:57.104
+Krish NAik: Already, I think he is sharing.
+
+
+1327
+02:59:57.984 --> 02:59:58.883
+Krish NAik: I will add.
+
+
+1328
+02:59:58.884 --> 03:00:00.714
+Partha phone: That's okay, he can continue.
+
+
+1329
+03:00:01.634 --> 03:00:05.194
+Krish NAik: Then parallelly, just wait. Preeta, do you want to share, no?
+
+
+1330
+03:00:05.454 --> 03:00:07.043
+Pritam: Yeah, I want to share my screen.
+
+
+1331
+03:00:07.544 --> 03:00:12.004
+Krish NAik: Okay, I have added you promoted to panelist.
+
+
+1332
+03:00:18.504 --> 03:00:20.143
+amit: Is Pritam going through right now?
+
+
+1333
+03:00:20.314 --> 03:00:22.303
+Pritam: Yeah, I'm seeing my screens.
+
+
+1334
+03:00:23.424 --> 03:00:28.103
+Krish NAik: Just wait, I'm checking multi-settings, yes, without anyâ€¦
+
+
+1335
+03:00:28.384 --> 03:00:30.724
+Krish NAik: I am looking into your script now, tell me.
+
+
+1336
+03:00:31.534 --> 03:00:36.013
+Pritam: So, let's say when I'm, going to the Olama.
+
+
+1337
+03:00:36.124 --> 03:00:40.844
+Pritam: after the installation, this page is coming. So, if I'm going to my command prompt.
+
+
+1338
+03:00:47.354 --> 03:00:56.773
+Pritam: And I'm writing Ulama. So it is asking me, it's asking me the chat to launch this. Is it required here?
+
+
+1339
+03:00:56.774 --> 03:01:01.573
+Krish NAik: No, no, no, you don't need to really do it. Just do Olama List or Olama LS.
+
+
+1340
+03:01:03.194 --> 03:01:06.423
+Krish NAik: Press escape at the right Olama space LS.
+
+
+1341
+03:01:06.574 --> 03:01:11.334
+Krish NAik: It will tell you what are the models which are available. That is the integration with coding agents.
+
+
+1342
+03:01:12.664 --> 03:01:16.523
+Krish NAik: Okay, so right now there are no models, so probably we could download it.
+
+
+1343
+03:01:18.924 --> 03:01:19.784
+Krish NAik: Okay.
+
+
+1344
+03:01:20.934 --> 03:01:26.693
+Pritam: Ullamasanâ€¦ I go for 0.3, 0.5.
+
+
+1345
+03:01:26.694 --> 03:01:31.204
+Krish NAik: Don't go with the base one. Sprawl below, sprawl below, always sprawl below first.
+
+
+1346
+03:01:32.104 --> 03:01:33.773
+Krish NAik: Look into the variants.
+
+
+1347
+03:01:33.884 --> 03:01:38.244
+Krish NAik: Okay. So probably in your system, how much RAM you have?
+
+
+1348
+03:01:38.784 --> 03:01:39.884
+Pritam: 8gb.
+
+
+1349
+03:01:40.724 --> 03:01:43.704
+Krish NAik: 8GB, then go with, that.
+
+
+1350
+03:01:44.124 --> 03:01:48.263
+Krish NAik: What is the lightest? Anything in MD which is being shown, everything is in GB.
+
+
+1351
+03:01:48.514 --> 03:01:55.283
+Krish NAik: 3.5. All right, if I go with 3.508, the correct one. Copy that tab. Olamara.
+
+
+1352
+03:01:55.414 --> 03:01:56.624
+Krish NAik: Yes, second one.
+
+
+1353
+03:01:56.774 --> 03:01:58.124
+Krish NAik: Copy that and paste it.
+
+
+1354
+03:01:58.574 --> 03:01:59.194
+Krish NAik: Oh.
+
+
+1355
+03:01:59.194 --> 03:02:00.534
+Pritam: Okay.
+
+
+1356
+03:02:04.134 --> 03:02:05.094
+Pritam: So what?
+
+
+1357
+03:02:05.594 --> 03:02:06.314
+Pritam: Shit.
+
+
+1358
+03:02:07.374 --> 03:02:08.034
+Pritam: Oh.
+
+
+1359
+03:02:12.014 --> 03:02:23.363
+Pritam: So, when, when it was showing the first time, all those, applications, like, cloud and all, what was that? When I write just Olama, it was showing to run this, what it has to do?
+
+
+1360
+03:02:23.364 --> 03:02:26.624
+Krish NAik: The idea is that it is an integration with a coding engine.
+
+
+1361
+03:02:27.394 --> 03:02:33.783
+Krish NAik: If you want to use Ollama with Cloud Code, if you want to use Ollama with OpenClaw, that's my question.
+
+
+1362
+03:02:35.294 --> 03:02:38.014
+Pritam: Okay.
+
+
+1363
+03:02:39.544 --> 03:02:40.204
+Pritam: Okay.
+
+
+1364
+03:02:40.334 --> 03:02:51.594
+Pritam: So, after installing this, do we have this, the same screen, what you've shown, like, the application screen? Or we can do same thing from the command line, both, bothâ€¦
+
+
+1365
+03:02:51.594 --> 03:02:57.763
+Krish NAik: See, I never open the application. Both are provided. Everything I can do it from the terminal.
+
+
+1366
+03:02:58.424 --> 03:03:02.603
+Krish NAik: So in whichever way you are comfortable, CLI or APT.
+
+
+1367
+03:03:04.674 --> 03:03:06.454
+Pritam: And and.
+
+
+1368
+03:03:06.684 --> 03:03:16.344
+Pritam: Let's say, this model is someâ€¦ I downloaded it in some of my server, and I want to use those, like, local model.
+
+
+1369
+03:03:16.604 --> 03:03:19.333
+Pritam: How do I make sure my, my codes
+
+
+1370
+03:03:19.444 --> 03:03:24.534
+Pritam: Point to that, like, is there anyâ€¦ are we going toâ€¦ like, just an API?
+
+
+1371
+03:03:24.824 --> 03:03:40.523
+Pritam: through the API, we can go to the Hugging Face or the API provider, and we can connect the model, and we can do. But for the locally system, this type of system, when we have the executable file, how do I connect this model to my code and perform it?
+
+
+1372
+03:03:41.634 --> 03:03:43.803
+Krish NAik: We'll be talking about that in the luncheon.
+
+
+1373
+03:03:43.804 --> 03:03:45.153
+Pritam: Okay, okay, okay, okay.
+
+
+1374
+03:03:45.674 --> 03:03:52.023
+Krish NAik: But the other question that you asked was, like, in organizations, then you have to use a proper dedicated inferencing server.
+
+
+1375
+03:03:52.704 --> 03:04:02.473
+Krish NAik: like model serving, I told. So that is what part in your syllabus like, for example, there are dedicated frameworks like Vllm, Siglan, using which you can host.
+
+
+1376
+03:04:02.814 --> 03:04:07.984
+Krish NAik: In your, so, like, self-hosting in your custom infrastructure.
+
+
+1377
+03:04:09.734 --> 03:04:10.454
+Pritam: Okay.
+
+
+1378
+03:04:10.454 --> 03:04:12.733
+Krish NAik: Then you can make the API calls directly.
+
+
+1379
+03:04:13.174 --> 03:04:14.464
+Pritam: Okay, okay.
+
+
+1380
+03:04:16.914 --> 03:04:17.584
+Pritam: Those are not.
+
+
+1381
+03:04:17.584 --> 03:04:20.263
+Krish NAik: Right now, yes, that is the path.
+
+
+1382
+03:04:25.514 --> 03:04:26.174
+Pritam: Okay.
+
+
+1383
+03:04:27.474 --> 03:04:31.864
+Pritam: I'm sorry, it is taking just oneâ€¦ it's oneâ€¦ 19 seconds.
+
+
+1384
+03:04:32.204 --> 03:04:34.763
+Krish NAik: You are right for me, this is what I am doing.
+
+
+1385
+03:04:35.884 --> 03:04:37.384
+Sai Shanmukhi: Well, sir, can I go for Krishna?
+
+
+1386
+03:04:37.384 --> 03:04:38.854
+Krish NAik: Yes, yes, please proceed.
+
+
+1387
+03:04:39.064 --> 03:04:50.814
+Sai Shanmukhi: Sir, one question on that, tokenizerconfig.json, sir. So, whatever you showed, was generated using the vocabulary of that,
+
+
+1388
+03:04:51.044 --> 03:04:52.944
+Sai Shanmukhi: model, right? I meanâ€¦
+
+
+1389
+03:04:53.284 --> 03:04:55.154
+Krish NAik: Yes, that particular model.
+
+
+1390
+03:04:56.024 --> 03:04:57.364
+Sai Shanmukhi: Right.
+
+
+1391
+03:04:57.364 --> 03:05:01.824
+Krish NAik: particular model, which I showed, I think I showed you the GPT-2 from OpenAI.
+
+
+1392
+03:05:01.824 --> 03:05:11.304
+Sai Shanmukhi: Yes, GPT-2. So basically, that model will be having the vocabulary of 50K, and this tokenizer got generated using that vocabulary.
+
+
+1393
+03:05:11.304 --> 03:05:11.874
+Krish NAik: Exactly.
+
+
+1394
+03:05:12.244 --> 03:05:13.504
+Sai Shanmukhi: Okay, okay.
+
+
+1395
+03:05:13.624 --> 03:05:21.534
+Sai Shanmukhi: So, that's where, when you run that cell, the token IDs will be picked up from the tokenizer config.json.
+
+
+1396
+03:05:21.534 --> 03:05:24.884
+Krish NAik: Yes, there you have the dedicated token IDs, bro.
+
+
+1397
+03:05:25.084 --> 03:05:26.904
+Sai Shanmukhi: Yes, okay.
+
+
+1398
+03:05:26.904 --> 03:05:28.134
+Krish NAik: those IDs now.
+
+
+1399
+03:05:28.474 --> 03:05:32.353
+Sai Shanmukhi: Okay, it all depends, again, on the model which we use it, right?
+
+
+1400
+03:05:32.354 --> 03:05:40.393
+Krish NAik: Yes. Every model has its own tokenizer config file. So from there you will understand. Now this is how the token ID is getting mapped.
+
+
+1401
+03:05:41.384 --> 03:05:53.363
+Sai Shanmukhi: Okay, okay, and okay, got it, got it. I can play with that. And one more question, sir, is, so, you were saying, like, to, I mean, the frameworks for Genai, right?
+
+
+1402
+03:05:53.364 --> 03:06:02.684
+Sai Shanmukhi: And to start with that is like LangChain and Ollama, you were saying. So at enterprise level also, are we going to use this framework to generate?
+
+
+1403
+03:06:02.684 --> 03:06:08.744
+Krish NAik: In enterprise also, Lightchain, Llama Index, yes, these are what we used. Everybody is using.
+
+
+1404
+03:06:09.154 --> 03:06:09.834
+Sai Shanmukhi: Okay.
+
+
+1405
+03:06:10.644 --> 03:06:12.673
+Sai Shanmukhi: So, yeah, I've got it.
+
+
+1406
+03:06:13.294 --> 03:06:17.443
+Krish NAik: The Laxian ecosystem, like, it really started a long time back. It has grown.
+
+
+1407
+03:06:17.624 --> 03:06:25.024
+Krish NAik: With respect to time. So that's why, like, even LangGraph is there for Agentic workflows that we'll be discussing after lunch.
+
+
+1408
+03:06:25.494 --> 03:06:27.214
+Sai Shanmukhi: Okay, okay, okay.
+
+
+1409
+03:06:27.554 --> 03:06:31.554
+Sai Shanmukhi: Okay, got it. Yeah, thank you, thank you, sir.
+
+
+1410
+03:06:31.864 --> 03:06:32.823
+Krish NAik: Hold it.
+
+
+1411
+03:06:33.174 --> 03:06:45.153
+Pritam: So, Paul, sir, actually, ifâ€¦ let's say, when we say these systems areâ€¦ these LLMs are locally installed, and we do not require any internet, since it is already trained, so, based on our localâ€¦
+
+
+1412
+03:06:45.154 --> 03:06:55.904
+Pritam: machine configuration, it gives how fast or how slow, but what about the security? Let's say, there are some sensitive information I want to pass in this LLM,
+
+
+1413
+03:06:55.904 --> 03:06:57.214
+Pritam: And.
+
+
+1414
+03:06:57.214 --> 03:07:06.143
+Pritam: From the security perspective, is this local machines are working better, and there should not be any security compliance?
+
+
+1415
+03:07:07.394 --> 03:07:11.504
+Krish NAik: See, if you are doing it locally, it means the data is available only to your local.
+
+
+1416
+03:07:12.124 --> 03:07:19.243
+Krish NAik: The model only looks into that particular data and it's generated. It's not like it takes the data and keep it inside itself.
+
+
+1417
+03:07:19.544 --> 03:07:22.554
+Krish NAik: So it's completely secure if you're doing it locally.
+
+
+1418
+03:07:23.054 --> 03:07:23.724
+Pritam: Okay.
+
+
+1419
+03:07:24.314 --> 03:07:25.234
+Pritam: See?
+
+
+1420
+03:07:27.014 --> 03:07:28.624
+Pritam: Alright, thank you.
+
+
+1421
+03:07:29.194 --> 03:07:29.814
+Pritam: Thank you, sir.
+
+
+1422
+03:07:34.804 --> 03:07:41.054
+Krish NAik: Now let's proceed, right? Anantha Lakshmi. Yes, Amit, you can proceed. Then suggestion.
+
+
+1423
+03:07:41.054 --> 03:07:42.134
+amit: Actually, I haveâ€¦
+
+
+1424
+03:07:43.214 --> 03:08:01.083
+amit: Yeah, basically, I have, downloaded Qwen 3, I believe, because the earlier one was pretty huge. So I was able to use the chat option, and then I flashed by, and then it's all over. But when I open the Qwen app, it gives us the option to install the, the,
+
+
+1425
+03:08:01.124 --> 03:08:06.933
+amit: Like from the apps, it says Cloud Code, Codex CLI, OpenClaw.
+
+
+1426
+03:08:06.934 --> 03:08:09.404
+Krish NAik: Change that to the chat one, no?
+
+
+1427
+03:08:10.564 --> 03:08:11.094
+Krish NAik: Then.
+
+
+1428
+03:08:11.094 --> 03:08:16.444
+amit: I already figured out the chat one, but I just was curious about the part ofâ€¦
+
+
+1429
+03:08:16.624 --> 03:08:19.833
+amit: Like, when would we be using the app site?
+
+
+1430
+03:08:20.464 --> 03:08:35.404
+Krish NAik: App side. App side is not part, like if you're working with coding agents, then only it makes sense. If you want to wrap the coding agent, for example, you don't want to use the cloud models, which are available by default, and you want to use something from the Olam, then only it makes sense.
+
+
+1431
+03:08:35.404 --> 03:08:36.314
+amit: From the local.
+
+
+1432
+03:08:36.314 --> 03:08:37.104
+Krish NAik: Yes.
+
+
+1433
+03:08:38.104 --> 03:08:43.433
+Krish NAik: Then you can do that Ollama launch and then that and Cloud code should be available even in your system.
+
+
+1434
+03:08:44.264 --> 03:08:46.254
+amit: got it. Okay, thank you.
+
+
+1435
+03:08:50.434 --> 03:08:51.694
+sajesh nair: next.
+
+
+1436
+03:08:51.874 --> 03:08:53.894
+Krish NAik: Sajesh or Anantha.
+
+
+1437
+03:08:53.894 --> 03:08:59.294
+sajesh nair: Can I share my screen? Yes, I'm adding you to panelist.
+
+
+1438
+03:09:05.424 --> 03:09:08.094
+Krish NAik: I think anantha definitely can also proceed.
+
+
+1439
+03:09:08.534 --> 03:09:09.444
+sajesh nair: Yeah, can you hear me?
+
+
+1440
+03:09:10.474 --> 03:09:12.224
+Krish NAik: Yes, start sharing the screen.
+
+
+1441
+03:09:19.514 --> 03:09:20.874
+sajesh nair: Yeah, can you see my screen?
+
+
+1442
+03:09:22.504 --> 03:09:23.284
+Krish NAik: Yes, I can.
+
+
+1443
+03:09:23.584 --> 03:09:27.904
+sajesh nair: So I think what I did was initially I was using Ulama I had downloaded that.
+
+
+1444
+03:09:28.114 --> 03:09:36.934
+sajesh nair: Qwen 2.5 coder also, but it was very slow, so I thought ki I deleted it, then I thought of it is not working in my system. Now, what I did was Iâ€¦
+
+
+1445
+03:09:37.204 --> 03:09:42.494
+sajesh nair: Installed it and I thought, okay, let me see what is the best LLM fit for my system.
+
+
+1446
+03:09:42.894 --> 03:09:48.644
+sajesh nair: So right now what it is showing is DeepSeek V4 Mini. Is this what I need to select?
+
+
+1447
+03:09:49.324 --> 03:09:53.103
+Krish NAik: Yes, you can say, like, the Adon options are also there, it's not necessary, that is the first one.
+
+
+1448
+03:09:53.104 --> 03:09:54.303
+sajesh nair: Best option from this.
+
+
+1449
+03:09:54.824 --> 03:10:13.803
+Krish NAik: How do you select the best option? The first one is generally, but it's not necessary. I look into the score right now, 75, this is the highest one that you have. Disk space close to 1.1 GB, memory, 50% of the system will be used. The context window varies, so 1048K.
+
+
+1450
+03:10:13.904 --> 03:10:22.014
+Krish NAik: Close from 1 million to 36K, it's telling you, please reduce the context window in your system, don't use such a big one.
+
+
+1451
+03:10:22.604 --> 03:10:28.113
+Krish NAik: Date good. So, again, this is, right now, category. So, I think you can pick up the first one.
+
+
+1452
+03:10:28.704 --> 03:10:32.714
+sajesh nair: First one, okay, and how do I download this? I mean, I am not able to find it in here.
+
+
+1453
+03:10:33.754 --> 03:10:39.064
+Krish NAik: Later on, you have to check Hugging Face. There, you will be having the weights. It is not part of Olama.
+
+
+1454
+03:10:39.264 --> 03:10:40.644
+Krish NAik: These are direct ways.
+
+
+1455
+03:10:41.314 --> 03:10:42.034
+sajesh nair: Okay.
+
+
+1456
+03:10:43.714 --> 03:10:44.993
+sajesh nair: So how do I download it?
+
+
+1457
+03:10:46.264 --> 03:10:47.754
+Krish NAik: Check from Hugging Face.
+
+
+1458
+03:10:48.014 --> 03:10:49.204
+sajesh nair: I can't from hugging face, okay?
+
+
+1459
+03:10:49.204 --> 03:10:49.894
+Krish NAik: Yes.
+
+
+1460
+03:10:50.014 --> 03:10:50.554
+sajesh nair: Okay, okay.
+
+
+1461
+03:10:50.554 --> 03:10:53.964
+Krish NAik: The provider is Khishti Tak. Now, this guyâ€¦
+
+
+1462
+03:10:53.964 --> 03:10:54.844
+sajesh nair: has.
+
+
+1463
+03:10:54.844 --> 03:10:55.264
+Krish NAik: Yes.
+
+
+1464
+03:10:55.264 --> 03:10:59.404
+sajesh nair: Yes, yes. You have to check his Hagituface account.
+
+
+1465
+03:10:59.484 --> 03:11:01.044
+Krish NAik: Probably the weights will be there.
+
+
+1466
+03:11:29.434 --> 03:11:32.243
+sajesh nair: How do I search even the provider's name?
+
+
+1467
+03:11:33.064 --> 03:11:35.403
+Krish NAik: Yes, the provider name and then the model.
+
+
+1468
+03:11:44.154 --> 03:11:44.844
+sajesh nair: This is the one.
+
+
+1469
+03:11:47.514 --> 03:11:48.713
+sajesh nair: We'll be getting it.
+
+
+1470
+03:11:48.834 --> 03:11:50.654
+sajesh nair: The weights will be available in Hanuman.
+
+
+1471
+03:11:52.644 --> 03:11:54.573
+sajesh nair: So how how do I download it?
+
+
+1472
+03:11:57.044 --> 03:11:59.964
+sajesh nair: Now, through Hugging Face, you can easily download it.
+
+
+1473
+03:12:00.024 --> 03:12:06.284
+Krish NAik: You can use the Hadin phase, transformers, auto-trained, in whichever way that you want. Manually also, you can download.
+
+
+1474
+03:12:07.114 --> 03:12:09.664
+sajesh nair: Actually, you can see my screen, I'm not getting any options.
+
+
+1475
+03:12:09.664 --> 03:12:12.984
+Krish NAik: No, I'm not getâ€¦ I can only look into your CFD.
+
+
+1476
+03:12:13.394 --> 03:12:14.474
+sajesh nair: Okay, okay, one second.
+
+
+1477
+03:12:18.894 --> 03:12:22.274
+Krish NAik: Use HuggingFace, directly, Transformers Library.
+
+
+1478
+03:12:22.274 --> 03:12:23.764
+sajesh nair: 2, Peace.
+
+
+1479
+03:12:25.974 --> 03:12:31.464
+Krish NAik: And there you will be having the files option also. From the files also, you can manually download it one by one, then you will see.
+
+
+1480
+03:12:35.914 --> 03:12:38.624
+sajesh nair: Can you see this? Hugging face, which I've logged in.
+
+
+1481
+03:12:39.644 --> 03:12:42.384
+Krish NAik: Again, Yadav, you willâ€¦ yes.
+
+
+1482
+03:12:42.604 --> 03:12:44.244
+sajesh nair: I have got this model, soâ€¦
+
+
+1483
+03:12:44.834 --> 03:12:46.234
+sajesh nair: Oh, should I click on this?
+
+
+1484
+03:12:47.074 --> 03:12:52.663
+Krish NAik: So, it's not like that directly that you willâ€¦ for example, if you want to use this model, click on use this model.
+
+
+1485
+03:12:53.424 --> 03:12:55.924
+Krish NAik: That particular drop-down is there.
+
+
+1486
+03:12:57.774 --> 03:12:59.624
+sajesh nair: use this model.
+
+
+1487
+03:13:06.204 --> 03:13:08.054
+sajesh nair: It is in the right-hand side.
+
+
+1488
+03:13:08.424 --> 03:13:11.563
+Krish NAik: Copy to bucket, deploy, use this model.
+
+
+1489
+03:13:17.864 --> 03:13:21.004
+sajesh nair: Below that below your cursor.
+
+
+1490
+03:13:22.834 --> 03:13:23.394
+sajesh nair: So from there.
+
+
+1491
+03:13:23.394 --> 03:13:25.434
+Krish NAik: Here you have the options, how you can do.
+
+
+1492
+03:13:26.944 --> 03:13:27.644
+sajesh nair: Okay.
+
+
+1493
+03:13:28.654 --> 03:13:30.694
+Krish NAik: Now, according to your selection, select.
+
+
+1494
+03:13:32.294 --> 03:13:35.283
+sajesh nair: So if I want to do it locally then what do I do.
+
+
+1495
+03:13:35.454 --> 03:13:40.123
+Krish NAik: Locally, then click on Transformers, click on VLLM, locally you can run everything.
+
+
+1496
+03:13:40.364 --> 03:13:49.814
+Krish NAik: If you want to use Docker, then also, according to you, so simply this is the syntax. You have to install the packages, and then you can directly run it. This is to transform.
+
+
+1497
+03:13:52.804 --> 03:13:55.083
+sajesh nair: So if I run this, I'll be able to,
+
+
+1498
+03:13:55.084 --> 03:13:55.554
+Krish NAik: Yes.
+
+
+1499
+03:13:55.554 --> 03:13:58.383
+sajesh nair: Load it into L comma, okay, hold on, okay, okay.
+
+
+1500
+03:13:58.384 --> 03:13:59.473
+Krish NAik: The below cell download.
+
+
+1501
+03:13:59.474 --> 03:14:00.114
+sajesh nair: now.
+
+
+1502
+03:14:00.884 --> 03:14:04.564
+sajesh nair: Okay, okay, I'll do that. Thank you so much.
+
+
+1503
+03:14:09.824 --> 03:14:12.403
+Krish NAik: Now let me start with Anantha Lakshmi.
+
+
+1504
+03:14:15.344 --> 03:14:17.314
+Krish NAik: Partha, what's the status?
+
+
+1505
+03:14:18.774 --> 03:14:20.944
+Krish NAik: Never mind, I got it already.
+
+
+1506
+03:14:24.824 --> 03:14:27.943
+Krish NAik: Alright, guys, and tomorrow we will start with the luncheon part.
+
+
+1507
+03:14:28.104 --> 03:14:30.844
+Krish NAik: Okay, it ran. Alright, fine.
+
+
+1508
+03:14:31.184 --> 03:14:37.094
+Krish NAik: And I think we can conclude the session. No more questions, no more hand raised. Then tomorrow we'll start with the notebooks.
+
+
+1509
+03:14:37.204 --> 03:14:44.804
+Krish NAik: Okay, sir, what all needs to be set up for our Octavu classes? Only the API keys, environment, these two are the backend.
+
+
+1510
+03:14:45.164 --> 03:14:49.533
+Krish NAik: And Olama, probably next we'll be discussing Mohanlal.
+
+
+1511
+03:14:49.864 --> 03:14:51.204
+Krish NAik: That is the only stuff.
+
+
+1512
+03:14:51.474 --> 03:14:52.744
+Krish NAik: Other than that, nothing.
+
+
+1513
+03:14:54.604 --> 03:14:57.743
+Krish NAik: API key is Google, whichever, whichever you want.
+
+
+1514
+03:14:58.904 --> 03:15:01.674
+Krish NAik: Okay, so totally, you have the option.
+
+
+1515
+03:15:03.344 --> 03:15:10.323
+Krish NAik: Alright, so no more questions. So we'll try it, guys. So bye-bye, everyone. Thanks for joining.
+
+
+1516
+03:15:11.044 --> 03:15:11.994
+Krish NAik: thing to remember.
+
+
+
+
+  
